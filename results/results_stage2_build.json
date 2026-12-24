@@ -1,0 +1,1594 @@
+{
+ "assertions": [
+  {
+   "check": "grid rows",
+   "got": 341,
+   "want": 341,
+   "ok": true
+  },
+  {
+   "check": "n countries",
+   "got": 31,
+   "want": 31,
+   "ok": true
+  },
+  {
+   "check": "years span",
+   "got": [
+    "2014",
+    "2024",
+    11
+   ],
+   "want": [
+    "2014",
+    "2024",
+    11
+   ],
+   "ok": true
+  },
+  {
+   "check": "valid 2014 D_GE4 vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2014 FAT vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2015 D_GE4 vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2015 FAT vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2016 D_GE4 vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2016 FAT vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2017 D_GE4 vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2017 FAT vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "valid 2018 D_GE4 vs stage1",
+   "got": 27,
+   "want": 27,
+   "ok": true
+  },
+  {
+   "check": "valid 2018 FAT vs stage1",
+   "got": 27,
+   "want": 27,
+   "ok": true
+  },
+  {
+   "check": "valid 2019 D_GE4 vs stage1",
+   "got": 27,
+   "want": 27,
+   "ok": true
+  },
+  {
+   "check": "valid 2019 FAT vs stage1",
+   "got": 27,
+   "want": 27,
+   "ok": true
+  },
+  {
+   "check": "valid 2020 D_GE4 vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2020 FAT vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2021 D_GE4 vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2021 FAT vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2022 D_GE4 vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2022 FAT vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2023 D_GE4 vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2023 FAT vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2024 D_GE4 vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "valid 2024 FAT vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "2014 valid D_GE4",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "2014 valid FAT",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "2024 valid D_GE4",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "2024 valid FAT",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "2014 missing",
+   "got": [
+    "BE",
+    "EL",
+    "FI",
+    "IS",
+    "SE"
+   ],
+   "want": [
+    "BE",
+    "EL",
+    "FI",
+    "IS",
+    "SE"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 missing",
+   "got": [
+    "BE",
+    "SE",
+    "UK"
+   ],
+   "want": [
+    "BE",
+    "SE",
+    "UK"
+   ],
+   "ok": true
+  },
+  {
+   "check": "common 2014 & 2024 D_GE4",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "2024 D & FAT valid same",
+   "got": true,
+   "want": true,
+   "ok": true
+  },
+  {
+   "check": "2014 D & FAT valid same",
+   "got": true,
+   "want": true,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2014 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2014 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2015 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2015 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2016 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2016 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2017 D_GE4 vs stage1",
+   "got": 3,
+   "want": 3,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2017 FAT vs stage1",
+   "got": 3,
+   "want": 3,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2018 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2018 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2019 D_GE4 vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2019 FAT vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2020 D_GE4 vs stage1",
+   "got": 29,
+   "want": 29,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2020 FAT vs stage1",
+   "got": 29,
+   "want": 29,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2021 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2021 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2022 D_GE4 vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2022 FAT vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2023 D_GE4 vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2023 FAT vs stage1",
+   "got": 2,
+   "want": 2,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2024 D_GE4 vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "flag_b 2024 FAT vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "2020 flag_b_pair",
+   "got": 29,
+   "want": 29,
+   "ok": true
+  },
+  {
+   "check": "2014 flag_b_pair",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "2024 flag_b_pair",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "2024 D_GE4 NINFO>20",
+   "got": [
+    "DK",
+    "FR",
+    "NO"
+   ],
+   "want": [
+    "DK",
+    "FR",
+    "NO"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 FAT NINFO>20",
+   "got": [
+    "DK",
+    "FI",
+    "HR",
+    "IE",
+    "IT"
+   ],
+   "want": [
+    "DK",
+    "FI",
+    "HR",
+    "IE",
+    "IT"
+   ],
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total<20",
+   "got": 6,
+   "want": 6,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total<10",
+   "got": 4,
+   "want": 4,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total median",
+   "got": 42,
+   "want": 42,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total min",
+   "got": 4,
+   "want": 4,
+   "ok": true
+  },
+  {
+   "check": "2024 FAT total max",
+   "got": 830,
+   "want": 830,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 AT vs stage1",
+   "got": 103,
+   "want": 103,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 BE vs stage1",
+   "got": 40,
+   "want": 40,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 BG vs stage1",
+   "got": 80,
+   "want": 80,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 CH vs stage1",
+   "got": 54,
+   "want": 54,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 CY vs stage1",
+   "got": 5,
+   "want": 5,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 CZ vs stage1",
+   "got": 70,
+   "want": 70,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 DE vs stage1",
+   "got": 361,
+   "want": 361,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 DK vs stage1",
+   "got": 32,
+   "want": 32,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 EE vs stage1",
+   "got": 14,
+   "want": 14,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 EL vs stage1",
+   "got": 55,
+   "want": 55,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 ES vs stage1",
+   "got": 402,
+   "want": 402,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 FI vs stage1",
+   "got": 36,
+   "want": 36,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 FR vs stage1",
+   "got": 830,
+   "want": 830,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 HR vs stage1",
+   "got": 48,
+   "want": 48,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 HU vs stage1",
+   "got": 79,
+   "want": 79,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 IE vs stage1",
+   "got": 29,
+   "want": 29,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 IS vs stage1",
+   "got": 5,
+   "want": 5,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 IT vs stage1",
+   "got": 482,
+   "want": 482,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 LT vs stage1",
+   "got": 31,
+   "want": 31,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 LU vs stage1",
+   "got": 4,
+   "want": 4,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 LV vs stage1",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 MT vs stage1",
+   "got": 4,
+   "want": 4,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 NL vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 NO vs stage1",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 PL vs stage1",
+   "got": 250,
+   "want": 250,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 PT vs stage1",
+   "got": 120,
+   "want": 120,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 RO vs stage1",
+   "got": 163,
+   "want": 163,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 SE vs stage1",
+   "got": 40,
+   "want": 40,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 SI vs stage1",
+   "got": 13,
+   "want": 13,
+   "ok": true
+  },
+  {
+   "check": "fat total 2024 SK vs stage1",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 IND median(src)",
+   "got": 0.3706,
+   "want": 0.3706,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 CON median(src)",
+   "got": 0.0948,
+   "want": 0.0948,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 AGR median(src)",
+   "got": 0.0423,
+   "want": 0.0423,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 SERV median(src)",
+   "got": 0.1741,
+   "want": 0.1741,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 HLTH median(src)",
+   "got": 0.0442,
+   "want": 0.0442,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 PUB median(src)",
+   "got": 0.131,
+   "want": 0.131,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 HOM_IN median(src)",
+   "got": 0.0226,
+   "want": 0.0226,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 SPRT median(src)",
+   "got": 0.0085,
+   "want": 0.0085,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 AIR median(src)",
+   "got": 0.0036,
+   "want": 0.0036,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 UNDGRD median(src)",
+   "got": 0.001,
+   "want": 0.001,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 WTR median(src)",
+   "got": 0.0027,
+   "want": 0.0027,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 HPR median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 D_GE4 OTH median(src)",
+   "got": 0.0033,
+   "want": 0.0033,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT IND median(src)",
+   "got": 0.1946,
+   "want": 0.1946,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT CON median(src)",
+   "got": 0.1863,
+   "want": 0.1863,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT AGR median(src)",
+   "got": 0.0822,
+   "want": 0.0822,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT SERV median(src)",
+   "got": 0.0377,
+   "want": 0.0377,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT HLTH median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT PUB median(src)",
+   "got": 0.3475,
+   "want": 0.3475,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT HOM_IN median(src)",
+   "got": 0.0117,
+   "want": 0.0117,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT SPRT median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT AIR median(src)",
+   "got": 0.0042,
+   "want": 0.0042,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT UNDGRD median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT WTR median(src)",
+   "got": 0.0037,
+   "want": 0.0037,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT HPR median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2014 FAT OTH median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 IND median(src)",
+   "got": 0.3795,
+   "want": 0.3795,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 CON median(src)",
+   "got": 0.0982,
+   "want": 0.0982,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 AGR median(src)",
+   "got": 0.0313,
+   "want": 0.0313,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 SERV median(src)",
+   "got": 0.1928,
+   "want": 0.1928,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 HLTH median(src)",
+   "got": 0.0583,
+   "want": 0.0583,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 PUB median(src)",
+   "got": 0.1383,
+   "want": 0.1383,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 HOM_IN median(src)",
+   "got": 0.0261,
+   "want": 0.0261,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 SPRT median(src)",
+   "got": 0.0087,
+   "want": 0.0087,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 AIR median(src)",
+   "got": 0.0026,
+   "want": 0.0026,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 UNDGRD median(src)",
+   "got": 0.0009,
+   "want": 0.0009,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 WTR median(src)",
+   "got": 0.0049,
+   "want": 0.0049,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 HPR median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 D_GE4 OTH median(src)",
+   "got": 0.0033,
+   "want": 0.0033,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT IND median(src)",
+   "got": 0.2152,
+   "want": 0.2152,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT CON median(src)",
+   "got": 0.2149,
+   "want": 0.2149,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT AGR median(src)",
+   "got": 0.0909,
+   "want": 0.0909,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT SERV median(src)",
+   "got": 0.039,
+   "want": 0.039,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT HLTH median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT PUB median(src)",
+   "got": 0.2714,
+   "want": 0.2714,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT HOM_IN median(src)",
+   "got": 0.0062,
+   "want": 0.0062,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT SPRT median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT AIR median(src)",
+   "got": 0.0047,
+   "want": 0.0047,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT UNDGRD median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT WTR median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT HPR median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "s1 2024 FAT OTH median(src)",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 n vs stage1",
+   "got": 26,
+   "want": 26,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 IND median vs stage1",
+   "got": -0.1981,
+   "want": -0.1981,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 IND n_pos vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 CON median vs stage1",
+   "got": 0.0822,
+   "want": 0.0822,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 CON n_pos vs stage1",
+   "got": 20,
+   "want": 20,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 AGR median vs stage1",
+   "got": 0.0397,
+   "want": 0.0397,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 AGR n_pos vs stage1",
+   "got": 21,
+   "want": 21,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 SERV median vs stage1",
+   "got": -0.1351,
+   "want": -0.1351,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 SERV n_pos vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HLTH median vs stage1",
+   "got": -0.0434,
+   "want": -0.0434,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HLTH n_pos vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 PUB median vs stage1",
+   "got": 0.176,
+   "want": 0.176,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 PUB n_pos vs stage1",
+   "got": 23,
+   "want": 23,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HOM_IN median vs stage1",
+   "got": -0.0096,
+   "want": -0.0096,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HOM_IN n_pos vs stage1",
+   "got": 7,
+   "want": 7,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 SPRT median vs stage1",
+   "got": -0.0082,
+   "want": -0.0082,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 SPRT n_pos vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 AIR median vs stage1",
+   "got": -0.0004,
+   "want": -0.0004,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 AIR n_pos vs stage1",
+   "got": 12,
+   "want": 12,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 UNDGRD median vs stage1",
+   "got": -0.0002,
+   "want": -0.0002,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 UNDGRD n_pos vs stage1",
+   "got": 9,
+   "want": 9,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 WTR median vs stage1",
+   "got": 0.0009,
+   "want": 0.0009,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 WTR n_pos vs stage1",
+   "got": 13,
+   "want": 13,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HPR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 HPR n_pos vs stage1",
+   "got": 2,
+   "want": 2,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 OTH median vs stage1",
+   "got": -0.001,
+   "want": -0.001,
+   "ok": true
+  },
+  {
+   "check": "paired 2014 OTH n_pos vs stage1",
+   "got": 5,
+   "want": 5,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 n vs stage1",
+   "got": 28,
+   "want": 28,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 IND median vs stage1",
+   "got": -0.167,
+   "want": -0.167,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 IND n_pos vs stage1",
+   "got": 2,
+   "want": 2,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 CON median vs stage1",
+   "got": 0.1086,
+   "want": 0.1086,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 CON n_pos vs stage1",
+   "got": 24,
+   "want": 24,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 AGR median vs stage1",
+   "got": 0.0481,
+   "want": 0.0481,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 AGR n_pos vs stage1",
+   "got": 22,
+   "want": 22,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 SERV median vs stage1",
+   "got": -0.1425,
+   "want": -0.1425,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 SERV n_pos vs stage1",
+   "got": 0,
+   "want": 0,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HLTH median vs stage1",
+   "got": -0.0569,
+   "want": -0.0569,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HLTH n_pos vs stage1",
+   "got": 1,
+   "want": 1,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 PUB median vs stage1",
+   "got": 0.1395,
+   "want": 0.1395,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 PUB n_pos vs stage1",
+   "got": 24,
+   "want": 24,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HOM_IN median vs stage1",
+   "got": -0.0118,
+   "want": -0.0118,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HOM_IN n_pos vs stage1",
+   "got": 6,
+   "want": 6,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 SPRT median vs stage1",
+   "got": -0.007,
+   "want": -0.007,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 SPRT n_pos vs stage1",
+   "got": 3,
+   "want": 3,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 AIR median vs stage1",
+   "got": 0.0033,
+   "want": 0.0033,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 AIR n_pos vs stage1",
+   "got": 14,
+   "want": 14,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 UNDGRD median vs stage1",
+   "got": -0.0003,
+   "want": -0.0003,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 UNDGRD n_pos vs stage1",
+   "got": 7,
+   "want": 7,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 WTR median vs stage1",
+   "got": -0.0001,
+   "want": -0.0001,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 WTR n_pos vs stage1",
+   "got": 13,
+   "want": 13,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HPR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 HPR n_pos vs stage1",
+   "got": 3,
+   "want": 3,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 OTH median vs stage1",
+   "got": -0.0014,
+   "want": -0.0014,
+   "ok": true
+  },
+  {
+   "check": "paired 2024 OTH n_pos vs stage1",
+   "got": 2,
+   "want": 2,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 n vs stage1",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 IND median vs stage1",
+   "got": -0.0053,
+   "want": -0.0053,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 CON median vs stage1",
+   "got": -0.0053,
+   "want": -0.0053,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 AGR median vs stage1",
+   "got": -0.0031,
+   "want": -0.0031,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 SERV median vs stage1",
+   "got": 0.0079,
+   "want": 0.0079,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 HLTH median vs stage1",
+   "got": 0.0108,
+   "want": 0.0108,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 PUB median vs stage1",
+   "got": -0.005,
+   "want": -0.005,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 HOM_IN median vs stage1",
+   "got": 0.0037,
+   "want": 0.0037,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 SPRT median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 AIR median vs stage1",
+   "got": -0.0002,
+   "want": -0.0002,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 UNDGRD median vs stage1",
+   "got": -0.0002,
+   "want": -0.0002,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 WTR median vs stage1",
+   "got": -0.0001,
+   "want": -0.0001,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 HPR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change D_GE4 OTH median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT n vs stage1",
+   "got": 25,
+   "want": 25,
+   "ok": true
+  },
+  {
+   "check": "change FAT IND median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT CON median vs stage1",
+   "got": 0.015,
+   "want": 0.015,
+   "ok": true
+  },
+  {
+   "check": "change FAT AGR median vs stage1",
+   "got": 0.0089,
+   "want": 0.0089,
+   "ok": true
+  },
+  {
+   "check": "change FAT SERV median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT HLTH median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT PUB median vs stage1",
+   "got": -0.0125,
+   "want": -0.0125,
+   "ok": true
+  },
+  {
+   "check": "change FAT HOM_IN median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT SPRT median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT AIR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT UNDGRD median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT WTR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT HPR median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  },
+  {
+   "check": "change FAT OTH median vs stage1",
+   "got": 0.0,
+   "want": 0.0,
+   "ok": true
+  }
+ ],
+ "n_assertions": 230,
+ "n_failed": 0,
+ "summary_by_year": {
+  "2014": {
+   "main_ge4": 26,
+   "main_fat": 26,
+   "clean_ge4": 23,
+   "clean_fat": 17,
+   "complete_pair": 17,
+   "flag_b_pair": 0,
+   "fat_ge20": 22,
+   "fat_ge10": 24
+  },
+  "2015": {
+   "main_ge4": 26,
+   "main_fat": 26,
+   "clean_ge4": 23,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 0,
+   "fat_ge20": 22,
+   "fat_ge10": 24
+  },
+  "2016": {
+   "main_ge4": 26,
+   "main_fat": 26,
+   "clean_ge4": 24,
+   "clean_fat": 20,
+   "complete_pair": 20,
+   "flag_b_pair": 0,
+   "fat_ge20": 23,
+   "fat_ge10": 24
+  },
+  "2017": {
+   "main_ge4": 26,
+   "main_fat": 26,
+   "clean_ge4": 23,
+   "clean_fat": 16,
+   "complete_pair": 16,
+   "flag_b_pair": 3,
+   "fat_ge20": 21,
+   "fat_ge10": 23
+  },
+  "2018": {
+   "main_ge4": 27,
+   "main_fat": 27,
+   "clean_ge4": 23,
+   "clean_fat": 17,
+   "complete_pair": 16,
+   "flag_b_pair": 0,
+   "fat_ge20": 22,
+   "fat_ge10": 25
+  },
+  "2019": {
+   "main_ge4": 27,
+   "main_fat": 27,
+   "clean_ge4": 25,
+   "clean_fat": 17,
+   "complete_pair": 17,
+   "flag_b_pair": 1,
+   "fat_ge20": 22,
+   "fat_ge10": 26
+  },
+  "2020": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 25,
+   "clean_fat": 17,
+   "complete_pair": 16,
+   "flag_b_pair": 29,
+   "fat_ge20": 22,
+   "fat_ge10": 25
+  },
+  "2021": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 25,
+   "clean_fat": 17,
+   "complete_pair": 16,
+   "flag_b_pair": 0,
+   "fat_ge20": 21,
+   "fat_ge10": 24
+  },
+  "2022": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 24,
+   "clean_fat": 17,
+   "complete_pair": 16,
+   "flag_b_pair": 1,
+   "fat_ge20": 22,
+   "fat_ge10": 26
+  },
+  "2023": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 26,
+   "clean_fat": 18,
+   "complete_pair": 18,
+   "flag_b_pair": 2,
+   "fat_ge20": 23,
+   "fat_ge10": 26
+  },
+  "2024": {
+   "main_ge4": 28,
+   "main_fat": 28,
+   "clean_ge4": 25,
+   "clean_fat": 17,
+   "complete_pair": 15,
+   "flag_b_pair": 0,
+   "fat_ge20": 22,
+   "fat_ge10": 24
+  }
+ },
+ "flag_b_by_year": {
+  "2014": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2015": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2016": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2017": {
+   "D_GE4": 3,
+   "FAT": 3
+  },
+  "2018": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2019": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2020": {
+   "D_GE4": 29,
+   "FAT": 29
+  },
+  "2021": {
+   "D_GE4": 0,
+   "FAT": 0
+  },
+  "2022": {
+   "D_GE4": 1,
+   "FAT": 1
+  },
+  "2023": {
+   "D_GE4": 1,
+   "FAT": 2
+  },
+  "2024": {
+   "D_GE4": 0,
+   "FAT": 0
+  }
+ },
+ "panel_rows": 341,
+ "panel_cols": 110
+}
