@@ -1,0 +1,210 @@
+{
+ "manuscript": "Manuscript_draft_v0.16.md",
+ "definitions": {
+  "2024": {
+   "main_D_GE4": 25,
+   "main_FAT": 17,
+   "main_pairs": 15
+  },
+  "2014": {
+   "main_D_GE4": 23,
+   "main_FAT": 17,
+   "main_pairs": 17
+  },
+  "full_valid": {
+   "2024": "28/28, 28 pairs",
+   "2014": "26/26, 26 pairs",
+   "pooled": "298 country-years, 29 countries"
+  }
+ },
+ "mentions_checked": 37,
+ "mentions": [
+  {
+   "line": 1,
+   "ok": true,
+   "excerpt": "e B v0.15 re-review).** Prepared 2026-12-24 for round-010 candidate 1. v0.16 corrects the main-sample labels in Sections 3.2, 3.3, 3.4 and 3.5 (2024 main FAT n=17; 2014 main D_GE4 n=23 and FA"
+  },
+  {
+   "line": 17,
+   "ok": true,
+   "excerpt": "ountry medians as the primary summary; count-weighted aggregates were secondary. The 2024 main sample required a no-information share of at most 20% (and for fatal accidents at least 20 class"
+  },
+  {
+   "line": 57,
+   "ok": true,
+   "excerpt": "s reported total was greater than zero and its 13-category sum was greater than zero. The main sample comprised valid country-years meeting the complete-report criteria: `clean_ge4` required"
+  },
+  {
+   "line": 57,
+   "ok": true,
+   "excerpt": "ich both severity categories met these criteria were termed complete pairs and formed the main sample for paired contrasts. All valid country-years meeting the basic validity criteria alone c"
+  },
+  {
+   "line": 59,
+   "ok": true,
+   "excerpt": "s flag, was reported separately, and all other flagged country-years were retained in the main sample and examined in sensitivity analyses. Belgium and Sweden had a 13-category sum of zero th"
+  },
+  {
+   "line": 65,
+   "ok": true,
+   "excerpt": "rmutation test (20,000 permutations, or exact enumeration of all sign assignments for the complete-pair main samples in Table 3) and the sign test, all two-sided; for pooled paired differences the u"
+  },
+  {
+   "line": 65,
+   "ok": true,
+   "excerpt": "One summary was primary for composition: the unweighted country median in the restricted main sample, computed with the 13-category sum as the primary denominator. For paired differences, on"
+  },
+  {
+   "line": 65,
+   "ok": true,
+   "excerpt": "e estimator was primary: the median difference in the complete-pair main sample (15 pairs in 2024 and 17 in 2014) (Table 3 Panel B). The full valid sample (28 countries"
+  },
+  {
+   "line": 73,
+   "ok": true,
+   "excerpt": "uded; no a priori sample size or power calculation was performed. In 2024, the restricted main sample included 25 countries for D_GE4 and 17 countries for FAT (full valid sample: 28 and 28)."
+  },
+  {
+   "line": 81,
+   "ok": true,
+   "excerpt": "column-by-column codebook defining all 162 columns (Table_S1_codebook.md). The restricted main sample comprised 25 countries for D_GE4 and 17 for FAT in 2024 (15 complete pairs), and 23, 17 a"
+  },
+  {
+   "line": 89,
+   "ok": true,
+   "excerpt": "Table 2 shows the 2024 cross-section for the restricted main sample. In the main D_GE4 sample of 25 countries, the largest median shares under the 13-categor"
+  },
+  {
+   "line": 91,
+   "ok": true,
+   "excerpt": "For fatal accidents in the restricted main sample of 17 countries, the largest median shares were public areas (PUB) at 29.63% (Q1 24.40%;"
+  },
+  {
+   "line": 91,
+   "ok": true,
+   "excerpt": "l premises and 21.49% for construction sites; the rank correlation between the restricted main sample and the full valid sample was 1.000 for D_GE4 and 0.972 for FAT, with a maximum absolute"
+  },
+  {
+   "line": 97,
+   "ok": true,
+   "excerpt": "In the 2014 restricted main sample, the median D_GE4 shares in 23 countries were 39.63% for industrial premises, 18.24% for"
+  },
+  {
+   "line": 113,
+   "ok": true,
+   "excerpt": "The paired differences were stable across sensitivity analyses (Table 4). In the complete-pair main sample, the 2024 FAT minus D_GE4 differences were +15.50 points for public areas, +10.40"
+  },
+  {
+   "line": 121,
+   "ok": true,
+   "excerpt": "0 (CY, DK, EE, LU, MT, NO), and the main FAT sample comprised 17 countries; for D_GE4 the main sample comprised 25 countries in 2024 and 23 in 2014 after excluding country-years with a no-inf"
+  },
+  {
+   "line": 121,
+   "ok": true,
+   "excerpt": "n the Supplementary Material (Supplementary Table S8). Table S2 summarises the restricted main sample and the complete pairs; in 2024 the median D_GE4 shares in the clean_ge4 subset of 25 cou"
+  },
+  {
+   "line": 121,
+   "ok": true,
+   "excerpt": "8% for construction sites. Correlations of the 13-category ranking between the restricted main sample and the full valid sample were 1.000 for D_GE4 and 0.972 for FAT, with a maximum absolute"
+  },
+  {
+   "line": 127,
+   "ok": true,
+   "excerpt": "recorded occupational injuries differed markedly by severity. In 2024, in the restricted main sample, non-fatal accidents were concentrated in industrial premises (median 39.07% of the 13-ca"
+  },
+  {
+   "line": 137,
+   "ok": true,
+   "excerpt": "had a median of 42. The country median FAT public-area share was 29.63% in the restricted main sample of 17 countries, 27.14% in the full valid sample of 28 countries and 28.57% in the fixed"
+  },
+  {
+   "line": 137,
+   "ok": true,
+   "excerpt": "points for public areas and +10.40, +10.86 and +9.60 points for construction sites in the complete-pair main, full-sample and fat_ge20 samples. Wilson intervals show that several country-level share"
+  },
+  {
+   "line": 137,
+   "ok": true,
+   "excerpt": "able S4) gave estimates of the same sign and order as the primary summary. The restricted main sample reproduced the ranking of the full valid sample, with a rank correlation of at least 0.97"
+  },
+  {
+   "line": 139,
+   "ok": true,
+   "excerpt": "ifying countries in some years, including 25 non-fatal and 17 fatal countries in the 2024 main sample (28 valid countries for each severity in the full valid sample) and 23 non-fatal and 17 f"
+  },
+  {
+   "line": 139,
+   "ok": true,
+   "excerpt": "atal countries in the 2014 main sample (26 valid countries for each severity in the 2014 full valid sample). Sixth, the fatal an"
+  },
+  {
+   "line": 143,
+   "ok": true,
+   "excerpt": "untry-years, the main analysis used the 13-category sum as denominator and restricted the main sample to country-years with a no-information share of at most 20% (and, for fatal accidents, at"
+  },
+  {
+   "line": 143,
+   "ok": true,
+   "excerpt": "ementary Table S8). For paired differences, the primary estimator was the median over the complete-pair main sample (15 pairs in 2024 and 17 in 2014); the full-sample median, the 20-pair fatal-count"
+  },
+  {
+   "line": 147,
+   "ok": true,
+   "excerpt": "kedly from the non-fatal profile in the same direction across countries and years; in the complete-pair main sample of 15 country-years, the fatal excess was 15.50 points in public areas and 10.40 p"
+  },
+  {
+   "line": 222,
+   "ok": true,
+   "excerpt": "| 2024 restricted main sample (primary) | clean_ge4 25 countries; clean_fat 17 countries; complete pairs 15 |"
+  },
+  {
+   "line": 223,
+   "ok": true,
+   "excerpt": "| 2014 restricted main sample (primary) | clean_ge4 23 countries; clean_fat 17 countries; complete pairs 17 |"
+  },
+  {
+   "line": 240,
+   "ok": true,
+   "excerpt": "### Table 2. Working-environment composition in 2024, restricted main sample (13-category sum denominator)"
+  },
+  {
+   "line": 241,
+   "ok": true,
+   "excerpt": "**Panel A. Median percentage share (Q1–Q3) and 95% bootstrap CI (restricted main sample: D_GE4 n = 25, FAT n = 17)**"
+  },
+  {
+   "line": 278,
+   "ok": true,
+   "excerpt": "an ρ between main-denominator and reported-total rank orders: 1.000 (D_GE4), 0.988 (FAT). Main sample = valid country-years with a no-information share at most 20% (D_GE4) and, for FAT, addit"
+  },
+  {
+   "line": 278,
+   "ok": true,
+   "excerpt": "c areas, industrial premises and construction sites; rank correlation with the restricted main sample 1.000 (D_GE4) and 0.972 (FAT)."
+  },
+  {
+   "line": 280,
+   "ok": true,
+   "excerpt": "n-country-year difference between FAT and D_GE4 shares (percentage points), 2024 and 2014 main samples and pooled full valid sample (13-category sum denominator)"
+  },
+  {
+   "line": 298,
+   "ok": true,
+   "excerpt": "thin the 13 categories; CI = bootstrap 95% confidence interval for the median difference. Main samples are complete pairs meeting the restricted main-sample criteria (no-information share at"
+  },
+  {
+   "line": 311,
+   "ok": true,
+   "excerpt": "Main = complete pairs meeting the restricted main-sample criteria (15 pairs in 2024, 17 pairs in 2014); A = all valid pairs (28 pairs in 2024, 26"
+  },
+  {
+   "line": 499,
+   "ok": true,
+   "excerpt": "try-years (total > 0 and 13-category sum > 0; 298 each for D_GE4 and FAT), the restricted main sample (no-information share ≤ 20%; for FAT also ≥ 20 classified fatal accidents) and complete p"
+  }
+ ],
+ "fails": [],
+ "verdict": "PASS"
+}
