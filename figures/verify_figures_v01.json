@@ -1,0 +1,17 @@
+{
+  "figure_script": "make_figures.py",
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "data_source": "阶段2-Eurostat作业环境/results_stage2.json",
+  "assertions_total": 108,
+  "assertions_failed": 0,
+  "failed": [],
+  "outputs": [
+    "Figure1.png/.tif",
+    "Figure2.png/.tif",
+    "Figure3.png/.tif",
+    "Figure4.png/.tif",
+    "figure_captions.md",
+    "figure_sources.json"
+  ],
+  "captions_match_manuscript": true
+}
