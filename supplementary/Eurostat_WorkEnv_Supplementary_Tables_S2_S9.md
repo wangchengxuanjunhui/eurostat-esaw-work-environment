@@ -1,6 +1,6 @@
 # Supplementary Tables S2 to S9 and Supplementary Sections S1 and S2 — Working-environment composition of non-fatal and fatal occupational accidents in 31 European countries, 2014–2024
 
-This file contains the supplementary tables of the manuscript (v0.10). Tables S2 to S4 were moved out of the main text in v0.7 and are reproduced unchanged; Tables S5 and S6 (old main-text Tables 3 and 4) and Tables S7 to S9 (old Table 8, Table 2 Panel C and Table 9), together with Supplementary Sections S1 and S2, were moved out of the main text in v0.10. Table S1 (country-year full table) is provided separately as Eurostat_WorkEnv_Table_S1.docx and .pdf.
+This file contains the supplementary tables of the manuscript (v0.13). Tables S2 to S4 were moved out of the main text in v0.7 and are reproduced unchanged; Tables S5 and S6 (old main-text Tables 3 and 4) and Tables S7 to S9 (old Table 8, Table 2 Panel C and Table 9), together with Supplementary Sections S1 and S2, were moved out of the main text in v0.10. In v0.13, Table S5 was reduced to the pooled main-sample composition (2014 medians are reported in Section 3.3 of the manuscript) and Table S6 was reduced to the 2014 and 2024 rows (the annual series is shown in Figure 3 and the country-year values are given in Table S1). Table S1 (country-year full table) is provided separately as Eurostat_WorkEnv_Table_S1.docx and .pdf.
 
 ## Table S2. Complete-report subsets: composition in 2024 and paired differences within complete pairs (13-category sum denominator)
 
@@ -61,43 +61,33 @@ MAD = median absolute deviation of country shares from the count-weighted aggreg
 
 B2 = pairs with a reported fatal total of at least 20 (22 pairs); C = median of paired differences after Dirichlet-multinomial empirical-Bayes shrinkage of the country shares; D = DerSimonian-Laird random-effects inverse-variance pooling of the paired differences with a binomial within-country variance approximation; I² = percentage of total variance attributable to between-country heterogeneity; CI = bootstrap 95% interval for medians and normal 95% interval for D. Table 3 Panel B of the manuscript reports the co-primary estimators A and B1.
 
-### Table S5. Composition of the 2014 main sample and of the pooled main sample, 13-category sum denominator
+### Table S5. Composition of the pooled main sample, 2014–2024 (13-category sum denominator)
 
-| Working environment | 2014 D_GE4 (n = 26) | 2014 FAT (n = 26) | Pooled D_GE4 (n = 298) | Pooled FAT (n = 298) |
-|---|---|---|---|---|
-| IND Industrial premises | 37.06% (26.85–44.56) | 19.46% (14.29–22.22) | 37.40% (26.36–46.01), CI 29.61–43.23 | 21.18% (13.79–26.67), CI 18.12–23.15 |
-| SERV Commercial services and office areas | 17.41% (13.71–20.49) | 3.77% (1.79–6.08) | 16.78% (13.91–21.04), CI 15.17–19.01 | 2.70% (0.00–5.71), CI 1.85–3.85 |
-| PUB Public areas | 13.10% (10.56–18.19) | 34.75% (25.68–38.46) | 12.81% (10.22–17.59), CI 11.16–16.30 | 28.15% (20.00–36.25), CI 25.00–31.43 |
-| CON Construction sites | 9.48% (6.20–13.47) | 18.63% (14.63–21.30) | 9.64% (6.61–13.97), CI 7.63–12.53 | 19.54% (14.56–26.09), CI 17.17–22.14 |
-| HLTH Health and medical facilities | 4.42% (3.37–6.62) | 0.00% (0.00–0.37) | 5.37% (3.37–8.00), CI 4.05–6.80 | 0.00% (0.00–0.38), CI 0.00–0.00 |
-| AGR Agricultural, forestry and fishery areas | 4.23% (2.48–4.90) | 8.22% (3.04–13.60) | 3.51% (2.50–4.57), CI 2.90–4.25 | 7.87% (2.88–13.64), CI 6.12–10.13 |
-| HOM_IN Residential areas | 2.26% (1.39–3.42) | 1.17% (0.00–2.44) | 2.31% (1.44–3.55), CI 1.70–3.14 | 0.62% (0.00–2.50), CI 0.00–1.27 |
-| SPRT Sports facilities | 0.85% (0.63–1.83) | 0.00% (0.00–0.00) | 0.83% (0.50–1.75), CI 0.66–1.40 | 0.00% (0.00–0.34), CI 0.00–0.00 |
-| WTR Water or water-related locations | 0.27% (0.12–0.85) | 0.37% (0.00–3.77) | 0.35% (0.10–0.78), CI 0.15–0.64 | 0.27% (0.00–3.32), CI 0.00–1.24 |
-| OTH Other locations not elsewhere classified | 0.33% (0.06–1.46) | 0.00% (0.00–1.23) | 0.27% (0.01–1.15), CI 0.08–0.66 | 0.00% (0.00–0.62), CI 0.00–0.00 |
-| AIR Air or high altitude | 0.36% (0.16–0.51) | 0.42% (0.00–4.40) | 0.25% (0.13–0.49), CI 0.18–0.36 | 0.50% (0.00–2.94), CI 0.00–1.69 |
-| UNDGRD Underground locations | 0.10% (0.02–0.44) | 0.00% (0.00–0.37) | 0.09% (0.02–0.37), CI 0.05–0.17 | 0.00% (0.00–0.71), CI 0.00–0.00 |
-| HPR High-pressure environments | 0.00% (0.00–0.02) | 0.00% (0.00–0.00) | 0.00% (0.00–0.02), CI 0.00–0.01 | 0.00% (0.00–0.00), CI 0.00–0.00 |
+| Working environment | Pooled D_GE4 (n = 298) | Pooled FAT (n = 298) |
+|---|---|---|
+| IND Industrial premises | 37.40% (26.36–46.01), CI 29.61–43.23 | 21.18% (13.79–26.67), CI 18.12–23.15 |
+| SERV Commercial services and office areas | 16.78% (13.91–21.04), CI 15.17–19.01 | 2.70% (0.00–5.71), CI 1.85–3.85 |
+| PUB Public areas | 12.81% (10.22–17.59), CI 11.16–16.30 | 28.15% (20.00–36.25), CI 25.00–31.43 |
+| CON Construction sites | 9.64% (6.61–13.97), CI 7.63–12.53 | 19.54% (14.56–26.09), CI 17.17–22.14 |
+| HLTH Health and medical facilities | 5.37% (3.37–8.00), CI 4.05–6.80 | 0.00% (0.00–0.38), CI 0.00–0.00 |
+| AGR Agricultural, forestry and fishery areas | 3.51% (2.50–4.57), CI 2.90–4.25 | 7.87% (2.88–13.64), CI 6.12–10.13 |
+| HOM_IN Residential areas | 2.31% (1.44–3.55), CI 1.70–3.14 | 0.62% (0.00–2.50), CI 0.00–1.27 |
+| SPRT Sports facilities | 0.83% (0.50–1.75), CI 0.66–1.40 | 0.00% (0.00–0.34), CI 0.00–0.00 |
+| WTR Water or water-related locations | 0.35% (0.10–0.78), CI 0.15–0.64 | 0.27% (0.00–3.32), CI 0.00–1.24 |
+| OTH Other locations not elsewhere classified | 0.27% (0.01–1.15), CI 0.08–0.66 | 0.00% (0.00–0.62), CI 0.00–0.00 |
+| AIR Air or high altitude | 0.25% (0.13–0.49), CI 0.18–0.36 | 0.50% (0.00–2.94), CI 0.00–1.69 |
+| UNDGRD Underground locations | 0.09% (0.02–0.37), CI 0.05–0.17 | 0.00% (0.00–0.71), CI 0.00–0.00 |
+| HPR High-pressure environments | 0.00% (0.00–0.02), CI 0.00–0.01 | 0.00% (0.00–0.00), CI 0.00–0.00 |
 
-Values are median percentage share (Q1–Q3); pooled columns additionally give the bootstrap 95% CI.
+Values are median percentage share (Q1–Q3) with bootstrap 95% CI over 298 pooled country-years in 29 countries. Median shares for the 2014 main sample (n = 26) are reported in Section 3.3 of the manuscript, and 2024 main-sample medians are given in Table 2. The 2014 columns and the 2014 vs pooled duplication of the earlier version were removed in v0.13.
 
-### Table S6. Median annual shares of the leading working-environment categories, 2014–2024 (13-category sum denominator, break-flagged country-years excluded)
+### Table S6. Median shares of the leading working-environment categories, 2014 and 2024 (13-category sum denominator, break-flagged country-years excluded)
 
 | Year | D_GE4 n | IND | SERV | PUB | CON | FAT n | PUB | CON | IND | AGR |
-|---|---|---|---|---|---|---|---|---|---|---|
 | 2014 | 26 | 37.06% | 17.41% | 13.10% | 9.48% | 26 | 34.75% | 18.63% | 19.46% | 8.22% |
-| 2015 | 26 | 36.02% | 16.88% | 12.91% | 10.05% | 26 | 30.60% | 19.45% | 23.15% | 6.84% |
-| 2016 | 26 | 37.01% | 17.34% | 13.49% | 8.54% | 26 | 32.67% | 17.60% | 19.23% | 11.21% |
-| 2017 | 23 | 38.15% | 16.63% | 13.48% | 8.23% | 23 | 27.50% | 17.03% | 20.83% | 9.52% |
-| 2018 | 27 | 39.81% | 17.40% | 12.96% | 8.56% | 27 | 27.49% | 18.39% | 23.08% | 8.57% |
-| 2019 | 26 | 40.28% | 16.17% | 13.18% | 8.84% | 26 | 28.36% | 22.63% | 19.51% | 7.41% |
-| 2020 | 1 | — | — | — | — | 1 | — | — | — | — |
-| 2021 | 28 | 37.68% | 14.75% | 12.29% | 9.19% | 28 | 28.38% | 19.49% | 22.40% | 5.07% |
-| 2022 | 27 | 35.16% | 15.21% | 11.97% | 9.82% | 27 | 25.56% | 22.22% | 20.00% | 8.00% |
-| 2023 | 26 | 39.68% | 17.16% | 12.68% | 10.33% | 26 | 29.51% | 19.44% | 21.43% | 7.46% |
 | 2024 | 28 | 37.95% | 19.28% | 13.83% | 9.82% | 28 | 27.14% | 21.49% | 21.52% | 9.09% |
 
-In 2020, 27 of 28 valid country-years carried a break-in-series flag, leaving one unflagged country-year for each severity category; the 2020 row is shown for completeness only and was not interpreted.
+Break-flagged country-years excluded. Only 2014 and 2024 are tabulated; the annual series for 2015–2023 is shown in Figure 3 and can be recomputed from the country-year values in Table S1. Across 2014–2024 the D_GE4 industrial premises median ranged from 35.16% (2022) to 40.28% (2019). In 2020, 27 of 28 valid country-years carried a break-in-series flag, leaving one unflagged country-year for each severity category; 2020 is therefore not tabulated or interpreted.
 
 ## Supplementary Section S1. Pooled paired differences accounting for repeated country-years
 
