@@ -1,0 +1,1330 @@
+{
+ "source": "wrkenv_panel.csv",
+ "denominator": "SUM13 (13-category sum, src_*), main denominator",
+ "weight": "SUM13 count per country-year, which reproduces the count-weighted SUM13 aggregate of results_weighted_v02.json",
+ "metrics_note": "deviation d_i = country share minus count-weighted aggregate; MAD = median(|d_i|); MAD_weighted = sum(w_i |d_i|) / sum(w_i)",
+ "by_year": {
+  "2014": {
+   "D_GE4": {
+    "IND": {
+     "n": 26,
+     "weighted_aggregate": 0.352678,
+     "median_country": 0.370615,
+     "median_deviation": 0.017937,
+     "mad": 0.093079,
+     "mean_abs_deviation": 0.104324,
+     "mad_weighted": 0.072599,
+     "iqr_shares": [
+      0.270018,
+      0.445844
+     ],
+     "min_deviation": [
+      -0.352678,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.352678,
+      "DK"
+     ],
+     "n_above": 16,
+     "n_below": 10,
+     "n_ties": 0,
+     "n_within_5pp": 6
+    },
+    "CON": {
+     "n": 26,
+     "weighted_aggregate": 0.111277,
+     "median_country": 0.094835,
+     "median_deviation": -0.016442,
+     "mad": 0.045067,
+     "mean_abs_deviation": 0.066119,
+     "mad_weighted": 0.038823,
+     "iqr_shares": [
+      0.062845,
+      0.137367
+     ],
+     "min_deviation": [
+      -0.083722,
+      "HU"
+     ],
+     "max_abs_deviation": [
+      0.397399,
+      "DK"
+     ],
+     "n_above": 10,
+     "n_below": 16,
+     "n_ties": 0,
+     "n_within_5pp": 15
+    },
+    "AGR": {
+     "n": 26,
+     "weighted_aggregate": 0.044196,
+     "median_country": 0.042276,
+     "median_deviation": -0.001921,
+     "mad": 0.015827,
+     "mean_abs_deviation": 0.017645,
+     "mad_weighted": 0.022662,
+     "iqr_shares": [
+      0.025264,
+      0.053554
+     ],
+     "min_deviation": [
+      -0.044196,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      0.047183,
+      "IT"
+     ],
+     "n_above": 11,
+     "n_below": 15,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "SERV": {
+     "n": 26,
+     "weighted_aggregate": 0.211138,
+     "median_country": 0.174085,
+     "median_deviation": -0.037054,
+     "mad": 0.05889,
+     "mean_abs_deviation": 0.060479,
+     "mad_weighted": 0.040515,
+     "iqr_shares": [
+      0.137628,
+      0.210328
+     ],
+     "min_deviation": [
+      -0.211138,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.211138,
+      "DK"
+     ],
+     "n_above": 7,
+     "n_below": 19,
+     "n_ties": 0,
+     "n_within_5pp": 12
+    },
+    "HLTH": {
+     "n": 26,
+     "weighted_aggregate": 0.088658,
+     "median_country": 0.044154,
+     "median_deviation": -0.044503,
+     "mad": 0.050365,
+     "mean_abs_deviation": 0.048875,
+     "mad_weighted": 0.034972,
+     "iqr_shares": [
+      0.033804,
+      0.07639
+     ],
+     "min_deviation": [
+      -0.088658,
+      "CH"
+     ],
+     "max_abs_deviation": [
+      -0.088658,
+      "CH"
+     ],
+     "n_above": 6,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 13
+    },
+    "PUB": {
+     "n": 26,
+     "weighted_aggregate": 0.122969,
+     "median_country": 0.131032,
+     "median_deviation": 0.008063,
+     "mad": 0.034571,
+     "mean_abs_deviation": 0.039261,
+     "mad_weighted": 0.034393,
+     "iqr_shares": [
+      0.105851,
+      0.184598
+     ],
+     "min_deviation": [
+      -0.055906,
+      "FR"
+     ],
+     "max_abs_deviation": [
+      0.101015,
+      "HU"
+     ],
+     "n_above": 14,
+     "n_below": 12,
+     "n_ties": 0,
+     "n_within_5pp": 17
+    },
+    "HOM_IN": {
+     "n": 26,
+     "weighted_aggregate": 0.026668,
+     "median_country": 0.022578,
+     "median_deviation": -0.00409,
+     "mad": 0.011672,
+     "mean_abs_deviation": 0.019575,
+     "mad_weighted": 0.012888,
+     "iqr_shares": [
+      0.014106,
+      0.035254
+     ],
+     "min_deviation": [
+      -0.019204,
+      "CZ"
+     ],
+     "max_abs_deviation": [
+      0.231577,
+      "DK"
+     ],
+     "n_above": 10,
+     "n_below": 16,
+     "n_ties": 0,
+     "n_within_5pp": 25
+    },
+    "SPRT": {
+     "n": 26,
+     "weighted_aggregate": 0.018868,
+     "median_country": 0.008514,
+     "median_deviation": -0.010354,
+     "mad": 0.010354,
+     "mean_abs_deviation": 0.009279,
+     "mad_weighted": 0.005985,
+     "iqr_shares": [
+      0.006392,
+      0.018985
+     ],
+     "min_deviation": [
+      -0.018868,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.018868,
+      "DK"
+     ],
+     "n_above": 7,
+     "n_below": 19,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "AIR": {
+     "n": 26,
+     "weighted_aggregate": 0.005773,
+     "median_country": 0.003569,
+     "median_deviation": -0.002204,
+     "mad": 0.002634,
+     "mean_abs_deviation": 0.004777,
+     "mad_weighted": 0.004713,
+     "iqr_shares": [
+      0.001733,
+      0.005149
+     ],
+     "min_deviation": [
+      -0.0053,
+      "SK"
+     ],
+     "max_abs_deviation": [
+      0.057142,
+      "PT"
+     ],
+     "n_above": 4,
+     "n_below": 22,
+     "n_ties": 0,
+     "n_within_5pp": 25
+    },
+    "UNDGRD": {
+     "n": 26,
+     "weighted_aggregate": 0.002321,
+     "median_country": 0.001027,
+     "median_deviation": -0.001294,
+     "mad": 0.002103,
+     "mean_abs_deviation": 0.00667,
+     "mad_weighted": 0.002881,
+     "iqr_shares": [
+      0.00027,
+      0.005053
+     ],
+     "min_deviation": [
+      -0.002321,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.044429,
+      "BG"
+     ],
+     "n_above": 12,
+     "n_below": 14,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "WTR": {
+     "n": 26,
+     "weighted_aggregate": 0.003362,
+     "median_country": 0.002672,
+     "median_deviation": -0.00069,
+     "mad": 0.002536,
+     "mean_abs_deviation": 0.004028,
+     "mad_weighted": 0.002524,
+     "iqr_shares": [
+      0.001173,
+      0.008837
+     ],
+     "min_deviation": [
+      -0.003362,
+      "NL"
+     ],
+     "max_abs_deviation": [
+      0.016932,
+      "DK"
+     ],
+     "n_above": 11,
+     "n_below": 15,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "HPR": {
+     "n": 26,
+     "weighted_aggregate": 0.000218,
+     "median_country": 2.9e-05,
+     "median_deviation": -0.000189,
+     "mad": 0.000218,
+     "mean_abs_deviation": 0.000438,
+     "mad_weighted": 0.000219,
+     "iqr_shares": [
+      0.0,
+      0.000176
+     ],
+     "min_deviation": [
+      -0.000218,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.003482,
+      "NL"
+     ],
+     "n_above": 6,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "OTH": {
+     "n": 26,
+     "weighted_aggregate": 0.011873,
+     "median_country": 0.00332,
+     "median_deviation": -0.008553,
+     "mad": 0.01154,
+     "mean_abs_deviation": 0.028072,
+     "mad_weighted": 0.015589,
+     "iqr_shares": [
+      0.000584,
+      0.025681
+     ],
+     "min_deviation": [
+      -0.011873,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.174081,
+      "NL"
+     ],
+     "n_above": 8,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 22
+    }
+   },
+   "FAT": {
+    "IND": {
+     "n": 26,
+     "weighted_aggregate": 0.199813,
+     "median_country": 0.194643,
+     "median_deviation": -0.00517,
+     "mad": 0.05026,
+     "mean_abs_deviation": 0.082094,
+     "mad_weighted": 0.049306,
+     "iqr_shares": [
+      0.146205,
+      0.229166
+     ],
+     "min_deviation": [
+      -0.199813,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      0.266854,
+      "NL"
+     ],
+     "n_above": 13,
+     "n_below": 13,
+     "n_ties": 0,
+     "n_within_5pp": 13
+    },
+    "CON": {
+     "n": 26,
+     "weighted_aggregate": 0.187073,
+     "median_country": 0.186342,
+     "median_deviation": -0.00073,
+     "mad": 0.040688,
+     "mean_abs_deviation": 0.063119,
+     "mad_weighted": 0.034973,
+     "iqr_shares": [
+      0.146363,
+      0.214605
+     ],
+     "min_deviation": [
+      -0.187073,
+      "NO"
+     ],
+     "max_abs_deviation": [
+      0.312927,
+      "MT"
+     ],
+     "n_above": 13,
+     "n_below": 13,
+     "n_ties": 0,
+     "n_within_5pp": 14
+    },
+    "AGR": {
+     "n": 26,
+     "weighted_aggregate": 0.113424,
+     "median_country": 0.082207,
+     "median_deviation": -0.031217,
+     "mad": 0.047986,
+     "mean_abs_deviation": 0.079673,
+     "mad_weighted": 0.067429,
+     "iqr_shares": [
+      0.037965,
+      0.137456
+     ],
+     "min_deviation": [
+      -0.113424,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.418491,
+      "IE"
+     ],
+     "n_above": 9,
+     "n_below": 17,
+     "n_ties": 0,
+     "n_within_5pp": 13
+    },
+    "SERV": {
+     "n": 26,
+     "weighted_aggregate": 0.051585,
+     "median_country": 0.037677,
+     "median_deviation": -0.013908,
+     "mad": 0.032951,
+     "mean_abs_deviation": 0.043351,
+     "mad_weighted": 0.03162,
+     "iqr_shares": [
+      0.018023,
+      0.062281
+     ],
+     "min_deviation": [
+      -0.051585,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.198415,
+      "MT"
+     ],
+     "n_above": 9,
+     "n_below": 17,
+     "n_ties": 0,
+     "n_within_5pp": 18
+    },
+    "HLTH": {
+     "n": 26,
+     "weighted_aggregate": 0.005593,
+     "median_country": 0.0,
+     "median_deviation": -0.005593,
+     "mad": 0.005593,
+     "mean_abs_deviation": 0.007119,
+     "mad_weighted": 0.005594,
+     "iqr_shares": [
+      0.0,
+      0.00377
+     ],
+     "min_deviation": [
+      -0.005593,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.031444,
+      "LT"
+     ],
+     "n_above": 5,
+     "n_below": 21,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "PUB": {
+     "n": 26,
+     "weighted_aggregate": 0.336544,
+     "median_country": 0.347472,
+     "median_deviation": 0.010928,
+     "mad": 0.065026,
+     "mean_abs_deviation": 0.103663,
+     "mad_weighted": 0.069172,
+     "iqr_shares": [
+      0.258193,
+      0.395396
+     ],
+     "min_deviation": [
+      -0.336544,
+      "MT"
+     ],
+     "max_abs_deviation": [
+      -0.336544,
+      "MT"
+     ],
+     "n_above": 14,
+     "n_below": 12,
+     "n_ties": 0,
+     "n_within_5pp": 9
+    },
+    "HOM_IN": {
+     "n": 26,
+     "weighted_aggregate": 0.016781,
+     "median_country": 0.011687,
+     "median_deviation": -0.005093,
+     "mad": 0.011141,
+     "mean_abs_deviation": 0.024755,
+     "mad_weighted": 0.009992,
+     "iqr_shares": [
+      0.0,
+      0.025037
+     ],
+     "min_deviation": [
+      -0.016781,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.233219,
+      "MT"
+     ],
+     "n_above": 12,
+     "n_below": 14,
+     "n_ties": 0,
+     "n_within_5pp": 24
+    },
+    "SPRT": {
+     "n": 26,
+     "weighted_aggregate": 0.003108,
+     "median_country": 0.0,
+     "median_deviation": -0.003108,
+     "mad": 0.003108,
+     "mean_abs_deviation": 0.003255,
+     "mad_weighted": 0.003205,
+     "iqr_shares": [
+      0.0,
+      0.0
+     ],
+     "min_deviation": [
+      -0.003108,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.009444,
+      "UK"
+     ],
+     "n_above": 4,
+     "n_below": 22,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "AIR": {
+     "n": 26,
+     "weighted_aggregate": 0.029832,
+     "median_country": 0.004184,
+     "median_deviation": -0.025648,
+     "mad": 0.029832,
+     "mean_abs_deviation": 0.032068,
+     "mad_weighted": 0.025885,
+     "iqr_shares": [
+      0.0,
+      0.04758
+     ],
+     "min_deviation": [
+      -0.029832,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.081279,
+      "NO"
+     ],
+     "n_above": 8,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 22
+    },
+    "UNDGRD": {
+     "n": 26,
+     "weighted_aggregate": 0.014295,
+     "median_country": 0.0,
+     "median_deviation": -0.014295,
+     "mad": 0.014295,
+     "mean_abs_deviation": 0.01953,
+     "mad_weighted": 0.020045,
+     "iqr_shares": [
+      0.0,
+      0.006872
+     ],
+     "min_deviation": [
+      -0.014295,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.080762,
+      "PL"
+     ],
+     "n_above": 6,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 24
+    },
+    "WTR": {
+     "n": 26,
+     "weighted_aggregate": 0.028589,
+     "median_country": 0.003677,
+     "median_deviation": -0.024913,
+     "mad": 0.028589,
+     "mean_abs_deviation": 0.06379,
+     "mad_weighted": 0.029451,
+     "iqr_shares": [
+      0.0,
+      0.040665
+     ],
+     "min_deviation": [
+      -0.028589,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.8603,
+      "NO"
+     ],
+     "n_above": 8,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 21
+    },
+    "HPR": {
+     "n": 26,
+     "weighted_aggregate": 0.001243,
+     "median_country": 0.0,
+     "median_deviation": -0.001243,
+     "mad": 0.001243,
+     "mean_abs_deviation": 0.00161,
+     "mad_weighted": 0.002066,
+     "iqr_shares": [
+      0.0,
+      0.0
+     ],
+     "min_deviation": [
+      -0.001243,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.009471,
+      "ES"
+     ],
+     "n_above": 2,
+     "n_below": 24,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "OTH": {
+     "n": 26,
+     "weighted_aggregate": 0.012119,
+     "median_country": 0.0,
+     "median_deviation": -0.012119,
+     "mad": 0.012119,
+     "mean_abs_deviation": 0.019907,
+     "mad_weighted": 0.015384,
+     "iqr_shares": [
+      0.0,
+      0.013222
+     ],
+     "min_deviation": [
+      -0.012119,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.165659,
+      "NL"
+     ],
+     "n_above": 8,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 24
+    }
+   }
+  },
+  "2024": {
+   "D_GE4": {
+    "IND": {
+     "n": 28,
+     "weighted_aggregate": 0.358479,
+     "median_country": 0.379548,
+     "median_deviation": 0.021069,
+     "mad": 0.085591,
+     "mean_abs_deviation": 0.099753,
+     "mad_weighted": 0.056368,
+     "iqr_shares": [
+      0.27057,
+      0.429851
+     ],
+     "min_deviation": [
+      -0.358479,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.358479,
+      "DK"
+     ],
+     "n_above": 15,
+     "n_below": 13,
+     "n_ties": 0,
+     "n_within_5pp": 9
+    },
+    "CON": {
+     "n": 28,
+     "weighted_aggregate": 0.119244,
+     "median_country": 0.09821,
+     "median_deviation": -0.021034,
+     "mad": 0.048869,
+     "mean_abs_deviation": 0.07039,
+     "mad_weighted": 0.034164,
+     "iqr_shares": [
+      0.065823,
+      0.133723
+     ],
+     "min_deviation": [
+      -0.089819,
+      "NL"
+     ],
+     "max_abs_deviation": [
+      0.478691,
+      "DK"
+     ],
+     "n_above": 10,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 14
+    },
+    "AGR": {
+     "n": 28,
+     "weighted_aggregate": 0.056943,
+     "median_country": 0.031344,
+     "median_deviation": -0.025599,
+     "mad": 0.025599,
+     "mean_abs_deviation": 0.025394,
+     "mad_weighted": 0.015391,
+     "iqr_shares": [
+      0.020138,
+      0.045626
+     ],
+     "min_deviation": [
+      -0.056943,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.056943,
+      "DK"
+     ],
+     "n_above": 5,
+     "n_below": 23,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "SERV": {
+     "n": 28,
+     "weighted_aggregate": 0.203508,
+     "median_country": 0.192783,
+     "median_deviation": -0.010725,
+     "mad": 0.041743,
+     "mean_abs_deviation": 0.054674,
+     "mad_weighted": 0.05646,
+     "iqr_shares": [
+      0.157234,
+      0.208992
+     ],
+     "min_deviation": [
+      -0.203508,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.203508,
+      "DK"
+     ],
+     "n_above": 8,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 19
+    },
+    "HLTH": {
+     "n": 28,
+     "weighted_aggregate": 0.07002,
+     "median_country": 0.058322,
+     "median_deviation": -0.011698,
+     "mad": 0.021079,
+     "mean_abs_deviation": 0.035525,
+     "mad_weighted": 0.014014,
+     "iqr_shares": [
+      0.039907,
+      0.075432
+     ],
+     "min_deviation": [
+      -0.07002,
+      "CH"
+     ],
+     "max_abs_deviation": [
+      0.208926,
+      "NO"
+     ],
+     "n_above": 10,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 23
+    },
+    "PUB": {
+     "n": 28,
+     "weighted_aggregate": 0.118409,
+     "median_country": 0.138259,
+     "median_deviation": 0.01985,
+     "mad": 0.033928,
+     "mean_abs_deviation": 0.042419,
+     "mad_weighted": 0.02419,
+     "iqr_shares": [
+      0.107136,
+      0.177824
+     ],
+     "min_deviation": [
+      -0.097474,
+      "IE"
+     ],
+     "max_abs_deviation": [
+      0.13072,
+      "EL"
+     ],
+     "n_above": 16,
+     "n_below": 12,
+     "n_ties": 0,
+     "n_within_5pp": 18
+    },
+    "HOM_IN": {
+     "n": 28,
+     "weighted_aggregate": 0.032203,
+     "median_country": 0.02612,
+     "median_deviation": -0.006083,
+     "mad": 0.013923,
+     "mean_abs_deviation": 0.017243,
+     "mad_weighted": 0.012815,
+     "iqr_shares": [
+      0.015996,
+      0.036537
+     ],
+     "min_deviation": [
+      -0.022209,
+      "CZ"
+     ],
+     "max_abs_deviation": [
+      0.155774,
+      "DK"
+     ],
+     "n_above": 9,
+     "n_below": 19,
+     "n_ties": 0,
+     "n_within_5pp": 27
+    },
+    "SPRT": {
+     "n": 28,
+     "weighted_aggregate": 0.017525,
+     "median_country": 0.008749,
+     "median_deviation": -0.008776,
+     "mad": 0.010117,
+     "mean_abs_deviation": 0.008985,
+     "mad_weighted": 0.005543,
+     "iqr_shares": [
+      0.005995,
+      0.019762
+     ],
+     "min_deviation": [
+      -0.017525,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      -0.017525,
+      "DK"
+     ],
+     "n_above": 9,
+     "n_below": 19,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "AIR": {
+     "n": 28,
+     "weighted_aggregate": 0.004029,
+     "median_country": 0.002598,
+     "median_deviation": -0.001431,
+     "mad": 0.00237,
+     "mean_abs_deviation": 0.003149,
+     "mad_weighted": 0.00217,
+     "iqr_shares": [
+      0.001112,
+      0.003999
+     ],
+     "min_deviation": [
+      -0.004029,
+      "FI"
+     ],
+     "max_abs_deviation": [
+      0.021065,
+      "PT"
+     ],
+     "n_above": 7,
+     "n_below": 21,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "UNDGRD": {
+     "n": 28,
+     "weighted_aggregate": 0.00179,
+     "median_country": 0.000872,
+     "median_deviation": -0.000918,
+     "mad": 0.001442,
+     "mean_abs_deviation": 0.003631,
+     "mad_weighted": 0.002019,
+     "iqr_shares": [
+      0.000307,
+      0.002292
+     ],
+     "min_deviation": [
+      -0.00179,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      0.030721,
+      "PL"
+     ],
+     "n_above": 8,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "WTR": {
+     "n": 28,
+     "weighted_aggregate": 0.002773,
+     "median_country": 0.004927,
+     "median_deviation": 0.002154,
+     "mad": 0.002536,
+     "mean_abs_deviation": 0.004476,
+     "mad_weighted": 0.002034,
+     "iqr_shares": [
+      0.000913,
+      0.008297
+     ],
+     "min_deviation": [
+      -0.002773,
+      "FI"
+     ],
+     "max_abs_deviation": [
+      0.02221,
+      "DK"
+     ],
+     "n_above": 16,
+     "n_below": 12,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "HPR": {
+     "n": 28,
+     "weighted_aggregate": 0.00021,
+     "median_country": 0.0,
+     "median_deviation": -0.00021,
+     "mad": 0.00021,
+     "mean_abs_deviation": 0.000358,
+     "mad_weighted": 0.000195,
+     "iqr_shares": [
+      0.0,
+      0.000112
+     ],
+     "min_deviation": [
+      -0.00021,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.004574,
+      "HR"
+     ],
+     "n_above": 5,
+     "n_below": 23,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "OTH": {
+     "n": 28,
+     "weighted_aggregate": 0.014868,
+     "median_country": 0.003333,
+     "median_deviation": -0.011535,
+     "mad": 0.014771,
+     "mean_abs_deviation": 0.0294,
+     "mad_weighted": 0.02098,
+     "iqr_shares": [
+      0.0,
+      0.020215
+     ],
+     "min_deviation": [
+      -0.014868,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.240773,
+      "NL"
+     ],
+     "n_above": 8,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 24
+    }
+   },
+   "FAT": {
+    "IND": {
+     "n": 28,
+     "weighted_aggregate": 0.232566,
+     "median_country": 0.215168,
+     "median_deviation": -0.017398,
+     "mad": 0.081569,
+     "mean_abs_deviation": 0.107816,
+     "mad_weighted": 0.047728,
+     "iqr_shares": [
+      0.135606,
+      0.253167
+     ],
+     "min_deviation": [
+      -0.232566,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.517434,
+      "IE"
+     ],
+     "n_above": 10,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 11
+    },
+    "CON": {
+     "n": 28,
+     "weighted_aggregate": 0.189803,
+     "median_country": 0.214863,
+     "median_deviation": 0.025061,
+     "mad": 0.060197,
+     "mean_abs_deviation": 0.12774,
+     "mad_weighted": 0.045459,
+     "iqr_shares": [
+      0.149834,
+      0.292708
+     ],
+     "min_deviation": [
+      -0.189803,
+      "IE"
+     ],
+     "max_abs_deviation": [
+      0.610197,
+      "IS"
+     ],
+     "n_above": 16,
+     "n_below": 12,
+     "n_ties": 0,
+     "n_within_5pp": 12
+    },
+    "AGR": {
+     "n": 28,
+     "weighted_aggregate": 0.108224,
+     "median_country": 0.090909,
+     "median_deviation": -0.017315,
+     "mad": 0.048804,
+     "mean_abs_deviation": 0.077065,
+     "mad_weighted": 0.061686,
+     "iqr_shares": [
+      0.041259,
+      0.141468
+     ],
+     "min_deviation": [
+      -0.108224,
+      "DK"
+     ],
+     "max_abs_deviation": [
+      0.377213,
+      "AT"
+     ],
+     "n_above": 10,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 15
+    },
+    "SERV": {
+     "n": 28,
+     "weighted_aggregate": 0.08125,
+     "median_country": 0.038988,
+     "median_deviation": -0.042263,
+     "mad": 0.054398,
+     "mean_abs_deviation": 0.053303,
+     "mad_weighted": 0.064359,
+     "iqr_shares": [
+      0.0,
+      0.060898
+     ],
+     "min_deviation": [
+      -0.08125,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.125417,
+      "FR"
+     ],
+     "n_above": 5,
+     "n_below": 23,
+     "n_ties": 0,
+     "n_within_5pp": 13
+    },
+    "HLTH": {
+     "n": 28,
+     "weighted_aggregate": 0.010197,
+     "median_country": 0.0,
+     "median_deviation": -0.010197,
+     "mad": 0.010197,
+     "mean_abs_deviation": 0.017861,
+     "mad_weighted": 0.009934,
+     "iqr_shares": [
+      0.0,
+      0.000626
+     ],
+     "min_deviation": [
+      -0.010197,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.239803,
+      "LU"
+     ],
+     "n_above": 4,
+     "n_below": 24,
+     "n_ties": 0,
+     "n_within_5pp": 27
+    },
+    "PUB": {
+     "n": 28,
+     "weighted_aggregate": 0.292763,
+     "median_country": 0.27137,
+     "median_deviation": -0.021393,
+     "mad": 0.059059,
+     "mean_abs_deviation": 0.087723,
+     "mad_weighted": 0.06374,
+     "iqr_shares": [
+      0.220971,
+      0.322248
+     ],
+     "min_deviation": [
+      -0.292763,
+      "IS"
+     ],
+     "max_abs_deviation": [
+      -0.292763,
+      "IS"
+     ],
+     "n_above": 11,
+     "n_below": 17,
+     "n_ties": 0,
+     "n_within_5pp": 13
+    },
+    "HOM_IN": {
+     "n": 28,
+     "weighted_aggregate": 0.027632,
+     "median_country": 0.006173,
+     "median_deviation": -0.021459,
+     "mad": 0.027632,
+     "mean_abs_deviation": 0.019979,
+     "mad_weighted": 0.019296,
+     "iqr_shares": [
+      0.0,
+      0.021288
+     ],
+     "min_deviation": [
+      -0.027632,
+      "CY"
+     ],
+     "max_abs_deviation": [
+      0.036368,
+      "FR"
+     ],
+     "n_above": 6,
+     "n_below": 22,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "SPRT": {
+     "n": 28,
+     "weighted_aggregate": 0.003947,
+     "median_country": 0.0,
+     "median_deviation": -0.003947,
+     "mad": 0.003947,
+     "mean_abs_deviation": 0.005492,
+     "mad_weighted": 0.003048,
+     "iqr_shares": [
+      0.0,
+      0.000772
+     ],
+     "min_deviation": [
+      -0.003947,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.036053,
+      "NL"
+     ],
+     "n_above": 6,
+     "n_below": 22,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "AIR": {
+     "n": 28,
+     "weighted_aggregate": 0.020724,
+     "median_country": 0.004666,
+     "median_deviation": -0.016057,
+     "mad": 0.020724,
+     "mean_abs_deviation": 0.020659,
+     "mad_weighted": 0.013446,
+     "iqr_shares": [
+      0.0,
+      0.032556
+     ],
+     "min_deviation": [
+      -0.020724,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.062609,
+      "PT"
+     ],
+     "n_above": 10,
+     "n_below": 18,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    },
+    "UNDGRD": {
+     "n": 28,
+     "weighted_aggregate": 0.009868,
+     "median_country": 0.0,
+     "median_deviation": -0.009868,
+     "mad": 0.009868,
+     "mean_abs_deviation": 0.011244,
+     "mad_weighted": 0.012563,
+     "iqr_shares": [
+      0.0,
+      0.000692
+     ],
+     "min_deviation": [
+      -0.009868,
+      "BG"
+     ],
+     "max_abs_deviation": [
+      0.054132,
+      "PL"
+     ],
+     "n_above": 4,
+     "n_below": 24,
+     "n_ties": 0,
+     "n_within_5pp": 27
+    },
+    "WTR": {
+     "n": 28,
+     "weighted_aggregate": 0.015132,
+     "median_country": 0.0,
+     "median_deviation": -0.015132,
+     "mad": 0.015132,
+     "mean_abs_deviation": 0.024113,
+     "mad_weighted": 0.013747,
+     "iqr_shares": [
+      0.0,
+      0.01632
+     ],
+     "min_deviation": [
+      -0.015132,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.166686,
+      "NO"
+     ],
+     "n_above": 8,
+     "n_below": 20,
+     "n_ties": 0,
+     "n_within_5pp": 24
+    },
+    "HPR": {
+     "n": 28,
+     "weighted_aggregate": 0.000987,
+     "median_country": 0.0,
+     "median_deviation": -0.000987,
+     "mad": 0.000987,
+     "mean_abs_deviation": 0.002545,
+     "mad_weighted": 0.001238,
+     "iqr_shares": [
+      0.0,
+      0.0
+     ],
+     "min_deviation": [
+      -0.000987,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.044468,
+      "HR"
+     ],
+     "n_above": 3,
+     "n_below": 25,
+     "n_ties": 0,
+     "n_within_5pp": 28
+    },
+    "OTH": {
+     "n": 28,
+     "weighted_aggregate": 0.006908,
+     "median_country": 0.0,
+     "median_deviation": -0.006908,
+     "mad": 0.006908,
+     "mean_abs_deviation": 0.021843,
+     "mad_weighted": 0.010982,
+     "iqr_shares": [
+      0.0,
+      0.0
+     ],
+     "min_deviation": [
+      -0.006908,
+      "AT"
+     ],
+     "max_abs_deviation": [
+      0.193092,
+      "NL"
+     ],
+     "n_above": 5,
+     "n_below": 23,
+     "n_ties": 0,
+     "n_within_5pp": 26
+    }
+   }
+  }
+ },
+ "focus_categories": [
+  "PUB",
+  "CON",
+  "IND",
+  "SERV",
+  "HLTH",
+  "AGR"
+ ],
+ "checks_total": 317,
+ "checks_failed": []
+}
