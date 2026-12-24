@@ -56,6 +56,6 @@
 
 - 本清单为 v0.8 的 STROBE 报告完整性核查，对应稿件 L170 所写随投稿的 STROBE 清单，Safety Science 投稿版排版时可同文件复用。
 - Table S1（docx 与 pdf）与 Figure 1 至 5 的 PNG 与 TIFF 已落盘，待纳入 Safety Science 投稿包并核对包内文件与稿件引用一致。
-- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 目前为 50 个文件与稿件 v0.4，待同步 v0.8 稿件、Figure 5、Table S1 附表与阶段 2 新增结果 JSON 与脚本（v0.8 数据可得性声明已写仓库链接）。
-- 待完成：门 B 复评 v0.8（二厂商）、公开仓库同步、Safety Science 排版、门 A 逐页目检、门 C gate_text、paper_quality_gate，通过后投稿。
+- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 已同步至 v0.8（2026-12-24 20:52 轮，71 个文件 blob 匿名复核 71/71 一致，README 与稿件 v0.8 数字对账 0 失败，Table S1 附表与 Figure 5 已纳入）。
+- 门 B 复评 v0.8（二厂商）已完成（2026-12-24 20:56 轮，主审 deepseek-v4-pro 判 Major revision，二厂商 glm-4-flash 判 Major revision，记录 对抗自审_v08.md），余下待办：v0.9 处理 P0 三项（砍估计量层级、投稿包补齐实物、正文紧凑国家表）与 P1 三项，随后 Safety Science 排版、门 A 逐页目检、门 C gate_text、paper_quality_gate，通过后投稿。
 - 本清单只核报告完整性，未改稿件正文、表 1 至表 9、图件、阶段 2 数据与结果、文献、公开仓库、台账与投稿锁。
