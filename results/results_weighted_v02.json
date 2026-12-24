@@ -1,0 +1,660 @@
+{
+ "source": "wrkenv_panel.csv",
+ "weights": "official reported TOTAL per country-year",
+ "by_year": {
+  "2014": {
+   "D_GE4": {
+    "n": 26,
+    "n_countries": 26,
+    "sum_total": 3225315.0,
+    "sum_sum13": 2865126.0,
+    "weighted_total_denominator": {
+     "IND": 0.313293,
+     "CON": 0.09885,
+     "AGR": 0.03926,
+     "SERV": 0.187559,
+     "HLTH": 0.078757,
+     "PUB": 0.109237,
+     "HOM_IN": 0.02369,
+     "SPRT": 0.016761,
+     "AIR": 0.005128,
+     "UNDGRD": 0.002062,
+     "WTR": 0.002987,
+     "HPR": 0.000194,
+     "OTH": 0.010547
+    },
+    "weighted_sum13_denominator": {
+     "IND": 0.352678,
+     "CON": 0.111277,
+     "AGR": 0.044196,
+     "SERV": 0.211138,
+     "HLTH": 0.088658,
+     "PUB": 0.122969,
+     "HOM_IN": 0.026668,
+     "SPRT": 0.018868,
+     "AIR": 0.005773,
+     "UNDGRD": 0.002321,
+     "WTR": 0.003362,
+     "HPR": 0.000218,
+     "OTH": 0.011873
+    },
+    "unweighted_median_sum13": {
+     "IND": 0.370615,
+     "CON": 0.094835,
+     "AGR": 0.042276,
+     "SERV": 0.174085,
+     "HLTH": 0.044154,
+     "PUB": 0.131032,
+     "HOM_IN": 0.022578,
+     "SPRT": 0.008514,
+     "AIR": 0.003569,
+     "UNDGRD": 0.001027,
+     "WTR": 0.002672,
+     "HPR": 2.9e-05,
+     "OTH": 0.00332
+    },
+    "n_above_weighted": {
+     "IND": 16,
+     "CON": 10,
+     "AGR": 11,
+     "SERV": 7,
+     "HLTH": 6,
+     "PUB": 14,
+     "HOM_IN": 10,
+     "SPRT": 7,
+     "AIR": 4,
+     "UNDGRD": 12,
+     "WTR": 11,
+     "HPR": 6,
+     "OTH": 8
+    },
+    "iqr_sum13": {
+     "IND": [
+      0.270018,
+      0.445844
+     ],
+     "CON": [
+      0.062845,
+      0.137367
+     ],
+     "AGR": [
+      0.025264,
+      0.053554
+     ],
+     "SERV": [
+      0.137628,
+      0.210328
+     ],
+     "HLTH": [
+      0.033804,
+      0.07639
+     ],
+     "PUB": [
+      0.105851,
+      0.184598
+     ],
+     "HOM_IN": [
+      0.014106,
+      0.035254
+     ],
+     "SPRT": [
+      0.006392,
+      0.018985
+     ],
+     "AIR": [
+      0.001733,
+      0.005149
+     ],
+     "UNDGRD": [
+      0.00027,
+      0.005053
+     ],
+     "WTR": [
+      0.001173,
+      0.008837
+     ],
+     "HPR": [
+      0.0,
+      0.000176
+     ],
+     "OTH": [
+      0.000584,
+      0.025681
+     ]
+    }
+   },
+   "FAT": {
+    "n": 26,
+    "n_countries": 26,
+    "sum_total": 3781.0,
+    "sum_sum13": 3218.0,
+    "weighted_total_denominator": {
+     "IND": 0.170061,
+     "CON": 0.159217,
+     "AGR": 0.096535,
+     "SERV": 0.043904,
+     "HLTH": 0.004761,
+     "PUB": 0.286432,
+     "HOM_IN": 0.014282,
+     "SPRT": 0.002645,
+     "AIR": 0.02539,
+     "UNDGRD": 0.012166,
+     "WTR": 0.024332,
+     "HPR": 0.001058,
+     "OTH": 0.010315
+    },
+    "weighted_sum13_denominator": {
+     "IND": 0.199814,
+     "CON": 0.187073,
+     "AGR": 0.113424,
+     "SERV": 0.051585,
+     "HLTH": 0.005594,
+     "PUB": 0.336544,
+     "HOM_IN": 0.016781,
+     "SPRT": 0.003108,
+     "AIR": 0.029832,
+     "UNDGRD": 0.014295,
+     "WTR": 0.028589,
+     "HPR": 0.001243,
+     "OTH": 0.012119
+    },
+    "unweighted_median_sum13": {
+     "IND": 0.194643,
+     "CON": 0.186342,
+     "AGR": 0.082207,
+     "SERV": 0.037677,
+     "HLTH": 0.0,
+     "PUB": 0.347472,
+     "HOM_IN": 0.011687,
+     "SPRT": 0.0,
+     "AIR": 0.004184,
+     "UNDGRD": 0.0,
+     "WTR": 0.003677,
+     "HPR": 0.0,
+     "OTH": 0.0
+    },
+    "n_above_weighted": {
+     "IND": 13,
+     "CON": 13,
+     "AGR": 9,
+     "SERV": 9,
+     "HLTH": 5,
+     "PUB": 14,
+     "HOM_IN": 12,
+     "SPRT": 4,
+     "AIR": 8,
+     "UNDGRD": 6,
+     "WTR": 8,
+     "HPR": 2,
+     "OTH": 8
+    },
+    "iqr_sum13": {
+     "IND": [
+      0.146205,
+      0.229166
+     ],
+     "CON": [
+      0.146363,
+      0.214605
+     ],
+     "AGR": [
+      0.037965,
+      0.137456
+     ],
+     "SERV": [
+      0.018023,
+      0.062281
+     ],
+     "HLTH": [
+      0.0,
+      0.00377
+     ],
+     "PUB": [
+      0.258193,
+      0.395396
+     ],
+     "HOM_IN": [
+      0.0,
+      0.025037
+     ],
+     "SPRT": [
+      0.0,
+      0.0
+     ],
+     "AIR": [
+      0.0,
+      0.04758
+     ],
+     "UNDGRD": [
+      0.0,
+      0.006872
+     ],
+     "WTR": [
+      0.0,
+      0.040665
+     ],
+     "HPR": [
+      0.0,
+      0.0
+     ],
+     "OTH": [
+      0.0,
+      0.013222
+     ]
+    }
+   }
+  },
+  "2024": {
+   "D_GE4": {
+    "n": 28,
+    "n_countries": 28,
+    "sum_total": 2789467.0,
+    "sum_sum13": 2479809.0,
+    "weighted_total_denominator": {
+     "IND": 0.318684,
+     "CON": 0.106007,
+     "AGR": 0.050621,
+     "SERV": 0.180917,
+     "HLTH": 0.062247,
+     "PUB": 0.105264,
+     "HOM_IN": 0.028628,
+     "SPRT": 0.015579,
+     "AIR": 0.003582,
+     "UNDGRD": 0.001591,
+     "WTR": 0.002465,
+     "HPR": 0.000186,
+     "OTH": 0.013218
+    },
+    "weighted_sum13_denominator": {
+     "IND": 0.358478,
+     "CON": 0.119244,
+     "AGR": 0.056943,
+     "SERV": 0.203508,
+     "HLTH": 0.07002,
+     "PUB": 0.118409,
+     "HOM_IN": 0.032203,
+     "SPRT": 0.017525,
+     "AIR": 0.004029,
+     "UNDGRD": 0.00179,
+     "WTR": 0.002773,
+     "HPR": 0.000209,
+     "OTH": 0.014868
+    },
+    "unweighted_median_sum13": {
+     "IND": 0.379548,
+     "CON": 0.09821,
+     "AGR": 0.031344,
+     "SERV": 0.192783,
+     "HLTH": 0.058322,
+     "PUB": 0.138259,
+     "HOM_IN": 0.02612,
+     "SPRT": 0.008749,
+     "AIR": 0.002598,
+     "UNDGRD": 0.000872,
+     "WTR": 0.004927,
+     "HPR": 0.0,
+     "OTH": 0.003333
+    },
+    "n_above_weighted": {
+     "IND": 15,
+     "CON": 10,
+     "AGR": 5,
+     "SERV": 8,
+     "HLTH": 10,
+     "PUB": 16,
+     "HOM_IN": 9,
+     "SPRT": 9,
+     "AIR": 7,
+     "UNDGRD": 8,
+     "WTR": 16,
+     "HPR": 5,
+     "OTH": 8
+    },
+    "iqr_sum13": {
+     "IND": [
+      0.27057,
+      0.429851
+     ],
+     "CON": [
+      0.065823,
+      0.133723
+     ],
+     "AGR": [
+      0.020138,
+      0.045626
+     ],
+     "SERV": [
+      0.157234,
+      0.208992
+     ],
+     "HLTH": [
+      0.039907,
+      0.075432
+     ],
+     "PUB": [
+      0.107136,
+      0.177824
+     ],
+     "HOM_IN": [
+      0.015996,
+      0.036537
+     ],
+     "SPRT": [
+      0.005995,
+      0.019762
+     ],
+     "AIR": [
+      0.001112,
+      0.003999
+     ],
+     "UNDGRD": [
+      0.000307,
+      0.002292
+     ],
+     "WTR": [
+      0.000913,
+      0.008297
+     ],
+     "HPR": [
+      0.0,
+      0.000112
+     ],
+     "OTH": [
+      0.0,
+      0.020215
+     ]
+    }
+   },
+   "FAT": {
+    "n": 28,
+    "n_countries": 28,
+    "sum_total": 3371.0,
+    "sum_sum13": 3040.0,
+    "weighted_total_denominator": {
+     "IND": 0.20973,
+     "CON": 0.171166,
+     "AGR": 0.097597,
+     "SERV": 0.073272,
+     "HLTH": 0.009196,
+     "PUB": 0.264017,
+     "HOM_IN": 0.024918,
+     "SPRT": 0.00356,
+     "AIR": 0.018689,
+     "UNDGRD": 0.008899,
+     "WTR": 0.013646,
+     "HPR": 0.00089,
+     "OTH": 0.00623
+    },
+    "weighted_sum13_denominator": {
+     "IND": 0.232566,
+     "CON": 0.189803,
+     "AGR": 0.108224,
+     "SERV": 0.08125,
+     "HLTH": 0.010197,
+     "PUB": 0.292763,
+     "HOM_IN": 0.027632,
+     "SPRT": 0.003947,
+     "AIR": 0.020724,
+     "UNDGRD": 0.009868,
+     "WTR": 0.015132,
+     "HPR": 0.000987,
+     "OTH": 0.006908
+    },
+    "unweighted_median_sum13": {
+     "IND": 0.215168,
+     "CON": 0.214863,
+     "AGR": 0.090909,
+     "SERV": 0.038988,
+     "HLTH": 0.0,
+     "PUB": 0.27137,
+     "HOM_IN": 0.006173,
+     "SPRT": 0.0,
+     "AIR": 0.004666,
+     "UNDGRD": 0.0,
+     "WTR": 0.0,
+     "HPR": 0.0,
+     "OTH": 0.0
+    },
+    "n_above_weighted": {
+     "IND": 10,
+     "CON": 16,
+     "AGR": 10,
+     "SERV": 5,
+     "HLTH": 4,
+     "PUB": 11,
+     "HOM_IN": 6,
+     "SPRT": 6,
+     "AIR": 10,
+     "UNDGRD": 4,
+     "WTR": 8,
+     "HPR": 3,
+     "OTH": 5
+    },
+    "iqr_sum13": {
+     "IND": [
+      0.135606,
+      0.253167
+     ],
+     "CON": [
+      0.149834,
+      0.292708
+     ],
+     "AGR": [
+      0.041259,
+      0.141468
+     ],
+     "SERV": [
+      0.0,
+      0.060898
+     ],
+     "HLTH": [
+      0.0,
+      0.000626
+     ],
+     "PUB": [
+      0.220971,
+      0.322248
+     ],
+     "HOM_IN": [
+      0.0,
+      0.021288
+     ],
+     "SPRT": [
+      0.0,
+      0.000772
+     ],
+     "AIR": [
+      0.0,
+      0.032556
+     ],
+     "UNDGRD": [
+      0.0,
+      0.000692
+     ],
+     "WTR": [
+      0.0,
+      0.01632
+     ],
+     "HPR": [
+      0.0,
+      0.0
+     ],
+     "OTH": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "weighted_paired_diff": {
+  "2014": {
+   "n_pairs": 26,
+   "IND": {
+    "weighted_mean_diff": -0.174242,
+    "unweighted_median_diff": -0.198144
+   },
+   "CON": {
+    "weighted_mean_diff": 0.081621,
+    "unweighted_median_diff": 0.082174
+   },
+   "AGR": {
+    "weighted_mean_diff": 0.061245,
+    "unweighted_median_diff": 0.039651
+   },
+   "SERV": {
+    "weighted_mean_diff": -0.131874,
+    "unweighted_median_diff": -0.135079
+   },
+   "HLTH": {
+    "weighted_mean_diff": -0.072412,
+    "unweighted_median_diff": -0.043379
+   },
+   "PUB": {
+    "weighted_mean_diff": 0.19948,
+    "unweighted_median_diff": 0.176048
+   },
+   "HOM_IN": {
+    "weighted_mean_diff": -0.00887,
+    "unweighted_median_diff": -0.009608
+   },
+   "SPRT": {
+    "weighted_mean_diff": -0.011339,
+    "unweighted_median_diff": -0.008223
+   },
+   "AIR": {
+    "weighted_mean_diff": 0.022731,
+    "unweighted_median_diff": -0.000444
+   },
+   "UNDGRD": {
+    "weighted_mean_diff": 0.004853,
+    "unweighted_median_diff": -0.000184
+   },
+   "WTR": {
+    "weighted_mean_diff": 0.032891,
+    "unweighted_median_diff": 0.000858
+   },
+   "HPR": {
+    "weighted_mean_diff": 0.000849,
+    "unweighted_median_diff": 0.0
+   },
+   "OTH": {
+    "weighted_mean_diff": -0.004934,
+    "unweighted_median_diff": -0.001017
+   }
+  },
+  "2024": {
+   "n_pairs": 28,
+   "IND": {
+    "weighted_mean_diff": -0.12901,
+    "unweighted_median_diff": -0.167021
+   },
+   "CON": {
+    "weighted_mean_diff": 0.083031,
+    "unweighted_median_diff": 0.108577
+   },
+   "AGR": {
+    "weighted_mean_diff": 0.056399,
+    "unweighted_median_diff": 0.048065
+   },
+   "SERV": {
+    "weighted_mean_diff": -0.138104,
+    "unweighted_median_diff": -0.142538
+   },
+   "HLTH": {
+    "weighted_mean_diff": -0.059907,
+    "unweighted_median_diff": -0.056861
+   },
+   "PUB": {
+    "weighted_mean_diff": 0.173364,
+    "unweighted_median_diff": 0.139476
+   },
+   "HOM_IN": {
+    "weighted_mean_diff": -0.005751,
+    "unweighted_median_diff": -0.011811
+   },
+   "SPRT": {
+    "weighted_mean_diff": -0.010672,
+    "unweighted_median_diff": -0.006972
+   },
+   "AIR": {
+    "weighted_mean_diff": 0.016194,
+    "unweighted_median_diff": 0.003253
+   },
+   "UNDGRD": {
+    "weighted_mean_diff": 0.005264,
+    "unweighted_median_diff": -0.000348
+   },
+   "WTR": {
+    "weighted_mean_diff": 0.011787,
+    "unweighted_median_diff": -8.3e-05
+   },
+   "HPR": {
+    "weighted_mean_diff": 0.001096,
+    "unweighted_median_diff": 0.0
+   },
+   "OTH": {
+    "weighted_mean_diff": -0.003691,
+    "unweighted_median_diff": -0.00142
+   }
+  }
+ },
+ "coverage": {
+  "D_GE4": {
+   "valid": 298,
+   "cov_gt_1": 1,
+   "cov_eq_1": 44,
+   "cov_max": 1.000004,
+   "cov_gt_1_geos": [
+    {
+     "geo": "UK",
+     "year": 2016,
+     "cov_ge4": 1.0
+    }
+   ]
+  },
+  "FAT": {
+   "valid": 298,
+   "cov_gt_1": 1,
+   "cov_eq_1": 177,
+   "cov_max": 1.04,
+   "cov_gt_1_geos": [
+    {
+     "geo": "NL",
+     "year": 2021,
+     "cov_fat": 1.04
+    }
+   ]
+  }
+ },
+ "zero_sum13_countries": {
+  "2014": {
+   "ge4": [
+    "BE",
+    "EL",
+    "FI",
+    "IS",
+    "SE"
+   ],
+   "fat": [
+    "BE",
+    "EL",
+    "FI",
+    "IS",
+    "SE"
+   ]
+  },
+  "2024": {
+   "ge4": [
+    "BE",
+    "SE"
+   ],
+   "fat": [
+    "BE",
+    "SE"
+   ]
+  }
+ },
+ "checks_failed": [],
+ "checks_total": 56
+}
