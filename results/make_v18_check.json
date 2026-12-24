@@ -1,0 +1,12 @@
+{
+ "fails": [],
+ "chars": 88919,
+ "lines": 438,
+ "diff_chars_vs_v17": -73,
+ "diff_lines": [
+  1,
+  117,
+  437
+ ],
+ "caption_chars": 649
+}
