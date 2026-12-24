@@ -1,0 +1,988 @@
+{
+ "source": "wrkenv_panel.csv",
+ "denominator": "SUM13 (13-category sum, src_*), main denominator",
+ "sample": "same-country-year pairs with main_ge4 == 1 and main_fat == 1",
+ "n_pairs": 298,
+ "n_countries": 29,
+ "models": "A OLS cluster-robust CR1 (t, G-1 df), B GEE exchangeable Gaussian, C linear mixed model random intercept (profile REML, lambda grid plus bounded refinement), D year fixed effects OLS cluster-robust, E exclude flag_b_pair == 1, F country-mean Wilcoxon reference, G variance decomposition",
+ "seed": 20261224,
+ "by_category": {
+  "IND": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.156087,
+   "sd": 0.146326,
+   "median": -0.176877,
+   "q1": -0.251129,
+   "q3": -0.080554,
+   "A_ols_cluster": {
+    "beta": -0.156087,
+    "se": 0.021121,
+    "ci95": [
+     -0.199351,
+     -0.112823
+    ],
+    "p": 4.771260450187521e-08
+   },
+   "B_gee_exchangeable": {
+    "beta": -0.150921,
+    "se": 0.020229,
+    "ci95": [
+     -0.19057,
+     -0.111272
+    ],
+    "p": 8.616639459930002e-14,
+    "working_corr_alpha": 0.523227
+   },
+   "C_mixedlm_re": {
+    "beta": -0.150926,
+    "se": 0.020588,
+    "ci95": [
+     -0.191278,
+     -0.110575
+    ],
+    "p": 2.2870594307278225e-13,
+    "var_country": 0.011238,
+    "var_residual": 0.010323,
+    "icc": 0.521223,
+    "lambda": 1.088654122490784,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": -0.150926
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 16.8193,
+    "df": 10,
+    "p_joint": 0.078458297764044,
+    "reference_overall_mean": -0.153739
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.156858,
+    "se": 0.021401,
+    "ci95": [
+     -0.200695,
+     -0.11302
+    ],
+    "p": 5.5691047544445e-08
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": -0.157874,
+    "country_mean_positive": 1,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.021411,
+    "var_between_country_mean": 0.012204,
+    "mean_within_country_var": 0.014313,
+    "icc_from_variance_components": 0.331502
+   }
+  },
+  "CON": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.100854,
+   "sd": 0.168833,
+   "median": 0.089966,
+   "q1": 0.030816,
+   "q3": 0.147531,
+   "A_ols_cluster": {
+    "beta": 0.100854,
+    "se": 0.025504,
+    "ci95": [
+     0.04861,
+     0.153097
+    ],
+    "p": 0.0004748406314608823
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.108274,
+    "se": 0.026302,
+    "ci95": [
+     0.056723,
+     0.159825
+    ],
+    "p": 3.845329987148695e-05,
+    "working_corr_alpha": 0.583724
+   },
+   "C_mixedlm_re": {
+    "beta": 0.108468,
+    "se": 0.026823,
+    "ci95": [
+     0.055895,
+     0.16104
+    ],
+    "p": 5.2587648323942915e-05,
+    "var_country": 0.019753,
+    "var_residual": 0.010864,
+    "icc": 0.645162,
+    "lambda": 1.8181872178989087,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.108468
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 24.1017,
+    "df": 10,
+    "p_joint": 0.007335088188583527,
+    "reference_overall_mean": 0.104069
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.10096,
+    "se": 0.026376,
+    "ci95": [
+     0.046932,
+     0.154988
+    ],
+    "p": 0.0006655626651741268
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.099377,
+    "country_mean_positive": 25,
+    "wilcoxon_p": 0.0004,
+    "permutation_p": 0.0002,
+    "sign_test_p": 0.0001,
+    "q_wilcoxon_bh": 0.0006
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.028505,
+    "var_between_country_mean": 0.02121,
+    "mean_within_country_var": 0.013362,
+    "icc_from_variance_components": 0.531228
+   }
+  },
+  "AGR": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.067581,
+   "sd": 0.102874,
+   "median": 0.038447,
+   "q1": 0.0,
+   "q3": 0.091934,
+   "A_ols_cluster": {
+    "beta": 0.067581,
+    "se": 0.016126,
+    "ci95": [
+     0.034547,
+     0.100614
+    ],
+    "p": 0.0002515180828250289
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.064899,
+    "se": 0.015247,
+    "ci95": [
+     0.035016,
+     0.094782
+    ],
+    "p": 2.0759348122221807e-05,
+    "working_corr_alpha": 0.63407
+   },
+   "C_mixedlm_re": {
+    "beta": 0.064912,
+    "se": 0.015519,
+    "ci95": [
+     0.034494,
+     0.095329
+    ],
+    "p": 2.8813220392054362e-05,
+    "var_country": 0.006575,
+    "var_residual": 0.004007,
+    "icc": 0.621329,
+    "lambda": 1.6408125428243614,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.064912
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 19.9523,
+    "df": 10,
+    "p_joint": 0.029706663751253304,
+    "reference_overall_mean": 0.067277
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.070014,
+    "se": 0.01648,
+    "ci95": [
+     0.036257,
+     0.103772
+    ],
+    "p": 0.0002151343746861309
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.04468,
+    "country_mean_positive": 26,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.010583,
+    "var_between_country_mean": 0.006938,
+    "mean_within_country_var": 0.003775,
+    "icc_from_variance_components": 0.643334
+   }
+  },
+  "SERV": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.137183,
+   "sd": 0.076386,
+   "median": -0.134945,
+   "q1": -0.176746,
+   "q3": -0.103206,
+   "A_ols_cluster": {
+    "beta": -0.137183,
+    "se": 0.011924,
+    "ci95": [
+     -0.161609,
+     -0.112757
+    ],
+    "p": 4.002259483373314e-12
+   },
+   "B_gee_exchangeable": {
+    "beta": -0.140621,
+    "se": 0.011716,
+    "ci95": [
+     -0.163584,
+     -0.117657
+    ],
+    "p": 3.4688882472556825e-33,
+    "working_corr_alpha": 0.630375
+   },
+   "C_mixedlm_re": {
+    "beta": -0.140646,
+    "se": 0.011924,
+    "ci95": [
+     -0.164017,
+     -0.117275
+    ],
+    "p": 0.0,
+    "var_country": 0.003909,
+    "var_residual": 0.002098,
+    "icc": 0.650732,
+    "lambda": 1.8631286922420676,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": -0.140646
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 29.5261,
+    "df": 10,
+    "p_joint": 0.001023600175742434,
+    "reference_overall_mean": -0.139087
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.138316,
+    "se": 0.012688,
+    "ci95": [
+     -0.164306,
+     -0.112326
+    ],
+    "p": 1.3853111423552214e-11
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": -0.14101,
+    "country_mean_positive": 0,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.005835,
+    "var_between_country_mean": 0.004126,
+    "mean_within_country_var": 0.00207,
+    "icc_from_variance_components": 0.645177
+   }
+  },
+  "HLTH": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.058793,
+   "sd": 0.054073,
+   "median": -0.05156,
+   "q1": -0.075622,
+   "q3": -0.031596,
+   "A_ols_cluster": {
+    "beta": -0.058793,
+    "se": 0.008451,
+    "ci95": [
+     -0.076104,
+     -0.041483
+    ],
+    "p": 1.4534833946075858e-07
+   },
+   "B_gee_exchangeable": {
+    "beta": -0.060917,
+    "se": 0.008499,
+    "ci95": [
+     -0.077575,
+     -0.044258
+    ],
+    "p": 7.648339021589426e-13,
+    "working_corr_alpha": 0.630872
+   },
+   "C_mixedlm_re": {
+    "beta": -0.060951,
+    "se": 0.008656,
+    "ci95": [
+     -0.077917,
+     -0.043986
+    ],
+    "p": 1.902034085787818e-12,
+    "var_country": 0.002069,
+    "var_residual": 0.001014,
+    "icc": 0.67102,
+    "lambda": 2.039700265739037,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": -0.060951
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 42.8989,
+    "df": 10,
+    "p_joint": 5.184333880969838e-06,
+    "reference_overall_mean": -0.058906
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.057712,
+    "se": 0.008303,
+    "ci95": [
+     -0.07472,
+     -0.040703
+    ],
+    "p": 1.4787285634154782e-07
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": -0.054514,
+    "country_mean_positive": 1,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.002924,
+    "var_between_country_mean": 0.002192,
+    "mean_within_country_var": 0.000955,
+    "icc_from_variance_components": 0.673448
+   }
+  },
+  "PUB": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.1344,
+   "sd": 0.138172,
+   "median": 0.152779,
+   "q1": 0.060267,
+   "q3": 0.217382,
+   "A_ols_cluster": {
+    "beta": 0.1344,
+    "se": 0.019017,
+    "ci95": [
+     0.095445,
+     0.173356
+    ],
+    "p": 1.0926178721490459e-07
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.12862,
+    "se": 0.020695,
+    "ci95": [
+     0.088058,
+     0.169182
+    ],
+    "p": 5.133684134849888e-10,
+    "working_corr_alpha": 0.467658
+   },
+   "C_mixedlm_re": {
+    "beta": 0.128277,
+    "se": 0.02124,
+    "ci95": [
+     0.086647,
+     0.169907
+    ],
+    "p": 1.5474210801613708e-09,
+    "var_country": 0.012167,
+    "var_residual": 0.008964,
+    "icc": 0.575803,
+    "lambda": 1.3573945982319484,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.128277
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 17.5508,
+    "df": 10,
+    "p_joint": 0.06303047575885379,
+    "reference_overall_mean": 0.131617
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.136608,
+    "se": 0.019225,
+    "ci95": [
+     0.097227,
+     0.175989
+    ],
+    "p": 9.894334592996627e-08
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.171302,
+    "country_mean_positive": 25,
+    "wilcoxon_p": 0.0001,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0001,
+    "q_wilcoxon_bh": 0.0002
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.019092,
+    "var_between_country_mean": 0.013598,
+    "mean_within_country_var": 0.008672,
+    "icc_from_variance_components": 0.545793
+   }
+  },
+  "HOM_IN": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.013738,
+   "sd": 0.036377,
+   "median": -0.011488,
+   "q1": -0.023241,
+   "q3": -0.003491,
+   "A_ols_cluster": {
+    "beta": -0.013738,
+    "se": 0.005123,
+    "ci95": [
+     -0.024232,
+     -0.003245
+    ],
+    "p": 0.012142535815646765
+   },
+   "B_gee_exchangeable": {
+    "beta": -0.013895,
+    "se": 0.004788,
+    "ci95": [
+     -0.02328,
+     -0.00451
+    ],
+    "p": 0.0037086939619967118,
+    "working_corr_alpha": 0.490757
+   },
+   "C_mixedlm_re": {
+    "beta": -0.013892,
+    "se": 0.004876,
+    "ci95": [
+     -0.023449,
+     -0.004336
+    ],
+    "p": 0.004382826715047861,
+    "var_country": 0.000619,
+    "var_residual": 0.000695,
+    "icc": 0.470913,
+    "lambda": 0.8900466122644192,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": -0.013892
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 7.4644,
+    "df": 10,
+    "p_joint": 0.6809946148718817,
+    "reference_overall_mean": -0.014566
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.013482,
+    "se": 0.004963,
+    "ci95": [
+     -0.023648,
+     -0.003317
+    ],
+    "p": 0.011173226066430387
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": -0.009134,
+    "country_mean_positive": 3,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.001323,
+    "var_between_country_mean": 0.000677,
+    "mean_within_country_var": 0.000654,
+    "icc_from_variance_components": 0.505806
+   }
+  },
+  "SPRT": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.004549,
+   "sd": 0.031091,
+   "median": -0.006824,
+   "q1": -0.013104,
+   "q3": -0.001684,
+   "A_ols_cluster": {
+    "beta": -0.004549,
+    "se": 0.001964,
+    "ci95": [
+     -0.008571,
+     -0.000526
+    ],
+    "p": 0.028089125545766303
+   },
+   "B_gee_exchangeable": {
+    "beta": -0.004417,
+    "se": 0.002011,
+    "ci95": [
+     -0.008359,
+     -0.000474
+    ],
+    "p": 0.028116862321547868,
+    "working_corr_alpha": 0.016035
+   },
+   "C_mixedlm_re": {
+    "beta": -0.004182,
+    "se": 0.002204,
+    "ci95": [
+     -0.008502,
+     0.000139
+    ],
+    "p": 0.05781967957004497,
+    "var_country": 5e-05,
+    "var_residual": 0.000924,
+    "icc": 0.051122,
+    "lambda": 0.05387571148598785,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": -0.004031
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 29.6824,
+    "df": 10,
+    "p_joint": 0.0009653051986705519,
+    "reference_overall_mean": -0.004065
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.004343,
+    "se": 0.002163,
+    "ci95": [
+     -0.008774,
+     8.7e-05
+    ],
+    "p": 0.054379872861488446
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": -0.004456,
+    "country_mean_positive": 5,
+    "wilcoxon_p": 0.0021,
+    "permutation_p": 0.4436,
+    "sign_test_p": 0.0015,
+    "q_wilcoxon_bh": 0.0027
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.000967,
+    "var_between_country_mean": 0.000288,
+    "mean_within_country_var": 0.001878,
+    "icc_from_variance_components": -0.942505
+   }
+  },
+  "AIR": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.020689,
+   "sd": 0.043793,
+   "median": 0.000149,
+   "q1": -0.001957,
+   "q3": 0.024034,
+   "A_ols_cluster": {
+    "beta": 0.020689,
+    "se": 0.004363,
+    "ci95": [
+     0.011752,
+     0.029626
+    ],
+    "p": 5.6107861860639026e-05
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.020798,
+    "se": 0.004252,
+    "ci95": [
+     0.012463,
+     0.029133
+    ],
+    "p": 1.0044608179445444e-06,
+    "working_corr_alpha": 0.193696
+   },
+   "C_mixedlm_re": {
+    "beta": 0.0208,
+    "se": 0.004328,
+    "ci95": [
+     0.012317,
+     0.029283
+    ],
+    "p": 1.5418245091769478e-06,
+    "var_country": 0.000388,
+    "var_residual": 0.001541,
+    "icc": 0.201187,
+    "lambda": 0.2518573522508161,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.0208
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 16.8061,
+    "df": 10,
+    "p_joint": 0.07876682844199168,
+    "reference_overall_mean": 0.020764
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.02064,
+    "se": 0.004777,
+    "ci95": [
+     0.010855,
+     0.030425
+    ],
+    "p": 0.00017691445356807797
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.01328,
+    "country_mean_positive": 26,
+    "wilcoxon_p": 0.0,
+    "permutation_p": 0.0,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.001918,
+    "var_between_country_mean": 0.000548,
+    "mean_within_country_var": 0.001898,
+    "icc_from_variance_components": 0.010585
+   }
+  },
+  "UNDGRD": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.004463,
+   "sd": 0.018567,
+   "median": -0.000198,
+   "q1": -0.001199,
+   "q3": 0.001849,
+   "A_ols_cluster": {
+    "beta": 0.004463,
+    "se": 0.002289,
+    "ci95": [
+     -0.000225,
+     0.009151
+    ],
+    "p": 0.061233321948491924
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.004312,
+    "se": 0.002148,
+    "ci95": [
+     0.000103,
+     0.008521
+    ],
+    "p": 0.04467614098074973,
+    "working_corr_alpha": 0.351753
+   },
+   "C_mixedlm_re": {
+    "beta": 0.004314,
+    "se": 0.002187,
+    "ci95": [
+     2.7e-05,
+     0.008601
+    ],
+    "p": 0.04857339117240289,
+    "var_country": 0.000116,
+    "var_residual": 0.000228,
+    "icc": 0.336869,
+    "lambda": 0.5079972850768181,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.004314
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 13.0026,
+    "df": 10,
+    "p_joint": 0.22352884529536154,
+    "reference_overall_mean": 0.004299
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.004628,
+    "se": 0.002414,
+    "ci95": [
+     -0.000316,
+     0.009573
+    ],
+    "p": 0.06544027768892047
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.001109,
+    "country_mean_positive": 17,
+    "wilcoxon_p": 0.0345,
+    "permutation_p": 0.0349,
+    "sign_test_p": 0.2478,
+    "q_wilcoxon_bh": 0.0408
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.000345,
+    "var_between_country_mean": 0.000135,
+    "mean_within_country_var": 0.000212,
+    "icc_from_variance_components": 0.384483
+   }
+  },
+  "WTR": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.043591,
+   "sd": 0.148081,
+   "median": 0.001047,
+   "q1": -0.00142,
+   "q3": 0.025758,
+   "A_ols_cluster": {
+    "beta": 0.043591,
+    "se": 0.026547,
+    "ci95": [
+     -0.010789,
+     0.097971
+    ],
+    "p": 0.11177883418526492
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.041278,
+    "se": 0.024513,
+    "ci95": [
+     -0.006767,
+     0.089323
+    ],
+    "p": 0.09220060356274866,
+    "working_corr_alpha": 0.860041
+   },
+   "C_mixedlm_re": {
+    "beta": 0.041296,
+    "se": 0.024959,
+    "ci95": [
+     -0.007623,
+     0.090216
+    ],
+    "p": 0.09801905729459515,
+    "var_country": 0.017683,
+    "var_residual": 0.003729,
+    "icc": 0.825844,
+    "lambda": 4.741981537364751,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.041296
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 7.708,
+    "df": 10,
+    "p_joint": 0.6573388697582719,
+    "reference_overall_mean": 0.042805
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.040345,
+    "se": 0.022956,
+    "ci95": [
+     -0.006679,
+     0.087369
+    ],
+    "p": 0.08976642060486287
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.0102,
+    "country_mean_positive": 25,
+    "wilcoxon_p": 0.0001,
+    "permutation_p": 0.0001,
+    "sign_test_p": 0.0,
+    "q_wilcoxon_bh": 0.0002
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.021928,
+    "var_between_country_mean": 0.017986,
+    "mean_within_country_var": 0.003478,
+    "icc_from_variance_components": 0.841395
+   }
+  },
+  "HPR": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": 0.000927,
+   "sd": 0.012078,
+   "median": 0.0,
+   "q1": -0.000128,
+   "q3": 0.0,
+   "A_ols_cluster": {
+    "beta": 0.000927,
+    "se": 0.000648,
+    "ci95": [
+     -0.000401,
+     0.002255
+    ],
+    "p": 0.16397800795504225
+   },
+   "B_gee_exchangeable": {
+    "beta": 0.000926,
+    "se": 0.000641,
+    "ci95": [
+     -0.00033,
+     0.002183
+    ],
+    "p": 0.14847068537763627,
+    "working_corr_alpha": -0.017448
+   },
+   "C_mixedlm_re": {
+    "beta": 0.000927,
+    "se": 0.0007,
+    "ci95": [
+     -0.000445,
+     0.002298
+    ],
+    "p": 0.18531633777057688,
+    "var_country": 0.0,
+    "var_residual": 0.000146,
+    "icc": 0.0,
+    "lambda": 0.0,
+    "boundary_var_country_zero": true,
+    "statsmodels_mixedlm_beta": null
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 14.3423,
+    "df": 10,
+    "p_joint": 0.15794275220831877,
+    "reference_overall_mean": 0.001036
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": 0.00109,
+    "se": 0.000742,
+    "ci95": [
+     -0.000429,
+     0.002609
+    ],
+    "p": 0.15283967050950983
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.0,
+    "country_mean_positive": 11,
+    "wilcoxon_p": 0.1615,
+    "permutation_p": 0.0235,
+    "sign_test_p": 0.8388,
+    "q_wilcoxon_bh": 0.175
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.000146,
+    "var_between_country_mean": 1.1e-05,
+    "mean_within_country_var": 0.00014,
+    "icc_from_variance_components": 0.04237
+   }
+  },
+  "OTH": {
+   "n_pairs": 298,
+   "n_countries": 29,
+   "mean": -0.002154,
+   "sd": 0.07364,
+   "median": -0.000559,
+   "q1": -0.004929,
+   "q3": 0.0,
+   "A_ols_cluster": {
+    "beta": -0.002154,
+    "se": 0.01016,
+    "ci95": [
+     -0.022965,
+     0.018657
+    ],
+    "p": 0.8336501719322266
+   },
+   "B_gee_exchangeable": {
+    "beta": 7.3e-05,
+    "se": 0.010324,
+    "ci95": [
+     -0.020162,
+     0.020308
+    ],
+    "p": 0.9943644683697265,
+    "working_corr_alpha": 0.468706
+   },
+   "C_mixedlm_re": {
+    "beta": 0.000134,
+    "se": 0.01052,
+    "ci95": [
+     -0.020486,
+     0.020753
+    ],
+    "p": 0.9898718806730848,
+    "var_country": 0.00293,
+    "var_residual": 0.002735,
+    "icc": 0.517205,
+    "lambda": 1.0712739940302562,
+    "boundary_var_country_zero": false,
+    "statsmodels_mixedlm_beta": 0.000134
+   },
+   "D_year_fe_cluster": {
+    "wald_chi2": 20.0973,
+    "df": 10,
+    "p_joint": 0.02834587824150192,
+    "reference_overall_mean": -0.001506
+   },
+   "E_exclude_b_cluster": {
+    "n_pairs": 264,
+    "n_countries": 29,
+    "beta": -0.003574,
+    "se": 0.008627,
+    "ci95": [
+     -0.021247,
+     0.014098
+    ],
+    "p": 0.6818169162113122
+   },
+   "F_country_mean_reference": {
+    "n_country_units": 29,
+    "country_mean_median": 0.0,
+    "country_mean_positive": 10,
+    "wilcoxon_p": 0.3173,
+    "permutation_p": 0.9939,
+    "sign_test_p": 0.5413,
+    "q_wilcoxon_bh": 0.3173
+   },
+   "G_variance_decomposition": {
+    "var_total": 0.005423,
+    "var_between_country_mean": 0.003255,
+    "mean_within_country_var": 0.002996,
+    "icc_from_variance_components": 0.447546
+   }
+  }
+ },
+ "checks_total": 188,
+ "checks_failed": []
+}
