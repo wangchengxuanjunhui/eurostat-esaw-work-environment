@@ -1,7 +1,8 @@
 {
   "figure": "Figure5",
-  "version": "v0.13",
-  "script": "_src/round010_wrkenv/make_figure5_v013.py",
+  "version": "v0.18",
+  "script": "_src/round010_wrkenv/make_figure5_v018.py",
+  "redesign": "small multiples split by severity (6 panels; Gate B v0.16 P1-4)",
   "data_source": "阶段2-Eurostat作业环境/wrkenv_panel.csv + results_dispersion_v03.json + results_weighted_v02.json + 阶段3 table_s10_all13_data.json (Wilson 95% intervals)",
   "assertions_total": 873,
   "assertions_failed": 0,
