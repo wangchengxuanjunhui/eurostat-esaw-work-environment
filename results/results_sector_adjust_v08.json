@@ -1,0 +1,3137 @@
+{
+  "generated": "2026-12-24",
+  "script": "analyze_sector_adjust_v08.py",
+  "dataset": "hsw_ph3_02 (NACE Rev.2 1-digit sections A-U plus UNK, unit NR, sex T, age TOTAL)",
+  "cache": [
+    "_cache/hsw_ph3_02_NR_nace_2014.json",
+    "_cache/hsw_ph3_02_NR_nace_2024.json"
+  ],
+  "data_updated": "2026-10-21",
+  "seed": 20261224,
+  "bootstrap_B": 2000,
+  "broad7": {
+    "AGR": [
+      "A"
+    ],
+    "IND": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "CON": [
+      "F"
+    ],
+    "TRADE": [
+      "G",
+      "H",
+      "I"
+    ],
+    "BUS": [
+      "J",
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "PUBLIC": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+    ],
+    "UNK": [
+      "UNK"
+    ]
+  },
+  "coverage": {
+    "2014_D_GE4": {
+      "n": 26,
+      "basis": "sum of wrkenv TOTAL by NACE section A-U plus UNK divided by panel total",
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0002,
+      "below_0_95": []
+    },
+    "2014_FAT": {
+      "n": 26,
+      "basis": "sum of wrkenv TOTAL by NACE section A-U plus UNK divided by panel total",
+      "median": 1.0,
+      "min": 0.9778,
+      "max": 1.0,
+      "below_0_95": []
+    },
+    "2024_D_GE4": {
+      "n": 28,
+      "basis": "sum of wrkenv TOTAL by NACE section A-U plus UNK divided by panel total",
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0004,
+      "below_0_95": []
+    },
+    "2024_FAT": {
+      "n": 28,
+      "basis": "sum of wrkenv TOTAL by NACE section A-U plus UNK divided by panel total",
+      "median": 1.0,
+      "min": 0.9615,
+      "max": 1.0,
+      "below_0_95": []
+    }
+  },
+  "sector_mix": {
+    "2014_D_GE4": {
+      "AGR": {
+        "median": 0.03562,
+        "q1": 0.022213,
+        "q3": 0.05601
+      },
+      "IND": {
+        "median": 0.260856,
+        "q1": 0.18091,
+        "q3": 0.373071
+      },
+      "CON": {
+        "median": 0.113767,
+        "q1": 0.081171,
+        "q3": 0.126811
+      },
+      "TRADE": {
+        "median": 0.256027,
+        "q1": 0.223326,
+        "q3": 0.282404
+      },
+      "BUS": {
+        "median": 0.082254,
+        "q1": 0.066299,
+        "q3": 0.093078
+      },
+      "PUBLIC": {
+        "median": 0.169724,
+        "q1": 0.135352,
+        "q3": 0.226326
+      },
+      "UNK": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.006459
+      }
+    },
+    "2014_FAT": {
+      "AGR": {
+        "median": 0.123476,
+        "q1": 0.067568,
+        "q3": 0.182163
+      },
+      "IND": {
+        "median": 0.176907,
+        "q1": 0.111111,
+        "q3": 0.2125
+      },
+      "CON": {
+        "median": 0.20992,
+        "q1": 0.180328,
+        "q3": 0.234568
+      },
+      "TRADE": {
+        "median": 0.272166,
+        "q1": 0.227969,
+        "q3": 0.338912
+      },
+      "BUS": {
+        "median": 0.074534,
+        "q1": 0.045455,
+        "q3": 0.098765
+      },
+      "PUBLIC": {
+        "median": 0.067228,
+        "q1": 0.0375,
+        "q3": 0.101868
+      },
+      "UNK": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.015873
+      }
+    },
+    "2024_D_GE4": {
+      "AGR": {
+        "median": 0.028775,
+        "q1": 0.01756,
+        "q3": 0.047651
+      },
+      "IND": {
+        "median": 0.249035,
+        "q1": 0.151792,
+        "q3": 0.338672
+      },
+      "CON": {
+        "median": 0.121007,
+        "q1": 0.082634,
+        "q3": 0.142803
+      },
+      "TRADE": {
+        "median": 0.262759,
+        "q1": 0.239205,
+        "q3": 0.297213
+      },
+      "BUS": {
+        "median": 0.086817,
+        "q1": 0.06319,
+        "q3": 0.114026
+      },
+      "PUBLIC": {
+        "median": 0.178392,
+        "q1": 0.159182,
+        "q3": 0.229635
+      },
+      "UNK": {
+        "median": 9.8e-05,
+        "q1": 0.0,
+        "q3": 0.009309
+      }
+    },
+    "2024_FAT": {
+      "AGR": {
+        "median": 0.135339,
+        "q1": 0.064516,
+        "q3": 0.175
+      },
+      "IND": {
+        "median": 0.188148,
+        "q1": 0.133333,
+        "q3": 0.228571
+      },
+      "CON": {
+        "median": 0.237632,
+        "q1": 0.165049,
+        "q3": 0.309091
+      },
+      "TRADE": {
+        "median": 0.25676,
+        "q1": 0.2,
+        "q3": 0.309091
+      },
+      "BUS": {
+        "median": 0.060221,
+        "q1": 0.0,
+        "q3": 0.096
+      },
+      "PUBLIC": {
+        "median": 0.057316,
+        "q1": 0.0,
+        "q3": 0.111111
+      },
+      "UNK": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0
+      }
+    }
+  },
+  "composition": {
+    "2014_D_GE4": {
+      "n": 26,
+      "pooled_reference": {
+        "PUB": 0.12297,
+        "CON": 0.111276,
+        "IND": 0.352675,
+        "AGR": 0.044199,
+        "SERV": 0.211135,
+        "HLTH": 0.088659
+      },
+      "focus": {
+        "PUB": {
+          "obs_median": 0.131032,
+          "exp_from_sector_mix_median": 0.125139,
+          "adj_median": 0.129458,
+          "median_shift_adj_minus_obs": -0.001574,
+          "median_abs_country_shift": 0.008296,
+          "max_abs_country_shift": 0.025558,
+          "max_abs_country": "EE",
+          "median_abs_composition_shift": 0.008296,
+          "spearman_obs_adj": 0.9549,
+          "top3_obs": [
+            "HU",
+            "BG",
+            "DK"
+          ],
+          "top3_adj": [
+            "HU",
+            "BG",
+            "UK"
+          ]
+        },
+        "CON": {
+          "obs_median": 0.094835,
+          "exp_from_sector_mix_median": 0.1061,
+          "adj_median": 0.090872,
+          "median_shift_adj_minus_obs": -0.003963,
+          "median_abs_country_shift": 0.019517,
+          "max_abs_country_shift": 0.132569,
+          "max_abs_country": "LU",
+          "median_abs_composition_shift": 0.019517,
+          "spearman_obs_adj": 0.827,
+          "top3_obs": [
+            "DK",
+            "LU",
+            "CH"
+          ],
+          "top3_adj": [
+            "DK",
+            "LU",
+            "CH"
+          ]
+        },
+        "IND": {
+          "obs_median": 0.370615,
+          "exp_from_sector_mix_median": 0.379163,
+          "adj_median": 0.341461,
+          "median_shift_adj_minus_obs": -0.029154,
+          "median_abs_country_shift": 0.058691,
+          "max_abs_country_shift": 0.162234,
+          "max_abs_country": "CZ",
+          "median_abs_composition_shift": 0.05869,
+          "spearman_obs_adj": 0.8797,
+          "top3_obs": [
+            "SK",
+            "CZ",
+            "EE"
+          ],
+          "top3_adj": [
+            "SK",
+            "LT",
+            "DE"
+          ]
+        }
+      }
+    },
+    "2014_FAT": {
+      "n": 26,
+      "pooled_reference": {
+        "PUB": 0.336757,
+        "CON": 0.187364,
+        "IND": 0.200124,
+        "AGR": 0.11329,
+        "SERV": 0.051354,
+        "HLTH": 0.005602
+      },
+      "focus": {
+        "PUB": {
+          "obs_median": 0.347472,
+          "exp_from_sector_mix_median": 0.333902,
+          "adj_median": 0.339164,
+          "median_shift_adj_minus_obs": -0.008308,
+          "median_abs_country_shift": 0.031055,
+          "max_abs_country_shift": 0.13379,
+          "max_abs_country": "IE",
+          "median_abs_composition_shift": 0.031055,
+          "spearman_obs_adj": 0.8755,
+          "top3_obs": [
+            "HR",
+            "LU",
+            "UK"
+          ],
+          "top3_adj": [
+            "HR",
+            "CZ",
+            "IT"
+          ]
+        },
+        "CON": {
+          "obs_median": 0.186342,
+          "exp_from_sector_mix_median": 0.174482,
+          "adj_median": 0.195677,
+          "median_shift_adj_minus_obs": 0.009335,
+          "median_abs_country_shift": 0.024142,
+          "max_abs_country_shift": 0.086013,
+          "max_abs_country": "IE",
+          "median_abs_composition_shift": 0.024142,
+          "spearman_obs_adj": 0.8522,
+          "top3_obs": [
+            "MT",
+            "DK",
+            "PT"
+          ],
+          "top3_adj": [
+            "MT",
+            "DK",
+            "PT"
+          ]
+        },
+        "IND": {
+          "obs_median": 0.194643,
+          "exp_from_sector_mix_median": 0.192165,
+          "adj_median": 0.205709,
+          "median_shift_adj_minus_obs": 0.011066,
+          "median_abs_country_shift": 0.028506,
+          "max_abs_country_shift": 0.092722,
+          "max_abs_country": "EE",
+          "median_abs_composition_shift": 0.028506,
+          "spearman_obs_adj": 0.8411,
+          "top3_obs": [
+            "NL",
+            "BG",
+            "LV"
+          ],
+          "top3_adj": [
+            "NL",
+            "LT",
+            "LV"
+          ]
+        }
+      }
+    },
+    "2024_D_GE4": {
+      "n": 28,
+      "pooled_reference": {
+        "PUB": 0.118411,
+        "CON": 0.119244,
+        "IND": 0.358476,
+        "AGR": 0.056942,
+        "SERV": 0.203507,
+        "HLTH": 0.07002
+      },
+      "focus": {
+        "PUB": {
+          "obs_median": 0.138259,
+          "exp_from_sector_mix_median": 0.118801,
+          "adj_median": 0.138826,
+          "median_shift_adj_minus_obs": 0.000567,
+          "median_abs_country_shift": 0.007203,
+          "max_abs_country_shift": 0.024038,
+          "max_abs_country": "IS",
+          "median_abs_composition_shift": 0.007203,
+          "spearman_obs_adj": 0.965,
+          "top3_obs": [
+            "EL",
+            "IS",
+            "HU"
+          ],
+          "top3_adj": [
+            "EL",
+            "IS",
+            "HU"
+          ]
+        },
+        "CON": {
+          "obs_median": 0.09821,
+          "exp_from_sector_mix_median": 0.109578,
+          "adj_median": 0.107039,
+          "median_shift_adj_minus_obs": 0.008829,
+          "median_abs_country_shift": 0.022568,
+          "max_abs_country_shift": 0.10455,
+          "max_abs_country": "LU",
+          "median_abs_composition_shift": 0.022568,
+          "spearman_obs_adj": 0.9037,
+          "top3_obs": [
+            "DK",
+            "LU",
+            "CH"
+          ],
+          "top3_adj": [
+            "DK",
+            "LU",
+            "CH"
+          ]
+        },
+        "IND": {
+          "obs_median": 0.379548,
+          "exp_from_sector_mix_median": 0.380295,
+          "adj_median": 0.34907,
+          "median_shift_adj_minus_obs": -0.030478,
+          "median_abs_country_shift": 0.064685,
+          "max_abs_country_shift": 0.121543,
+          "max_abs_country": "SK",
+          "median_abs_composition_shift": 0.064685,
+          "spearman_obs_adj": 0.8128,
+          "top3_obs": [
+            "LT",
+            "SK",
+            "CZ"
+          ],
+          "top3_adj": [
+            "LT",
+            "CZ",
+            "SK"
+          ]
+        }
+      }
+    },
+    "2024_FAT": {
+      "n": 28,
+      "pooled_reference": {
+        "PUB": 0.292819,
+        "CON": 0.190053,
+        "IND": 0.233202,
+        "AGR": 0.108366,
+        "SERV": 0.081028,
+        "HLTH": 0.010211
+      },
+      "focus": {
+        "PUB": {
+          "obs_median": 0.27137,
+          "exp_from_sector_mix_median": 0.273908,
+          "adj_median": 0.295071,
+          "median_shift_adj_minus_obs": 0.023701,
+          "median_abs_country_shift": 0.029149,
+          "max_abs_country_shift": 0.150844,
+          "max_abs_country": "MT",
+          "median_abs_composition_shift": 0.029149,
+          "spearman_obs_adj": 0.9259,
+          "top3_obs": [
+            "IT",
+            "NO",
+            "SK"
+          ],
+          "top3_adj": [
+            "IT",
+            "NO",
+            "SK"
+          ]
+        },
+        "CON": {
+          "obs_median": 0.214863,
+          "exp_from_sector_mix_median": 0.201784,
+          "adj_median": 0.204785,
+          "median_shift_adj_minus_obs": -0.010078,
+          "median_abs_country_shift": 0.035768,
+          "max_abs_country_shift": 0.194902,
+          "max_abs_country": "IS",
+          "median_abs_composition_shift": 0.035768,
+          "spearman_obs_adj": 0.7773,
+          "top3_obs": [
+            "IS",
+            "MT",
+            "DK"
+          ],
+          "top3_adj": [
+            "DK",
+            "IS",
+            "MT"
+          ]
+        },
+        "IND": {
+          "obs_median": 0.215168,
+          "exp_from_sector_mix_median": 0.235821,
+          "adj_median": 0.208103,
+          "median_shift_adj_minus_obs": -0.007065,
+          "median_abs_country_shift": 0.018929,
+          "max_abs_country_shift": 0.102738,
+          "max_abs_country": "DK",
+          "median_abs_composition_shift": 0.018929,
+          "spearman_obs_adj": 0.9017,
+          "top3_obs": [
+            "IE",
+            "LT",
+            "NL"
+          ],
+          "top3_adj": [
+            "IE",
+            "LT",
+            "NL"
+          ]
+        }
+      }
+    }
+  },
+  "paired_diff": {
+    "2014": {
+      "n": 26,
+      "unadjusted": {
+        "PUB": {
+          "median": 0.176048,
+          "ci95": [
+            0.129872,
+            0.242846
+          ],
+          "n_pos": 23,
+          "n_neg": 3,
+          "n": 26
+        },
+        "CON": {
+          "median": 0.082174,
+          "ci95": [
+            0.057794,
+            0.098422
+          ],
+          "n_pos": 20,
+          "n_neg": 6,
+          "n": 26
+        },
+        "IND": {
+          "median": -0.198144,
+          "ci95": [
+            -0.253419,
+            -0.135892
+          ],
+          "n_pos": 1,
+          "n_neg": 24,
+          "n": 26
+        }
+      },
+      "adjusted": {
+        "PUB": {
+          "median": 0.181789,
+          "ci95": [
+            0.146914,
+            0.228823
+          ],
+          "n_pos": 24,
+          "n_neg": 2,
+          "n": 26,
+          "n_same_sign_as_unadj": 25
+        },
+        "CON": {
+          "median": 0.085366,
+          "ci95": [
+            0.045913,
+            0.100331
+          ],
+          "n_pos": 24,
+          "n_neg": 2,
+          "n": 26,
+          "n_same_sign_as_unadj": 22
+        },
+        "IND": {
+          "median": -0.15887,
+          "ci95": [
+            -0.173406,
+            -0.111088
+          ],
+          "n_pos": 1,
+          "n_neg": 25,
+          "n": 26,
+          "n_same_sign_as_unadj": 25
+        }
+      },
+      "median_shift_pp": {
+        "PUB": 0.005741,
+        "CON": 0.003192,
+        "IND": 0.039274
+      }
+    },
+    "2024": {
+      "n": 28,
+      "unadjusted": {
+        "PUB": {
+          "median": 0.139476,
+          "ci95": [
+            0.106866,
+            0.176131
+          ],
+          "n_pos": 24,
+          "n_neg": 4,
+          "n": 28
+        },
+        "CON": {
+          "median": 0.108577,
+          "ci95": [
+            0.052782,
+            0.15564
+          ],
+          "n_pos": 24,
+          "n_neg": 4,
+          "n": 28
+        },
+        "IND": {
+          "median": -0.167021,
+          "ci95": [
+            -0.20575,
+            -0.094376
+          ],
+          "n_pos": 2,
+          "n_neg": 25,
+          "n": 28
+        }
+      },
+      "adjusted": {
+        "PUB": {
+          "median": 0.15778,
+          "ci95": [
+            0.11436,
+            0.193046
+          ],
+          "n_pos": 25,
+          "n_neg": 3,
+          "n": 28,
+          "n_same_sign_as_unadj": 25
+        },
+        "CON": {
+          "median": 0.072316,
+          "ci95": [
+            0.057613,
+            0.137112
+          ],
+          "n_pos": 25,
+          "n_neg": 3,
+          "n": 28,
+          "n_same_sign_as_unadj": 25
+        },
+        "IND": {
+          "median": -0.125606,
+          "ci95": [
+            -0.16323,
+            -0.078977
+          ],
+          "n_pos": 4,
+          "n_neg": 24,
+          "n": 28,
+          "n_same_sign_as_unadj": 26
+        }
+      },
+      "median_shift_pp": {
+        "PUB": 0.018304,
+        "CON": -0.036261,
+        "IND": 0.041415
+      }
+    }
+  },
+  "regression_sensitivity": {
+    "2014_D_GE4": {
+      "PUB": {
+        "obs_median": 0.131032,
+        "ols_adj_median": 0.126245,
+        "wls_count_adj_median": 0.138799,
+        "ols_adj_median_shift": -0.004787,
+        "wls_adj_median_shift": 0.007767
+      },
+      "CON": {
+        "obs_median": 0.094835,
+        "ols_adj_median": 0.123116,
+        "wls_count_adj_median": 0.109149,
+        "ols_adj_median_shift": 0.028281,
+        "wls_adj_median_shift": 0.014314
+      },
+      "IND": {
+        "obs_median": 0.370615,
+        "ols_adj_median": 0.378916,
+        "wls_count_adj_median": 0.360101,
+        "ols_adj_median_shift": 0.008301,
+        "wls_adj_median_shift": -0.010514
+      }
+    },
+    "2014_FAT": {
+      "PUB": {
+        "obs_median": 0.347472,
+        "ols_adj_median": 0.338962,
+        "wls_count_adj_median": 0.334816,
+        "ols_adj_median_shift": -0.00851,
+        "wls_adj_median_shift": -0.012656
+      },
+      "CON": {
+        "obs_median": 0.186342,
+        "ols_adj_median": 0.184727,
+        "wls_count_adj_median": 0.178265,
+        "ols_adj_median_shift": -0.001615,
+        "wls_adj_median_shift": -0.008077
+      },
+      "IND": {
+        "obs_median": 0.194643,
+        "ols_adj_median": 0.183876,
+        "wls_count_adj_median": 0.200604,
+        "ols_adj_median_shift": -0.010767,
+        "wls_adj_median_shift": 0.005961
+      }
+    },
+    "2024_D_GE4": {
+      "PUB": {
+        "obs_median": 0.138259,
+        "ols_adj_median": 0.144074,
+        "wls_count_adj_median": 0.124333,
+        "ols_adj_median_shift": 0.005815,
+        "wls_adj_median_shift": -0.013926
+      },
+      "CON": {
+        "obs_median": 0.09821,
+        "ols_adj_median": 0.119804,
+        "wls_count_adj_median": 0.110649,
+        "ols_adj_median_shift": 0.021594,
+        "wls_adj_median_shift": 0.012439
+      },
+      "IND": {
+        "obs_median": 0.379548,
+        "ols_adj_median": 0.360483,
+        "wls_count_adj_median": 0.363087,
+        "ols_adj_median_shift": -0.019065,
+        "wls_adj_median_shift": -0.016461
+      }
+    },
+    "2024_FAT": {
+      "PUB": {
+        "obs_median": 0.27137,
+        "ols_adj_median": 0.272479,
+        "wls_count_adj_median": 0.274426,
+        "ols_adj_median_shift": 0.001109,
+        "wls_adj_median_shift": 0.003056
+      },
+      "CON": {
+        "obs_median": 0.214863,
+        "ols_adj_median": 0.265936,
+        "wls_count_adj_median": 0.230566,
+        "ols_adj_median_shift": 0.051073,
+        "wls_adj_median_shift": 0.015703
+      },
+      "IND": {
+        "obs_median": 0.215168,
+        "ols_adj_median": 0.183417,
+        "wls_count_adj_median": 0.21279,
+        "ols_adj_median_shift": -0.031751,
+        "wls_adj_median_shift": -0.002378
+      }
+    }
+  },
+  "backcalc": {},
+  "assertions": {
+    "total": 586,
+    "failed": 0,
+    "items": [
+      {
+        "ok": true,
+        "msg": "2014 D_GE4: sample size matches stage2 valid (26)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 AT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 BG: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CH: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CY: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CZ: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 EE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 ES: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 FR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LV: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 MT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 RO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 UK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4: min sector-total coverage > 0.95 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4: median sector-total coverage > 0.99 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 AGR: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IND: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CON: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 TRADE: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 BUS: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PUBLIC: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 UNK: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector A: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector B: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector C: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector D: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector E: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector F: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector G: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector H: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector I: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector J: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector K: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector L: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector M: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector N: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector O: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector P: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector Q: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector R: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector S: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector T: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector U: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 sector UNK: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 AT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 AT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 AT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 BG: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 BG: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 BG: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CH: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CH: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CH: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CY: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CY: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CY: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CZ: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CZ: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CZ: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 DK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 EE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 EE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 EE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 ES: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 ES: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 ES: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 FR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 FR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 FR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 HU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LV: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LV: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 LV: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 MT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 MT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 MT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 NO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 RO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 RO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 RO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 SK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 UK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 UK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 UK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 PUB: observed median 0.131032 equals stage2 median 0.131032"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 CON: observed median 0.094835 equals stage2 median 0.094835"
+      },
+      {
+        "ok": true,
+        "msg": "2014 D_GE4 IND: observed median 0.370615 equals stage2 median 0.370615"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT: sample size matches stage2 valid (26)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT AT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT BG: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CH: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CY: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CZ: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT EE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT ES: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT FR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LV: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT MT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT RO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT UK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT: min sector-total coverage > 0.95 (0.9778)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT: median sector-total coverage > 0.99 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT AGR: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IND: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CON: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT TRADE: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT BUS: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PUBLIC: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT UNK: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector A: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector B: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector C: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector D: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector E: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector F: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector G: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector H: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector I: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector J: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector K: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector L: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector M: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector N: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector O: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector P: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector Q: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector R: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector S: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector T: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector U: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT sector UNK: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT AT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT AT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT AT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT BG: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT BG: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT BG: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CH: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CH: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CH: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CY: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CY: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CY: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CZ: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CZ: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CZ: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT DK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT EE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT EE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT EE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT ES: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT ES: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT ES: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT FR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT FR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT FR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT HU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LV: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LV: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT LV: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT MT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT MT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT MT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT NO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT RO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT RO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT RO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT SK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT UK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT UK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT UK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT PUB: observed median 0.347472 equals stage2 median 0.347472"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT CON: observed median 0.186342 equals stage2 median 0.186342"
+      },
+      {
+        "ok": true,
+        "msg": "2014 FAT IND: observed median 0.194643 equals stage2 median 0.194643"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4: sample size matches stage2 valid (28)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 AT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 BG: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CH: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CY: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CZ: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 ES: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IS: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LV: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 MT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 RO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4: min sector-total coverage > 0.95 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4: median sector-total coverage > 0.99 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 AGR: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IND: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CON: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 TRADE: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 BUS: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PUBLIC: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 UNK: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector A: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector B: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector C: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector D: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector E: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector F: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector G: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector H: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector I: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector J: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector K: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector L: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector M: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector N: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector O: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector P: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector Q: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector R: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector S: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector T: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector U: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 sector UNK: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 AT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 AT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 AT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 BG: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 BG: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 BG: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CH: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CH: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CH: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CY: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CY: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CY: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CZ: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CZ: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CZ: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 DK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 EL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 ES: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 ES: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 ES: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 FR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 HU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IS: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IS: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IS: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LV: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LV: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 LV: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 MT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 MT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 MT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 NO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 RO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 RO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 RO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 SK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 PUB: observed median 0.138259 equals stage2 median 0.138259"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 CON: observed median 0.09821 equals stage2 median 0.09821"
+      },
+      {
+        "ok": true,
+        "msg": "2024 D_GE4 IND: observed median 0.379548 equals stage2 median 0.379548"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT: sample size matches stage2 valid (28)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT AT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT BG: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CH: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CY: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CZ: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT ES: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HR: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IE: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IS: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LU: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LV: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT MT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PL: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PT: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT RO: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SI: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SK: sector total > 0"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT: min sector-total coverage > 0.95 (0.9615)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT: median sector-total coverage > 0.99 (1.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT AGR: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IND: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CON: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT TRADE: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT BUS: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PUBLIC: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT UNK: mix present for all countries"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector U: dropped share <= 0.01 (0.0000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector A: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector B: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector C: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector D: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector E: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector F: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector G: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector H: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector I: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector J: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector K: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector L: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector M: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector N: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector O: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector P: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector Q: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector R: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector S: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector T: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT sector UNK: p(w|s) sums to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT AT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT AT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT AT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT BG: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT BG: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT BG: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CH: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CH: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CH: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CY: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CY: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CY: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CZ: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CZ: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CZ: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT DK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT EL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT ES: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT ES: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT ES: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT FR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HR: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HR: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HR: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT HU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IE: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IE: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IE: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IS: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IS: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IS: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LU: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LU: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LU: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LV: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LV: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT LV: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT MT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT MT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT MT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT NO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PL: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PL: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PL: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PT: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PT: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PT: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT RO: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT RO: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT RO: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SI: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SI: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SI: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SK: src shares sum to 1 (1.00000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SK: retained sector weights sum > 0.99 (1.000000)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT SK: expected shares sum to 1"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT PUB: observed median 0.27137 equals stage2 median 0.27137"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT CON: observed median 0.214863 equals stage2 median 0.214863"
+      },
+      {
+        "ok": true,
+        "msg": "2024 FAT IND: observed median 0.215168 equals stage2 median 0.215168"
+      },
+      {
+        "ok": true,
+        "msg": "2014: paired sample size (26)"
+      },
+      {
+        "ok": true,
+        "msg": "2014 PUB: unadjusted paired median 0.176048 equals stage2 0.176048"
+      },
+      {
+        "ok": true,
+        "msg": "2014 PUB: adjusted median inside its bootstrap CI"
+      },
+      {
+        "ok": true,
+        "msg": "2014 CON: unadjusted paired median 0.082174 equals stage2 0.082174"
+      },
+      {
+        "ok": true,
+        "msg": "2014 CON: adjusted median inside its bootstrap CI"
+      },
+      {
+        "ok": true,
+        "msg": "2014 IND: unadjusted paired median -0.198144 equals stage2 -0.198144"
+      },
+      {
+        "ok": true,
+        "msg": "2014 IND: adjusted median inside its bootstrap CI"
+      },
+      {
+        "ok": true,
+        "msg": "2024: paired sample size (28)"
+      },
+      {
+        "ok": true,
+        "msg": "2024 PUB: unadjusted paired median 0.139476 equals stage2 0.139476"
+      },
+      {
+        "ok": true,
+        "msg": "2024 PUB: adjusted median inside its bootstrap CI"
+      },
+      {
+        "ok": true,
+        "msg": "2024 CON: unadjusted paired median 0.108577 equals stage2 0.108577"
+      },
+      {
+        "ok": true,
+        "msg": "2024 CON: adjusted median inside its bootstrap CI"
+      },
+      {
+        "ok": true,
+        "msg": "2024 IND: unadjusted paired median -0.167021 equals stage2 -0.167021"
+      },
+      {
+        "ok": true,
+        "msg": "2024 IND: adjusted median inside its bootstrap CI"
+      }
+    ]
+  }
+}
