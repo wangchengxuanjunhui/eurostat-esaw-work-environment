@@ -1,0 +1,25 @@
+{
+ "fails": [],
+ "chars": 90931,
+ "lines": 438,
+ "diff_chars_vs_v18": 2012,
+ "diff_lines": [
+  1,
+  65,
+  93,
+  113,
+  155,
+  298,
+  437
+ ],
+ "benchmark_diffs": {
+  "D_GE4_IND": 7.07,
+  "D_GE4_SERV": 1.55,
+  "D_GE4_PUB": 3.01,
+  "D_GE4_CON": -0.39,
+  "FAT_PUB": 4.63,
+  "FAT_IND": 2.7,
+  "FAT_CON": 0.82,
+  "FAT_AGR": -1.33
+ }
+}
