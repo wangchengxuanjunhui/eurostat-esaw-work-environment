@@ -1,0 +1,14 @@
+{
+ "csv": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-Eurostat作业环境\\Table_S1_country_year_full.csv",
+ "csv_rows": 341,
+ "csv_cols": 162,
+ "sha256": "4c49bbca961f53a71c84d1491a639330152615de9fe4966d5b56b9b01ce3b42f",
+ "sha256_16": "4c49bbca961f53a7",
+ "codebook_cols": 162,
+ "identity": 4,
+ "dge4_block": 78,
+ "fat_block": 80,
+ "codebook_chars": 24554,
+ "codebook_lines": 215,
+ "fails": []
+}
