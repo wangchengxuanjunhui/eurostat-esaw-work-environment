@@ -1,0 +1,13 @@
+{
+ "fails": [],
+ "abstract_words": 200,
+ "chars": 84728,
+ "lines": 438,
+ "tables": 6,
+ "figures": 5,
+ "table_s1_count": 9,
+ "table_s10_count": 3,
+ "codebook_count": 3,
+ "figure5_legend": "**Figure 5.** Country-level shares of the three focus working-environment categories in 2024 (main sample, 28 countries; 13-category sum denominator). Each row is one country, ordered by the fatal share within each panel. Open blue circles show D_GE4 shares and filled orange circles show FAT shares for the same country-year, joined by a grey line. Horizontal whiskers show Wilson 95% intervals for each country share (D_GE4 above the row line, FAT below the row line). Dashed vertical lines mark the count-weighted aggregate share for each severity (blue for D_GE4, orange for FAT). A: public areas (PUB). B: construction sites (CON). C: industrial premises (IND).",
+ "diff_chars_vs_v12": 228
+}
