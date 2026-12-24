@@ -1,0 +1,503 @@
+{
+  "generated": "2026-12-24",
+  "source": "wrkenv_panel.csv (阶段 2 面板, 341 行)",
+  "output": "Table_S1_country_year_full.csv",
+  "rows": 341,
+  "columns": 162,
+  "sha256": "4c49bbca961f53a71c84d1491a639330152615de9fe4966d5b56b9b01ce3b42f",
+  "denominator": "SUM13 = sum of 13 work-environment categories; stot_* = n_c / official TOTAL",
+  "wilson": "95% score interval, z=1.959963984540054, x = n_c, n = sum13",
+  "units": "shares and Wilson limits are fractions 0-1 rounded to 6 decimals; multiply by 100 for %",
+  "column_blocks": {
+    "identity": [
+      "geo",
+      "year",
+      "flag_b_pair",
+      "complete_pair"
+    ],
+    "ge4_block": [
+      "valid_ge4",
+      "main_ge4",
+      "clean_ge4",
+      "flag_b_ge4",
+      "flag_u_ge4",
+      "flag_e_ge4",
+      "total_ge4",
+      "sum13_ge4",
+      "ninfo_ge4",
+      "cov_ge4",
+      "ninfo_share_ge4",
+      "resid_ge4",
+      "resid_share_ge4",
+      "n_ind_ge4",
+      "n_con_ge4",
+      "n_agr_ge4",
+      "n_serv_ge4",
+      "n_hlth_ge4",
+      "n_pub_ge4",
+      "n_homin_ge4",
+      "n_sprt_ge4",
+      "n_air_ge4",
+      "n_undgrd_ge4",
+      "n_wtr_ge4",
+      "n_hpr_ge4",
+      "n_oth_ge4",
+      "s13_ind_ge4",
+      "s13_con_ge4",
+      "s13_agr_ge4",
+      "s13_serv_ge4",
+      "s13_hlth_ge4",
+      "s13_pub_ge4",
+      "s13_homin_ge4",
+      "s13_sprt_ge4",
+      "s13_air_ge4",
+      "s13_undgrd_ge4",
+      "s13_wtr_ge4",
+      "s13_hpr_ge4",
+      "s13_oth_ge4",
+      "wlo_ind_ge4",
+      "wlo_con_ge4",
+      "wlo_agr_ge4",
+      "wlo_serv_ge4",
+      "wlo_hlth_ge4",
+      "wlo_pub_ge4",
+      "wlo_homin_ge4",
+      "wlo_sprt_ge4",
+      "wlo_air_ge4",
+      "wlo_undgrd_ge4",
+      "wlo_wtr_ge4",
+      "wlo_hpr_ge4",
+      "wlo_oth_ge4",
+      "whi_ind_ge4",
+      "whi_con_ge4",
+      "whi_agr_ge4",
+      "whi_serv_ge4",
+      "whi_hlth_ge4",
+      "whi_pub_ge4",
+      "whi_homin_ge4",
+      "whi_sprt_ge4",
+      "whi_air_ge4",
+      "whi_undgrd_ge4",
+      "whi_wtr_ge4",
+      "whi_hpr_ge4",
+      "whi_oth_ge4",
+      "stot_ind_ge4",
+      "stot_con_ge4",
+      "stot_agr_ge4",
+      "stot_serv_ge4",
+      "stot_hlth_ge4",
+      "stot_pub_ge4",
+      "stot_homin_ge4",
+      "stot_sprt_ge4",
+      "stot_air_ge4",
+      "stot_undgrd_ge4",
+      "stot_wtr_ge4",
+      "stot_hpr_ge4",
+      "stot_oth_ge4"
+    ],
+    "fat_block": [
+      "valid_fat",
+      "main_fat",
+      "clean_fat",
+      "fat_ge20",
+      "fat_ge10",
+      "flag_b_fat",
+      "flag_u_fat",
+      "flag_e_fat",
+      "total_fat",
+      "sum13_fat",
+      "ninfo_fat",
+      "cov_fat",
+      "ninfo_share_fat",
+      "resid_fat",
+      "resid_share_fat",
+      "n_ind_fat",
+      "n_con_fat",
+      "n_agr_fat",
+      "n_serv_fat",
+      "n_hlth_fat",
+      "n_pub_fat",
+      "n_homin_fat",
+      "n_sprt_fat",
+      "n_air_fat",
+      "n_undgrd_fat",
+      "n_wtr_fat",
+      "n_hpr_fat",
+      "n_oth_fat",
+      "s13_ind_fat",
+      "s13_con_fat",
+      "s13_agr_fat",
+      "s13_serv_fat",
+      "s13_hlth_fat",
+      "s13_pub_fat",
+      "s13_homin_fat",
+      "s13_sprt_fat",
+      "s13_air_fat",
+      "s13_undgrd_fat",
+      "s13_wtr_fat",
+      "s13_hpr_fat",
+      "s13_oth_fat",
+      "wlo_ind_fat",
+      "wlo_con_fat",
+      "wlo_agr_fat",
+      "wlo_serv_fat",
+      "wlo_hlth_fat",
+      "wlo_pub_fat",
+      "wlo_homin_fat",
+      "wlo_sprt_fat",
+      "wlo_air_fat",
+      "wlo_undgrd_fat",
+      "wlo_wtr_fat",
+      "wlo_hpr_fat",
+      "wlo_oth_fat",
+      "whi_ind_fat",
+      "whi_con_fat",
+      "whi_agr_fat",
+      "whi_serv_fat",
+      "whi_hlth_fat",
+      "whi_pub_fat",
+      "whi_homin_fat",
+      "whi_sprt_fat",
+      "whi_air_fat",
+      "whi_undgrd_fat",
+      "whi_wtr_fat",
+      "whi_hpr_fat",
+      "whi_oth_fat",
+      "stot_ind_fat",
+      "stot_con_fat",
+      "stot_agr_fat",
+      "stot_serv_fat",
+      "stot_hlth_fat",
+      "stot_pub_fat",
+      "stot_homin_fat",
+      "stot_sprt_fat",
+      "stot_air_fat",
+      "stot_undgrd_fat",
+      "stot_wtr_fat",
+      "stot_hpr_fat",
+      "stot_oth_fat"
+    ]
+  },
+  "assertions_total": 39,
+  "assertions_failed": 0,
+  "tests": [
+    {
+      "assert": "csv_rows",
+      "ok": true,
+      "got": 341,
+      "expected": 341
+    },
+    {
+      "assert": "csv_cols",
+      "ok": true,
+      "got": 162,
+      "expected": 162
+    },
+    {
+      "assert": "csv_countries",
+      "ok": true,
+      "got": 31,
+      "expected": 31
+    },
+    {
+      "assert": "csv_years",
+      "ok": true,
+      "got": 11,
+      "expected": 11
+    },
+    {
+      "assert": "csv_first",
+      "ok": true,
+      "got": [
+        "AT",
+        "2014"
+      ],
+      "expected": [
+        "AT",
+        "2014"
+      ]
+    },
+    {
+      "assert": "csv_last",
+      "ok": true,
+      "got": [
+        "UK",
+        "2024"
+      ],
+      "expected": [
+        "UK",
+        "2024"
+      ]
+    },
+    {
+      "assert": "valid_ge4",
+      "ok": true,
+      "got": 298,
+      "expected": 298
+    },
+    {
+      "assert": "valid_fat",
+      "ok": true,
+      "got": 298,
+      "expected": 298
+    },
+    {
+      "assert": "main_eq_valid",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "y2024_counts",
+      "ok": true,
+      "got": [
+        28,
+        28,
+        25,
+        17,
+        15,
+        22
+      ],
+      "expected": [
+        28,
+        28,
+        25,
+        17,
+        15,
+        22
+      ]
+    },
+    {
+      "assert": "y2014_counts",
+      "ok": true,
+      "got": [
+        26,
+        26,
+        23,
+        17,
+        17,
+        22
+      ],
+      "expected": [
+        26,
+        26,
+        23,
+        17,
+        17,
+        22
+      ]
+    },
+    {
+      "assert": "flag_b_pair_sum",
+      "ok": true,
+      "got": 36,
+      "expected": 36
+    },
+    {
+      "assert": "flag_b_pair_2020",
+      "ok": true,
+      "got": 29,
+      "expected": 29
+    },
+    {
+      "assert": "flag_b_ge4_sum",
+      "ok": true,
+      "got": 35,
+      "expected": 35
+    },
+    {
+      "assert": "flag_b_fat_sum",
+      "ok": true,
+      "got": 36,
+      "expected": 36
+    },
+    {
+      "assert": "unk_gt20_ge4_2024",
+      "ok": true,
+      "got": [
+        "DK",
+        "FR",
+        "NO"
+      ],
+      "expected": [
+        "DK",
+        "FR",
+        "NO"
+      ]
+    },
+    {
+      "assert": "unk_gt20_fat_2024",
+      "ok": true,
+      "got": [
+        "DK",
+        "FI",
+        "HR",
+        "IE",
+        "IT"
+      ],
+      "expected": [
+        "DK",
+        "FI",
+        "HR",
+        "IE",
+        "IT"
+      ]
+    },
+    {
+      "assert": "fat_lt20_2024",
+      "ok": true,
+      "got": 6,
+      "expected": 6
+    },
+    {
+      "assert": "fat_lt10_2024",
+      "ok": true,
+      "got": 4,
+      "expected": 4
+    },
+    {
+      "assert": "fat_total_median_2024",
+      "ok": true,
+      "got": 42.0,
+      "expected": 42.0
+    },
+    {
+      "assert": "fat_total_median_2014",
+      "ok": true,
+      "got": 67.5,
+      "expected": 67.5
+    },
+    {
+      "assert": "fat_lt20_2014",
+      "ok": true,
+      "got": 4,
+      "expected": 4
+    },
+    {
+      "assert": "share_sum_dev_lt_5e-6",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "share_equals_n_over_sum13",
+      "ok": true,
+      "got": 0.0,
+      "expected": 0.0
+    },
+    {
+      "assert": "wilson_ordered_count",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "wilson_computed_cells",
+      "ok": true,
+      "got": 7748,
+      "expected": 7748
+    },
+    {
+      "assert": "invalid_rows_blank_shares",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "share_matches_panel_src",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "stot_matches_panel_share",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "wilson_2024_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "wilson_2024_checked",
+      "ok": true,
+      "got": 84,
+      "expected": 84
+    },
+    {
+      "assert": "median_2024_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "median_pooled_match",
+      "ok": true,
+      "got": 0,
+      "expected": 0
+    },
+    {
+      "assert": "LT2024_ge4_IND_max",
+      "ok": true,
+      "got": [
+        0.557519,
+        "LT"
+      ],
+      "expected": [
+        0.557519,
+        "LT"
+      ]
+    },
+    {
+      "assert": "IT2024_fat_PUB_max",
+      "ok": true,
+      "got": [
+        0.478395,
+        0.478395
+      ],
+      "expected": [
+        0.478395,
+        0.478395
+      ]
+    },
+    {
+      "assert": "DK2024_fat_ninfo_share",
+      "ok": true,
+      "got": true,
+      "expected": true
+    },
+    {
+      "assert": "NO2024_cov_ge4",
+      "ok": true,
+      "got": 0.168758,
+      "expected": 0.168758
+    },
+    {
+      "assert": "BE2024_valid",
+      "ok": true,
+      "got": [
+        "0",
+        ""
+      ],
+      "expected": [
+        "0",
+        ""
+      ]
+    },
+    {
+      "assert": "UK2024_valid",
+      "ok": true,
+      "got": [
+        "0",
+        "0"
+      ],
+      "expected": [
+        "0",
+        "0"
+      ]
+    }
+  ]
+}
