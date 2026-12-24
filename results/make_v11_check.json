@@ -1,0 +1,9 @@
+{
+ "fails": [],
+ "abstract_words": 200,
+ "chars": 84269,
+ "lines": 438,
+ "tables": 6,
+ "figures": 5,
+ "diff_chars_vs_v10": 1292
+}
