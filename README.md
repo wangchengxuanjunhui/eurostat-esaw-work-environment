@@ -1,6 +1,6 @@
 # eurostat-esaw-work-environment
 
-Analysis code and derived results for a descriptive ecological analysis of the working-environment composition of recorded non-fatal and fatal occupational accidents in 31 European countries, 2014–2024, using public Eurostat European Statistics on Accidents at Work (ESAW) data. This repository mirrors manuscript draft **v0.13** (Safety Science format; 6 tables, 5 figures, 21 references, STROBE checklist v0.13, Supplementary Tables S2–S10, the Table S1 column codebook and the all-13-category country table).
+Analysis code and derived results for a descriptive ecological analysis of the working-environment composition of recorded non-fatal and fatal occupational accidents in 31 European countries, 2014–2024, using public Eurostat European Statistics on Accidents at Work (ESAW) data. This repository mirrors manuscript drafts **v0.13 and v0.14** (Safety Science format; v0.13: 6 tables; v0.14: 7 tables, 5 figures, 21 references, Supplementary Tables S2–S10, the Table S1 column codebook and the all-13-category country table).
 
 ## Study summary
 
@@ -29,8 +29,10 @@ Analysis code and derived results for a descriptive ecological analysis of the w
 - `code/build_country_table_v09.py` — builds the country-level 2024 table for the three focus categories with Wilson intervals, fatal counts and the no-information share; writes `results/table10_data.json` and `results/table10_build_check.json`.
 - `code/build_country_table_all13_v012.py` — builds Supplementary Table S10 (2024, 28 countries × 13 categories for FAT and D_GE4, with Wilson 95% intervals); writes `results/table_s10_all13_data.json`, `results/table_s10_build_check.json`, `supplementary/Table_S10_country_level_all13_2024.md` and `.csv`.
 - `code/make_codebook_v012.py` — generates the Table S1 column codebook (162 columns) from the CSV header; writes `docs/table_s1_codebook.md` and `results/table_s1_codebook_check.json`.
-- `code/make_v09.py`, `code/make_v10.py`, `code/make_v11.py`, `code/make_v12.py`, `code/make_v13.py`, `code/make_supp_v10.py`, `code/make_supp_v13.py`, `code/make_strobe_v010.py`, `code/make_strobe_v013.py` — assert-based builders of manuscript drafts v0.9–v0.13, the compressed Supplementary Tables S2–S9 (v0.13) and the STROBE checklists.
-- `code/check_numbers_v04.py`, `code/check_numbers_v08.py`, `code/check_numbers_v09.py`, `code/check_numbers_v10.py`, `code/check_numbers_v11.py`, `code/check_numbers_v12.py`, `code/check_numbers_v13.py` — assertions confirming manuscript numbers against the results files and tables (v0.13: 342 assertions, 0 failures).
+- `code/make_v09.py`, `code/make_v10.py`, `code/make_v11.py`, `code/make_v12.py`, `code/make_v13.py`, `code/make_v14.py`, `code/make_supp_v10.py`, `code/make_supp_v13.py`, `code/make_supp_v14.py`, `code/make_strobe_v010.py`, `code/make_strobe_v013.py` — assert-based builders of manuscript drafts v0.9–v0.14, the Supplementary Tables S2–S9 (v0.13, v0.14) and the STROBE checklists.
+- `code/analyze_main_restricted_v09.py`, `code/make_main_restricted_v09_md.py` — pre-specified restricted main-caliber subsets (no-information share ≤ 0.20; fatal SUM13 ≥ 20); writes `results/results_main_restricted_v09.json` and `docs/results_main_restricted_v09.md`.
+- `code/run_gateB_v014.py` — driver for the two-vendor adversarial Gate B re-review of v0.14.
+- `code/check_numbers_v04.py`, `code/check_numbers_v08.py`, `code/check_numbers_v09.py`, `code/check_numbers_v10.py`, `code/check_numbers_v11.py`, `code/check_numbers_v12.py`, `code/check_numbers_v13.py`, `code/check_numbers_v14.py` — assertions confirming manuscript numbers against the results files and tables (v0.13: 342 assertions, 0 failures; v0.14: 360 assertions, 0 failures).
 - `code/run_gateB_v010.py` — driver for the two-vendor adversarial Gate B re-review (deepseek-v4-pro and zhipu glm-4-flash) of v0.10.
 - `results/` — stage-1 check JSON, country-year panel, all stage-2 results files, Table S1 and its build check, country-level Table 6 data, the all-13-category Table S10 data and the codebook check.
 - `figures/` — Figures 1–5 (600 dpi PNG), figure captions, figure source manifests and verification output.
@@ -39,7 +41,7 @@ Analysis code and derived results for a descriptive ecological analysis of the w
 - `supplementary/Eurostat_WorkEnv_Table_S1.docx` — Table S1 as a Word supplementary file (six parts: D_GE4 counts and sample indicators, D_GE4 SUM13 shares with Wilson intervals, D_GE4 reported-total shares, and the same three blocks for FAT).
 - `supplementary/Eurostat_WorkEnv_Table_S1_codebook.md` — column codebook for Table S1 (162 columns).
 - `supplementary/Table_S10_country_level_all13_2024.md` / `.csv` — Supplementary Table S10, all 13 categories by country and severity, 2024.
-- `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md` — Supplementary Tables S2–S9 and Supplementary Sections S1–S2 (v0.13: Tables S5 and S6 compressed to the pooled main-sample columns and the two endpoint years).
+- `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md` — Supplementary Tables S2–S9 and Supplementary Sections S1–S3 (v0.13: Tables S5 and S6 compressed to the pooled main-sample columns and the two endpoint years; v0.14 adds Supplementary Section S3 with the estimator-level definitions).
 - `manuscript/Manuscript_draft_v0.9.md` … `manuscript/Manuscript_draft_v0.13.md` — earlier and current manuscript drafts (Safety Science format); v0.13 is the current draft.
 
 ## Reproducing
@@ -47,7 +49,7 @@ Analysis code and derived results for a descriptive ecological analysis of the w
 1. Run `python code/stage1_wrkenv_check.py` to check the cached Eurostat `hsw_ph3_02` JSON-stat file in `data_cache/` (retrieved from the Eurostat dissemination API; request parameters are logged in `docs/api_queries.md`).
 2. Run `python code/build_wrkenv_panel.py` to rebuild the country-year panel.
 3. Run `python code/analysis.py`, `python code/analyze_weighted_v02.py`, `python code/analyze_dispersion_v03.py`, `python code/analyze_smallcount_v04.py`, `python code/analyze_repeated_v05.py`, `python code/analyze_complete_reporting_v06.py`, `python code/analyze_paired_smallcount_v07.py` and `python code/analyze_sector_adjust_v08.py`.
-4. Run `python code/build_table_s1.py`, `python code/make_figures.py`, `python code/make_figure5_v013.py`, `python code/build_country_table_v09.py`, `python code/build_country_table_all13_v012.py`, `python code/make_codebook_v012.py` and `python code/check_numbers_v13.py`.
+4. Run `python code/build_table_s1.py`, `python code/make_figures.py`, `python code/make_figure5_v013.py`, `python code/build_country_table_v09.py`, `python code/build_country_table_all13_v012.py`, `python code/make_codebook_v012.py`, `python code/analyze_main_restricted_v09.py` and `python code/check_numbers_v14.py`.
 
 Later-stage scripts read the stage-1 cache from the original project directory layout (`阶段1-Eurostat作业环境/_cache`, `阶段2-Eurostat作业环境/_cache`); adjust the path constants at the top of a script if you clone the repository elsewhere. The country-level bootstrap uses 2,000 resamples (seed 20261224) and the permutation tests 20,000 draws.
 
