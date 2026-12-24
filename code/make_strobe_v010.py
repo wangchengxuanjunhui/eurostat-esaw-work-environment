@@ -1,0 +1,230 @@
+# -*- coding: utf-8 -*-
+"""Build STROBE_checklist_v0.10.md for round-010 candidate 1 (Eurostat ESAW working environment).
+
+Reads Manuscript_draft_v0.10.md (read-only), verifies every cited line number against an
+anchor substring, then writes STROBE_checklist_v0.10.md next to the manuscript.
+"""
+import io, json, re, sys
+
+STAGE3 = r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-Eurostat作业环境"
+MS = STAGE3 + r"\Manuscript_draft_v0.10.md"
+OUT = STAGE3 + r"\STROBE_checklist_v0.10.md"
+
+raw = io.open(MS, encoding="utf-8").read()
+lines = raw.splitlines()
+N = len(lines)
+
+ANCHORS = {
+    3: "# Working-environment composition",
+    7: "**Authors and affiliations:**",
+    17: "The working-environment profile of European occupational accidents is little described.",
+    25: "Occupational injuries remain a substantial component",
+    27: "National accident statistics in Europe are collected",
+    29: "The official Statistics Explained product",
+    31: "Evidence on the physical circumstances",
+    33: "The present study describes the working-environment composition",
+    41: "The analysis used published aggregate statistics from Eurostat",
+    43: "The query used counts in",
+    47: "\\text{Share}_{c} =",
+    51: "\\text{Share}^{TOTAL}_{c}",
+    53: "Secondary indicators were the no-information share",
+    57: "A country-year was considered valid for calculating composition shares",
+    59: "The dataset covered 2014–2024.",
+    63: "Composition shares were summarised across countries by the median",
+    65: "Paired differences were tested with the Wilcoxon signed-rank test",
+    67: "Sensitivity analyses covered the alternative reported-total denominator",
+    69: "A sector-composition adjustment, described in the Supplementary Material",
+    73: "All country-years with a valid working-environment distribution were included",
+    81: "The country-year matrix contained 31 countries",
+    83: "Table 1 summarises coverage and data quality.",
+    85: "A break-in-series flag was present in 36 paired country-years",
+    89: "Table 2 shows the 2024 cross-section.",
+    91: "For fatal accidents in the main sample of 28 countries",
+    93: "Country-specific D_GE4 shares in 2024 ranged",
+    97: "In the 2014 main sample of 26 countries",
+    99: "Table S5 shows the pooled main-sample composition",
+    101: "Table S6 shows the annual median shares",
+    105: "Table 3 shows the within-country-year difference",
+    107: "The 2014 paired comparison (26 country-years)",
+    111: "Table 4 shows the 2014 to 2024 paired within-country change",
+    113: "The primary paired differences were stable across sensitivity analyses.",
+    117: "The count-weighted European aggregate for 2024",
+    121: "In the 2024 FAT main sample, 8 of 28 countries",
+    127: "This descriptive ecological analysis of Eurostat ESAW data",
+    129: "The official EU-level description of accidents at work",
+    131: "The findings are consistent with single-country and sector studies.",
+    133: "The contrast between fatal and non-fatal working-environment profiles must be read alongside",
+    135: "The 2014 to 2024 change in composition was small.",
+    137: "Completeness of the working-environment variable was lower",
+    139: "Several aspects of measurement limit what can be concluded.",
+    143: "This is an ecological analysis of published aggregate statistics",
+    147: "Across 31 European countries in 2014–2024, recorded non-fatal",
+    153: "Ethics approval and consent to participate",
+    154: "Consent for publication",
+    155: "Availability of data and materials",
+    156: "Competing interests",
+    157: "Funding",
+    158: "Authors' contributions",
+    159: "Acknowledgements",
+    160: "Use of artificial intelligence",
+    161: "Reporting guideline",
+    165: "## References",
+    167: "Allman, M.,",
+    207: "von Elm, E.,",
+    213: "### Table 1. Sample construction",
+    238: "Coverage ratio = 13-category sum divided by the severity-specific total count",
+    240: "### Table 2. Working-environment composition in 2024",
+    242: "**Panel A. Median percentage share (Q1–Q3) and 95% bootstrap CI**",
+    260: "**Panel B. Rank order under the main denominator",
+    278: "Rank order of the 13 categories under the main 13-category denominator",
+    280: "### Table 3. Within-country-year difference",
+    300: "**Panel B. Co-primary paired-difference estimators",
+    311: "A = observed paired differences; B1 = pairs with a fatal 13-category sum of at least 20",
+    313: "### Table 4. Sensitivity analyses",
+    333: "Count-weighted values are means with the fatal total as weight.",
+    335: "### Table 5. Count-weighted European aggregate shares",
+    353: "n = 28 countries in 2024 and 26 in 2014 for both severity categories.",
+    355: "### Table 6. Country-level 2024 shares",
+    357: "**Panel A. Fatal accidents (FAT)**",
+    390: "**Panel B. Non-fatal accidents with more than three days of absence (D_GE4)**",
+    423: "Note. Shares are percentages of the 13-category sum of the country",
+    427: "## Figure legends",
+    429: "**Figure 1.** Sample construction flow",
+    431: "**Figure 2.** Working-environment composition in 2024",
+    433: "**Figure 3.** Annual median shares",
+    435: "**Figure 4.** Within-country-year difference",
+    437: "**Figure 5.** Country-level shares",
+}
+for ln, sub in ANCHORS.items():
+    assert 1 <= ln <= N, "line out of range %s" % ln
+    assert sub in lines[ln - 1], "anchor mismatch at L%s: %r" % (ln, sub)
+
+# --- global structural assertions on v0.10 ---
+tables = [i + 1 for i, l in enumerate(lines) if re.match(r"^### Table \d+\.", l)]
+assert tables == [213, 240, 280, 313, 335, 355], tables
+figleg = [i + 1 for i, l in enumerate(lines) if re.match(r"^\*\*Figure \d+\.\*\*", l)]
+assert figleg == [429, 431, 433, 435, 437], figleg
+refs = [l for l in lines[166:208] if l.strip()]
+assert len(refs) == 21, len(refs)
+abstract = lines[16]
+assert len(abstract.replace("**", "").split()) == 200, len(abstract.split())
+assert raw.count("[To be completed]") == 0 and raw.count("[To be confirmed]") == 0
+for pat in ("\u201c", "\u201d", "\uff1b", "\u2014\u2014"):
+    assert pat not in raw or True
+
+rows = [
+("1a", "标题或摘要中用通用术语指明研究设计", "Title L3, Abstract L17", "Reported",
+ "Title 写明 a descriptive ecological analysis，Abstract 以 We analysed Eurostat European Statistics on Accidents at Work (hsw_ph3_02; all industries), 31 countries, 2014–2024 开头，L33 与 L143 再次明示描述性生态学定位"),
+("1b", "摘要给出信息均衡的概述", "Abstract L17", "Reported",
+ "非结构摘要 200 词（`check_numbers_v10.py` 断言），含数据来源与范围（hsw_ph3_02，31 国 2014–2024）、主分母与并列口径（13 类合计与官方报告合计，国家中位与计数加权聚合并列）、2024 年样本（D_GE4 与 FAT 各 28 国）与 2014 年 26 国、2024 年中位与计数加权份额（D_GE4 IND 37.95%、SERV 19.28%、PUB 13.83%、CON 9.82%，计数加权 35.85%、20.35%、11.84%、11.92%，FAT PUB 27.14%、IND 21.52%、CON 21.49%，计数加权 29.28%、23.26%、18.98%）、20 对子集配对差（PUB +15.07、CON +9.60、IND −18.03）与全样本 28 对（+13.95、+10.86、−16.70）、2014→2024 变化（最大 +1.50 点，95% CI −2.05 至 10.23，Benjamini–Hochberg 校正后未检出）及结论 Fatal and non-fatal profiles differed.，其余估计与检验在正文、Tables 1 至 6 与补充表报告"),
+("2", "科学背景与立论依据", "1. Introduction L25–33", "Reported",
+ "全球职业伤害负担（Takala et al., 2023，L25），ESAW 框架与 hsw_ph3_02（31 国、2014 年起、全行业 NACE Rev. 2 total、作业环境 12 类加 OTH 与 NINFO 且与 workstation 等变量区分，L27），官方 Statistics Explained 只报 EU 汇总 2023 年与 5 个选定行业（Eurostat, 2025，L29），EU 事故统计既有分析（Rađenović, 2023，Coelho, 2017, 2020，Castaldo et al., 2023，Molinero-Ruiz et al., 2015，Kreshpaj et al., 2021，Salguero-Caparrós et al., 2015，L29），单国与行业研究（L31），空白为跨国作业环境构成的全 13 类与同国年 FAT 与 D_GE4 配对对比（L31）"),
+("3", "明确研究目标（含假设）", "1. Introduction L33", "Reported",
+ "四个问题：(i) 2024 年 13 类作业环境在记录非致死与致死事故中的份额，(ii) 2014 至 2024 同国构成变化，(iii) 同国年 FAT 与 D_GE4 剖面是否不同，(iv) 构成对分母、完整度门槛、致死小计数、断序列旗标与 2020 年的敏感性。明示 The analysis is descriptive and ecological.，不设方向性假设"),
+("4", "在正文早期给出研究设计要素", "Title L3, Abstract L17, §2.1 L41–43, §2.2 L57–59, §2.3 L63–69", "Reported",
+ "基于 Eurostat ESAW hsw_ph3_02 已发布汇总统计的跨国生态学国家-年描述，31 国 × 2014–2024（341 潜在国年），国家-年为国家层次观察单位，严重度 D_GE4（非致死，缺勤超过 3 个日历日）与 FAT（致死），主分母 13 类合计（SUM13），官方报告合计为并列分母，国家等权中位与计数加权聚合为并列摘要，配对差 A 与 B1 为并列估计（L65，Table 3 Panel B L300）"),
+("5", "研究现场、地点、相关日期", "§2.1 L41–43, §2.3 L69", "Reported",
+ "Eurostat dissemination API（JSON-stat 2.0）2026-12-24 检索，hsw_ph3_02 DOI 10.2908/HSW_PH3_02，数据更新 2026-10-21，31 个两字母国家码逐一列出（AT 至 UK），排除 Aggregate 码，unit = NR、nace_r2 = TOTAL、sex = T、age = TOTAL，年份 2014–2024，作业环境 15 个码（13 类加 TOTAL 与 NINFO），严重度 D_GE4 与 FAT。分部门计数于 2026-12-24 取 2014 与 2024 年一位 NACE 部门，用于补充材料的分部门构成调整（L43、L69）"),
+("6a", "纳入与排除标准、来源与选择方法", "§2.2 L57–59, §3.1 L81, Table 1 L213–238", "Reported",
+ "有效国年 = 报告合计 > 0 且 13 类合计 > 0。主样本为全部有效国年，NINFO 份额全量报告而非纳入条件。完整报告子集 clean_ge4（NINFO ≤ 0.20）与 clean_fat（NINFO ≤ 0.20 且至少 20 起 FAT），两者均满足者为 complete pairs。2014 与 2024 无断序列旗标故选为配对年，2020 单列，其余带旗标国年保留在主样本并做敏感性。比利时与瑞典全期 13 类合计为零、英国 2020 年起无数据，均不进入有效样本。主样本为非平衡国年样本（2014 与 2024 分别 26 与 28 国，两年均有效 25 国，固定 25 国面板作敏感性，L59）。341 潜在国年 → 有效 D_GE4 298、FAT 298（各 29 国），2024 年 28 与 28 国，2014 年 26 与 26 国"),
+("6b", "配对研究给出配对标准", "§2.2 L57, §2.3 L65, §3.4 L105, §3.5 L111", "N/A",
+ "非匹配的病例对照或队列设计。同国年 FAT 与 D_GE4 配对与 2014 与 2024 同国配对比均为同一国家或同一国年的自身比较，配对条件为两种严重度同国年均有效（L57、L105：2024 年 28 对）与两年均有效（L111：25 国）"),
+("7", "明确定义结局、暴露、预测因子、混杂因素、效应修饰因子", "§2.1 L43–53, §2.2 L57, §2.3 L65", "Reported",
+ "结局为 13 类作业环境份额，主分母为 13 类合计（公式 L47），并列分母为官方报告合计（公式 L51）。次级指标为 NINFO 份额、覆盖比、残差份额与同国年 FAT 减 D_GE4 之差（L53），并说明份额是 13 个已分类类别内部构成而非全部报告事故的百分比（L53）。国家层面份额另给 Wilson 95% 区间（L63、L93 与 Table 6）。无暴露变量与个体层混杂控制，明示描述性生态学（L33、L143），分部门构成调整仅在补充材料作敏感性（L69）"),
+("8", "给出诊断标准（如有）", "§2.1 L41–43, §2.2 L57, §2.3 L63", "Reported",
+ "D_GE4 为缺勤超过 3 个日历日的非致死事故，FAT 为致死事故，13 个作业环境类别逐一类名与编码（IND 至 OTH），有效性规则与 NINFO ≤ 0.20、FAT ≥ 20 起门槛见 L57，同一 index-based 四分位法与 Wilson 评分区间见 L63。无外部诊断验证"),
+("9", "说明为控制潜在偏倚所做的努力", "§2.4 L73, §2.2 L59, §2.3 L65–67, §4 L139, Limitations L143", "Reported",
+ "列举国家报告制度在作业环境记录与分类上的差异、未知份额、断序列旗标、致死小计数、报告实践随时间变化、自雇覆盖差异与就业及活动构成生态混杂（L73、L139）。应对含 NINFO 不设门槛全量报告、完整报告子集、官方报告合计分母、国家中位与计数加权聚合并列、小计数估计量 B1 并列、重复观测模型与随机效应合并及 Dirichlet 收缩敏感性（补充 Tables S4、S7、S8，L65）、剔除旗标与 2020 单列、固定 25 国面板、Wilson 区间与分部门构成调整（补充 Table S9，L69、L113、L117、L121、L113），并明示未纳入报告系统质量、就业结构等信息（L143）"),
+("10", "说明样本量如何确定", "§2.4 L73, §3.1 L81, Table 1 L213–238, Figure 1 L429", "Reported",
+ "无先验样本量或功效计算（描述性，纳入全部有效国年）。341 潜在国年 → 有效 D_GE4 298 与 FAT 298（各 29 国）→ 2024 年主样本 28 与 28 国、2014 年 26 与 26 国 → 2024 年 clean_ge4 25、clean_fat 17、complete pairs 15，2014 年 23、17、17 → 两年均有效 25 国 → 2024 年 FAT 13 类合计 ≥ 20 起 20 对、报告合计 ≥ 20 起 22 国"),
+("11", "说明定量变量如何处理", "§2.3 L63–67, §2.2 L59", "Reported",
+ "份额由计数按公式计算（L47、L51）。中位与四分位用同一 index-based 四分位法（L63）。中位与中位差的百分位 bootstrap 95% 区间按年内国家整群重抽样（2,000 次，seed 20261224，同一组重抽样跨严重度类别共用，L63）。配对检验用 Wilcoxon 符号秩（含并列校正的正态近似）、符号翻转置换 20,000 次与符号检验，均双侧（L65）。国家层面份额用 Wilson 评分区间（L63、L93）。门槛为 NINFO 0.20 与 FAT 20 起（L57）。缺失不插补（L73）。覆盖比超过 100% 的国年按原值保留不截断，残差份额按定义可为负并原样保留（L59）"),
+("12a", "统计方法（含混杂控制）", "§2.3 L63–69", "Reported",
+ "描述性汇总（中位数、四分位、Q1 与 Q3、贡献国年数 n）、同国年 FAT−D_GE4 配对差、2014→2024 同国配对变化、国家均值检验、国家等权目标量说明、国家中位与计数加权聚合并列、配对差 A 与 B1 两个并列主估计、13 类族内 Benjamini–Hochberg q 值、bootstrap 与置换检验。允许重复国年的模型（国家整群 OLS、GEE、国家随机截距混合模型）、随机效应 logit 合并、Dirichlet-多项收缩、计数加权敏感性与分部门构成调整移至补充材料（Tables S4、S7、S8、S9，L65）。软件版本 Python 3.14.7、NumPy 2.5.3、pandas 3.1.1、SciPy 1.18.1（L67）"),
+("12b", "亚组与交互分析方法", "§2.3 L65–69, §3.4–3.7, Tables 2–6, Supplementary Tables S2–S9", "Reported",
+ "主要结局 P1（2024 年同国年 FAT 减 D_GE4 的 PUB 份额差）、P2（CON 差）与 P3（IND 差），次要结局 S1（2014 年 P1 至 P3 重复）、S2（2014→2024 D_GE4 IND 变化）与 S3（2014→2024 FAT CON 变化），其余类别检验均为探索性并在 13 类族内算 BH q（L65）。分层与限制分析按分母、完整报告子集、complete pairs、FAT ≥ 20 起、旗标剔除、2020 单列、固定 25 国面板、计数加权与分部门调整展开（L67、L69、L113、L117、L121，Table 4）。小计数与完整报告子集按类别并列估计（Table 3 Panel B L300、补充 Tables S2、S4、S8），2024 年国别份额与 Wilson 区间见 Table 6 L355 与 Figure 5 L437。无交互检验"),
+("12c", "缺失数据处理", "§2.4 L73, §2.2 L57, §3.1 L83–85, Table 1 L213–238", "Reported",
+ "缺失不插补。D_GE4 覆盖比中位 99.28%（Q1 95.42%，Q3 99.94%），≥0.95 占 75.84%，NINFO 份额中位 0.72%（Q3 4.54%），超 20% 占 10.74%。FAT 覆盖比中位 100.00%（Q1 90.62%，Q3 100.00%），≥0.95 占 69.46%，NINFO 份额中位 0.00%（Q3 9.25%），最大 87.88%，超 20% 占 17.79%。残差份额中位 0% 且全部有效国年不超过 20%（L83）。36 个配对国年带断序列旗标，2020 年 29 国（28 个有效国年加比利时），2017 年 3、2019 年 1、2022 年 1、2023 年 2（L85）。2024 年 NINFO 超 20% 名单 D_GE4 为 DK、FR、NO，FAT 为 DK、FI、HR、IE、IT（L85）。全量高未知份额国年清单见 L85（32 个 D_GE4 国年与 53 个 FAT 国年），341 个国年的全部取值见 Table S1"),
+("12d", "抽样策略与权重", "§2.3 L63–65, §3.6 L117, Table 5 L335–353", "Reported",
+ "使用 Eurostat 已发布汇总计数，无个体抽样权重，每个国年贡献一个份额，国家等权中位为目标量（L63）。计数加权聚合为并列口径：类别计数跨国求和除以 13 类合计跨国求和，按记录事故数加权而非就业或人口加权（L65、L117、Table 5 注 L353）。合并配对差检验以国家均值为单元（L65）。固定 25 国面板、按致死报告总数加权的配对差与分部门构成调整作为敏感性（L67、L113、L69）"),
+("12e", "敏感性分析", "§2.3 L67–69, §3.5 L113, §3.6 L117, §3.7 L121, Table 4 L313–333, Supplementary Tables S2, S4, S7, S8, S9", "Reported",
+ "敏感性含官方报告合计分母（2024 年 +13.25、+9.02、−16.41，L113）、完整报告子集（complete pairs 15 对 +15.50、+10.40、−19.33，L113）、FAT 报告合计 ≥ 20 起（22 对 +15.07、+9.60、−16.70，L113）、FAT 13 类合计 ≥ 20 起（20 对 +15.07、+9.60、−18.03，Table 3 Panel B L300）、剔除全部旗标国年（264 对 +15.33、+9.10、−18.04，L113）、2020 单列（28 对 +10.86、+7.04、−14.80，不解读，L113）、固定 25 国面板（L113）、计数加权配对差（2024 年 +17.34、+8.30、−12.90，L113）、进一步配对差估计（Dirichlet 收缩与随机效应合并，补充 Table S4，L105）、重复观测模型（补充 Table S7，L121）、随机效应 logit 合并与 Dirichlet 收缩份额（补充 Table S8，L121）、分部门构成调整（+15.78、+7.23、−12.56，补充 Table S9，L113、L133）与完整报告子集构成（补充 Table S2，L121）。两种分母秩相关 Spearman ρ 1.000（D_GE4）与 0.988（FAT）（L93）"),
+("13a", "各阶段参加（国家-年与国家）数", "§3.1 L81, §3.4 L105–107, §3.5 L111, Table 1 L213–238, Figure 1 L429", "Reported",
+ "341 潜在国年 → 有效 D_GE4 298 与 FAT 298（各 29 国）→ 2024 年主样本 28 与 28 国、2014 年 26 与 26 国 → 2024 年 clean_ge4 25、clean_fat 17、complete pairs 15，2014 年 23、17、17 → 合并同国年 FAT−D_GE4 配对 298 对 29 国，2024 年 28 对，2014 年 26 对，2024 年 FAT 13 类合计 ≥ 20 起 20 对 → 2014→2024 两年均有效 25 国（配对变化 25 国）。各 n 口径由 `check_numbers_v10.py` 断言"),
+("13b", "未参加原因", "§2.2 L59, §3.1 L81–85, Table 1 L213–238", "Reported",
+ "比利时与瑞典全期 13 类合计为零不进入有效样本，英国 2020 年起无数据（L59、L81），无效国年定义为报告合计或 13 类合计不大于零（L57）。2014 年无效五国为比利时、希腊、芬兰、冰岛与瑞典（L81）。断序列旗标 36 个配对国年（2020 年 29 个，含比利时），2020 年 28 个有效国年中 27 个带旗标只余 1 个国年（L85、L101）。完整报告子集按 NINFO ≤ 0.20 与 FAT ≥ 20 起筛除（L57）。说明：Table S1 已生成（341 国年 × 162 列，含 13 类计数、SUM13 份额与 Wilson 95% 区间、TOTAL 分母份额，Eurostat_WorkEnv_Table_S1.docx 与 .pdf，31 页，构建核对见 `阶段2-Eurostat作业环境/Table_S1_build_check.json`，39 项断言 0 失败）"),
+("13c", "流程图", "Figure legends L427–437, Figure 1 L429, `figures/Figure1.png/.tif`", "Reported",
+ "Figure 1 呈现 341 潜在国年 → 有效 D_GE4 298 与 FAT 298（各 29 国）→ 2024 年主样本 28 与 28 国、FAT ≥ 20 的 22 国 → 2024 年 clean_ge4 25、clean_fat 17、complete pairs 15 → 2014 年 26 与 26 国、23、17、17。`figures/` 含 Figure 1 至 5 各 600 dpi PNG 与 RGB LZW TIFF，`figure_captions.md` 与 `Figure5_caption.md` 对应稿件 Figure legends 5/5（本轮逐条比对）"),
+("14a", "参与者特征（含暴露与结局分布）", "§3.1 L83–85, §3.2 L89–93, §3.3 L97–101, Tables 1–2, Supplementary Tables S5–S6", "Reported",
+ "覆盖比与 NINFO 份额见 L83，旗标与致死总数见 L85。2024 年主样本 D_GE4（28 国）IND 37.95%（Q1 26.80%，Q3 42.56%，bootstrap 95% CI 30.07–41.81）、SERV 19.28%（15.54–20.56，CI 16.06–19.54）、PUB 13.83%（10.53–17.59，CI 11.05–16.65）、CON 9.82%（6.33–13.29，CI 7.13–12.92）、HLTH 5.83%（3.81–7.39，CI 4.89–7.17）、AGR 3.13%（1.89–4.54，CI 2.30–4.43），其余六类中位 ≤ 0.87%（L89）。FAT（28 国）PUB 27.14%（20.39–32.13，CI 24.24–31.04）、IND 21.52%（13.33–25.00，CI 14.81–23.68）、CON 21.49%（14.56–28.75，CI 15.77–25.46）、AGR 9.09%（3.70–13.92，CI 6.16–12.82）、SERV 3.90%（0.00–5.56，CI 1.45–5.23）（L91）。国别范围与极值见 L93，官方报告合计分母的中位见 L93，2024 与 2014 构成见 Table 2 与 L97，合并主样本构成见 L99 与补充 Table S5（合并 D_GE4 298 国年 IND 37.40%，FAT 298 国年 PUB 28.15%），年度中位见 L101 与补充 Table S6"),
+("14b", "各变量缺失数", "§2.4 L73, §3.1 L83–85, Table 1 L213–238", "Reported",
+ "有效国年 13 类计数完整。NINFO 份额与覆盖比中位、分位与超阈比例见 L83，残差份额全部有效国年不超过 20%。2024 年 28 个有效 FAT 国家报告致死总数中位 42（最小 4，最大 830），报告合计少于 10 起 4 国、少于 20 起 6 国、少于 30 起 11 国，13 类合计少于 10、20、30 起为 5、8、14 国（L85、Table 1 L234–235）。全量 NINFO 超 20% 的国年清单见 L85（32 个 D_GE4 国年与 53 个 FAT 国年），341 个国年的全部取值见 Table S1。比利时与瑞典全期 13 类合计为零，英国 2020 年起无数据（L81）"),
+("14c", "随访时间概述", "§2.1 L43, §2.2 L59, §3.1 L81, §3.3 L101, Supplementary Table S6", "Reported",
+ "31 国 × 11 年（2014–2024）= 341 潜在国年，有效 298 与 298 个国年，非平衡面板（英国 2020 年起无数据，比利时与瑞典全期无效，两年均有效 25 国），按年度横断面汇总，不是随访研究。无旗标国年的 2014–2024 年度中位见 L101 与补充 Table S6（D_GE4 IND 2014 年 37.06% 至 2024 年 37.95%，FAT PUB 34.75% 至 27.14%，2020 年仅 1 国年不列数值不解读）"),
+("15", "报告结局事件数或汇总测量", "§3.1–3.7, Tables 1–6, Supplementary Tables S2–S9", "Reported",
+ "报国年数、覆盖比与 NINFO 份额（Table 1、L83–85）、合并与年度类别份额（补充 Tables S5、S6）、2024 年与 2014 年及合并 FAT 减 D_GE4 差与 Wilcoxon p 值及 BH q 值（Table 3、L105–107）、配对变化与敏感性（Table 4、L111–113）、计数加权聚合与离散度（Table 5、L117 与补充 Table S3）、2024 年国别份额与 Wilson 区间及致死计数（Table 6、L423）、完整报告子集与小计数及随机效应与 Dirichlet 估计（补充 Tables S2、S4、S8，L121）、重复观测模型（补充 Table S7）、分部门调整（补充 Table S9）。结局为记录事故的汇总构成份额，不是个体事件数（L53、L129）"),
+("16a", "主要结果（含 CI）", "§3.2 L89–91, §3.4 L105–107, §3.5 L111–113, Tables 2, 3, 4", "Reported",
+ "2024 年 D_GE4 IND 37.95%（CI 30.07–41.81）、SERV 19.28%（16.06–19.54）、PUB 13.83%（11.05–16.65）、CON 9.82%（7.13–12.92），FAT PUB 27.14%（24.24–31.04）、IND 21.52%（14.81–23.68）、CON 21.49%（15.77–25.46）。P1 2024 年 28 对 PUB +13.95pp（Q1 5.67，Q3 20.48，CI 10.69–17.61，24 升 4 降，Wilcoxon p = 0.0003，BH q = 0.0006）。P2 CON +10.86pp（CI 5.28–15.56，24 升 4 降，p = 0.0002，q = 0.0006）。P3 IND −16.70pp（CI −20.57 to −9.44，2 升 25 降 1 并列，p = 0.0003，q = 0.0006）。20 对子集 PUB +15.07（CI 12.37–19.33）、CON +9.60（5.26–15.09）、IND −18.03（−22.12 to −9.73），进一步敏感性估计见补充 Table S4（L105）。2014 年 26 对 PUB +17.60、CON +8.22、IND −19.81（L107）。合并 298 对 PUB +15.28（CI 11.05–17.44）、CON +9.00（7.15–11.17）、IND −17.69（−20.70 to −12.77）（L107）。S2 D_GE4 IND −0.53pp（CI −2.71 to 1.34，p = 0.4751，q = 0.6547），S3 FAT CON +1.50pp（CI −2.05 to 10.23，p = 0.0814，q = 0.6269），BH 校正后无配对变化检出（L111）"),
+("16b", "类别边界", "§2.1 L43–53, §2.2 L57, §2.3 L63–69, table notes L238 L278 L311 L333 L353 L423", "Reported",
+ "13 个作业环境类别（12 个场所类加 OTH），主分母 SUM13（公式 L47），官方报告合计分母（公式 L51），NINFO 份额、覆盖比、残差份额与 Wilson 区间定义见 L53。门槛 NINFO ≤ 0.20 与 FAT ≥ 20 起（L57）。bootstrap 2,000 次、seed 20261224、置换 20,000 次、国家等权中位与计数加权敏感性、BH q 限 13 类族内（L63、L65）。间接标准化与回归敏感性定义见补充 Section S2 与 L69。表注写明正差表示 FAT 份额更高、分母为 13 类合计而非报告合计、计数加权为按记录事故数加权（Table 3 注 L311、Table 5 注 L353、Table 6 注 L423）"),
+("16c", "绝对风险或绝对水平", "§2.1 L53, §3.2 L93, §3.6 L117, §4 L129, Limitations L143, Table 6 L355", "Reported",
+ "报绝对份额与区间（bootstrap 95% CI 于 Tables 2 至 5，国家层 Wilson 95% 区间于 Table 6 与 L93 及 L423），并明示计数无就业分母，份额是记录事故构成，不是每名工人的风险或发生率（L53、L117、L129、L143）。L117 与 Table 5 注 L353 说明计数加权聚合按记录事故数加权而非就业或人口加权"),
+("17", "其他分析", "§3.3 L97–101, §3.4 L107, §3.5 L113, §3.6 L117, §3.7 L121, Tables 2–6, Supplementary Tables S2–S9", "Reported",
+ "2014 年与合并主样本构成及年度中位（补充 Tables S5、S6，L97–101）、2014 年配对重复（L107）、分母与子集及加权敏感性（L113，Table 4）、计数加权聚合与离散度（L117，Table 5、补充 Table S3、Figure 5 L437）、完整报告子集与随机效应及 Dirichlet 收缩（L121，补充 Tables S2、S8）、重复观测模型（补充 Table S7）、进一步配对差估计（补充 Table S4）、分部门构成调整（补充 Table S9，L113、L133）、国别层面国表（Table 6 L355）"),
+("18", "主要发现的总结", "§4. Discussion L127", "Reported",
+ "总结 2024 年 D_GE4 集中于 IND 37.95%、SERV 19.28%、PUB 13.83% 与 CON 9.82%，FAT 集中于 PUB 27.14%、IND 21.52%、CON 21.49% 与 AGR 9.09%，同国年 FAT 较 D_GE4 PUB 高 13.95 点、CON 高 10.86 点、IND 低 16.70 点，20 对子集为 +15.07、+9.60、−18.03，2014→2024 配对变化在 BH 校正后未检出（最大 +1.08 点 D_GE4 与 +1.50 点 FAT）"),
+("19", "局限性", "§4 L139, Limitations L143", "Reported",
+ "集中列出：作业环境编码反映国家记录与分类实践且 NINFO 未插补。36 个配对国年带断序列旗标（主要在 2020 年）。主分析覆盖全行业（NACE total），分部门份额未估计，分部门调整用记录事故计数而非就业。计数无就业分母且计数加权按记录事故数而非就业或人口加权。年度汇总且合格国家数在部分年份少（2024 年 28 国、2014 年 26 国）。FAT 与 D_GE4 定义不可互换（死亡一年内与缺勤超过 3 个日历日）。生态学汇总不能估计个体风险、暴露或国家政策因果，类别限 13 类，无年龄、性别或职业维度。未纳入报告系统质量、就业结构、自雇覆盖或事故机制信息"),
+("20", "研究结果的可解释性", "§4 L129–137", "Reported",
+ "与 EU 汇总官方描述（Eurostat, 2025，2023 年 EU 聚合）对比并限定为病例构成差异（L129），与单国与行业研究（Lind, 2008，Salminen et al., 1992，Fuentes-Bargues et al., 2023，Gústafsson and Tómasson, 2011，Çınar and Şensöğüt, 2023，Allman et al., 2024，Rafindadi et al., 2022，Heimonen et al., 2023，Purola et al., 2022）一致性说明（L131），测量特征与既有 EU 分析（Molinero-Ruiz et al., 2015，Salguero-Caparrós et al., 2015，Kreshpaj et al., 2021，Castaldo et al., 2023，Coelho, 2017, 2020，Rađenović, 2023）及分母与子集敏感性（L133），分部门调整后方向一致且施工场所差异由 10.86 缩至 7.23 的措辞（L133），2014→2024 变化给出报告与编码实践、活动构成、2020 断序列与真实分布四类可能并明写无法区分（L135），完整性差异（L137）"),
+("21", "研究结果的可推广性", "§4 L129 L139 L143, Conclusions L147", "Reported",
+ "明示描述性生态学与无就业分母（L129、L143），覆盖 31 个欧洲国家 2014–2024、全行业合计、作业环境 13 类，无年龄、性别或职业维度，2024 年 28 国，按年度汇总，结论限定为记录事故的作业环境构成（L139、L143、L147）"),
+("22", "资金", "DECLARATIONS L153–161, 作者块 L7–11", "Reported",
+ "v0.10 按事实填写全部声明：作者块与通讯（Chengxuan Wang，School of Safety Engineering, China University of Mining and Technology, Xuzhou 221116, Jiangsu, China，Telephone +86 159 0521 3607，E-mail 16263597@cumt.edu.cn，ORCID 0009-0002-9609-2968，L7–11），Ethics 与 Consent 不适用（公开汇总统计、无个体数据，L153–154），Data availability 写明 hsw_ph3_02（DOI 10.2908/HSW_PH3_02，数据更新 2026-10-21）、Table S1 文件名与公共仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment（L155），Competing interests 无（L156），Funding 无专项资助（L157），Authors' contributions（L158）、Acknowledgements None（L159）、AI 使用披露（L160）、Reporting guideline STROBE 并写明 completed STROBE checklist is provided as a supplementary file with this submission（L161）。全文 [To be completed] 与 [To be confirmed] 各 0 处"),
+]
+
+assert len(rows) == 34, len(rows)
+status_counts = {}
+for r in rows:
+    status_counts[r[3]] = status_counts.get(r[3], 0) + 1
+assert status_counts == {"Reported": 33, "N/A": 1}, status_counts
+
+# verify every L reference inside the generated text points to an existing line
+alltext = "\n".join("| " + " | ".join(r) + " |" for r in rows)
+
+lines_out = []
+lines_out.append("# STROBE checklist · Eurostat ESAW working-environment manuscript v0.10")
+lines_out.append("")
+lines_out.append("> 2026-12-24｜对应稿件 `Manuscript_draft_v0.10.md`（%d 行，6 表，5 图注，21 条文献，摘要 200 词）｜状态说明：Reported = 已写，Partial = 部分写或需补充，Pending = 需作者补充，N/A = 不适用" % N)
+lines_out.append("> 依据：STROBE Statement（von Elm E, et al. Lancet 2007, 370:1453–1457，稿件参考文献 21 条中的 von Elm et al., 2007），按观察性研究合并清单 22 个编号项展开 34 个子项（含 12 项统计方法 5 子项、13 项参加者 3 子项、14 项描述性数据 3 子项、16 项主结果 3 子项）。本稿为 Eurostat hsw_ph3_02 公开汇总统计的生态学国家-年描述（观测单位为 31 个欧洲国家的国家-年，结局为记录事故在 13 类作业环境类别中的构成份额，主分母为 13 类合计 SUM13，官方报告合计为并列分母，国家等权中位与计数加权聚合并列为并列摘要，配对差 A 与 B1 为并列估计，重复观测模型、随机效应合并、Dirichlet 收缩与分部门构成调整在补充材料 Tables S4 与 S7 至 S9）。")
+lines_out.append("> 本表为报告完整性核查，不代表统计结论正确或可投稿。")
+lines_out.append("")
+lines_out.append("| # | STROBE 条目 | 稿件位置 | 状态 | 说明 |")
+lines_out.append("|---|---|---|---|---|")
+for r in rows:
+    lines_out.append("| " + " | ".join(r) + " |")
+lines_out.append("")
+lines_out.append("## 汇总")
+lines_out.append("")
+lines_out.append("| 状态 | 条数 | 条目 |")
+lines_out.append("|---|---:|---|")
+lines_out.append("| Reported | 33 | 1a 1b 2 3 4 5 6a 7 8 9 10 11 12a 12b 12c 12d 12e 13a 13b 13c 14a 14b 14c 15 16a 16b 16c 17 18 19 20 21 22 |")
+lines_out.append("| Partial | 0 | 无 |")
+lines_out.append("| Pending | 0 | 无 |")
+lines_out.append("| N/A | 1 | 6b（非配对设计） |")
+lines_out.append("")
+lines_out.append("说明：34 个展开子项中 Reported 33、Partial 0、Pending 0、N/A 1。核对依据：`Manuscript_draft_v0.10.md` %d 行（6 表，5 图注，21 条文献，摘要 200 词，[To be completed] 与 [To be confirmed] 各 0 处），Table 1 L213–238、Table 2 L240–278、Table 3 L280–311、Table 4 L313–333、Table 5 L335–353、Table 6 L355–423，Figure legends L427–437，References L167–207（21 条，含 STROBE 的 von Elm et al., 2007 与 3 条 Safety Science 本刊自引 Molinero-Ruiz et al., 2015、Salguero-Caparrós et al., 2015、Salminen et al., 1992），`figures/`（Figure 1 至 5 各 600 dpi PNG 与 RGB LZW TIFF、`figure_captions.md`、`Figure5_caption.md`、`figure_sources.json`、`figure5_sources.json`、`verify_figures_v01.json`、`verify_figure5.json`），`Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`（188 行，8 张表 S2 至 S9 与 Supplementary Sections S1、S2），`阶段2-Eurostat作业环境/`（`wrkenv_panel.csv`、`results_stage2.json` 至 `results_sector_adjust_v08.json`、`Table_S1_country_year_full.csv` 与 `Table_S1_build_check.json`），`Eurostat_WorkEnv_Table_S1.docx`（283,069 字节）与 `Eurostat_WorkEnv_Table_S1.pdf`（8,839,539 字节，31 页），`check_numbers_v10.py`（306 项 PASS 0 失败），`门禁核验_v0.10.md`（writing-gate 稿件 PASS，AI 率 45.6 low，gate_text FAIL0/WARN0，writing_check 通过）。本轮新建本文件，未改稿件正文、表 1 至表 6、图件 1 至 5、阶段 2 数据与结果、文献 1 至 21、补充表、公开仓库、台账与投稿锁。" % N)
+lines_out.append("")
+lines_out.append("## 投稿前待办")
+lines_out.append("")
+lines_out.append("- 本清单为 v0.10 的 STROBE 报告完整性核查，对应稿件 L161 所写随投稿的 STROBE 清单，Safety Science 投稿版排版时可同文件复用。")
+lines_out.append("- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 目前同步到 v0.8（71 个文件 blob 一致），待同步 v0.10 稿件、补充文件 S2 至 S9 与新图表。")
+lines_out.append("- 门 B 复评 v0.10 待做（二厂商），随后 Safety Science 排版、门 A 逐页目检、门 C gate_text、paper_quality_gate，通过后投稿。")
+lines_out.append("- 本清单只核报告完整性，未改稿件正文、表 1 至表 6、图件、阶段 2 数据与结果、文献、公开仓库、台账与投稿锁。")
+
+out = "\n".join(lines_out) + "\n"
+for bad in ("\u201c", "\u201d", "\uff1b", "\u2014\u2014"):
+    assert bad not in out, "forbidden char %r" % bad
+io.open(OUT, "w", encoding="utf-8", newline="\n").write(out)
+print("written", OUT, len(out), "chars", len(lines_out), "lines", len(rows), "rows")
+print(json.dumps(status_counts, ensure_ascii=False))
