@@ -1,0 +1,12 @@
+{
+ "fails": [],
+ "abstract_words": 200,
+ "chars": 84500,
+ "lines": 438,
+ "tables": 6,
+ "figures": 5,
+ "table_s1_count": 9,
+ "table_s10_count": 3,
+ "codebook_count": 3,
+ "diff_chars_vs_v11": 231
+}
