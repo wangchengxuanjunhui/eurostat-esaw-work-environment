@@ -1,0 +1,14 @@
+{
+ "fails": [],
+ "chars_3_5_before": 3352,
+ "chars_3_5_after": 2320,
+ "abstract_words": 200,
+ "chars": 93422,
+ "lines": 508,
+ "tables": 7,
+ "figures": 5,
+ "table7_rows": 28,
+ "table_s10_count": 4,
+ "table_s1_standalone": 5,
+ "diff_chars_vs_v13": 8694
+}
