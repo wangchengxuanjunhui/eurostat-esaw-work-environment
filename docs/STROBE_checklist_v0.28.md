@@ -56,6 +56,6 @@
 ## 后续步骤
 
 - 本清单为 v0.28 的 STROBE 报告完整性核查，对应稿件 L173 所写随稿提交的 STROBE 清单，Safety Science 排版时可同文件复用。
-- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 已同步 v0.27（2026-12-25 13:14 轮次，261 个文件 blob 一致，含 Manuscript v0.27、STROBE v0.27、Tables S17 与 S18），待同步 v0.28（含 Manuscript v0.28、STROBE v0.28、S17 补表注与 S18 扩列）。
+- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 已同步 v0.28（2026-12-25 13:42 轮次，270 个文件 blob 一致，含 Manuscript v0.28、STROBE v0.28、门禁核验 v0.28、S17 表注补 shifted 区间定义、S18 增 sign-test p 列与 Panel D，以及 make_v28、check_v28、make_strobe_v028、make_supp_s18_v028 与 patch_s17_v028 脚本）。
 - 门 B 复评 v0.27 已完成（对抗自审_v027.md，主审 deepseek-v4-pro 判 Minor revision，无 P0，新增 P1 一项与 P2 四项，二厂商 glm-4-flash 判 Accept，未列 P0，仅作同向佐证）。v0.28 处理 P1-1 与 P2-1 至 P2-4，门 B 复评 v0.28 待做。随后 Safety Science 排版、门 A 逐页目检、门 C gate_text、paper_quality_gate，通过后投稿。
 - 本清单只核报告完整性，未改稿件正文、表 1 至表 6、图件、阶段 2 数据与结果、文献、公开仓库、台账与投稿锁。
