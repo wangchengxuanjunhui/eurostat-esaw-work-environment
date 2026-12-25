@@ -1,6 +1,6 @@
-# Supplementary materials: Tables S1 to S18 and their manuscript sections
+# Supplementary materials: Tables S1 to S19 and their manuscript sections
 
-This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_draft_v0.30.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`.
+This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_draft_v0.31.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`.
 
 | Table | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -20,17 +20,18 @@ This index maps each supplementary table to its file in the repository and to th
 | Table S14 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S14.md` | 2024 restricted main-sample country medians and 2023 EU27 aggregate shares with shifted intervals (sensitivity reference) | Section 3.2 |
 | Table S15 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S15.md` | Random-effects logit pooled shares and paired FAT versus D_GE4 odds ratios | Sections 2.3, 3.4, 3.7 and 4; Limitations |
 | Table S16 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S16.md` | Minimum detectable change and observed 90% interval endpoints for the fixed 25-country panel | Sections 2.4 and 3.5; Limitations |
-| Table S17 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S17.md`; `supplementary/Table_S17_eu27_benchmark_2024.csv` | 2024 EU27 aggregate, 2024 restricted main-sample country medians and comparison boundaries (same extraction, same denominator), with the count-weighted same-country-set comparison and Panel E no-information shares | Section 3.2 |
+| Table S17 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S17.md`; `supplementary/Table_S17_eu27_benchmark_2024.csv` | 2024 EU27 aggregate, 2024 restricted main-sample country medians and comparison boundaries (same extraction, same denominator), with the count-weighted same-country-set comparison and Panel E no-information shares; Panels B and C report whether each shifted interval includes zero | Section 3.2 |
 | Table S18 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S18.md`; `supplementary/Table_S18_change_restricted_panel_2024.csv` | Restricted complete-report paired panel 2014 to 2024 changes for all 13 categories: minimum detectable change, observed 90% interval endpoints, sign-test p values and Panel D fixed-panel sensitivity | Sections 2.3, 3.5 and 4; Table 4 note |
+| Table S19 | `supplementary/Eurostat_WorkEnv_Supplementary_Table_S19.md`; `supplementary/Table_S19_sample_membership_country_year.csv` | Country-year sample membership flags (341 rows): full valid sample, restricted main sample, complete pairs, fixed 25-country panel and the two restricted complete-report paired panels, with year and overall counts and country lists | Sections 2.2 and 3.1; Table 1 note; Availability of data and materials |
 
 ## Related documents
 
 - `docs/table_s1_codebook.md` - column-by-column codebook for Table S1.
 - `docs/table_s1_notes.md` and `docs/table_s1_word_notes.md` - notes for the Table S1 Word file.
-- `docs/STROBE_checklist_v0.30.md` - STROBE checklist for the v0.30 manuscript.
-- `docs/gate_checks_v030.md` - gate checks for the v0.30 manuscript.
+- `docs/STROBE_checklist_v0.31.md` - STROBE checklist for the v0.31 manuscript.
+- `docs/gate_checks_v031.md` - gate checks for the v0.31 manuscript.
 - `docs/api_queries.md` - Eurostat API query log for the `hsw_ph3_02` extraction.
-- `manuscript/Manuscript_draft_v0.30.md` - current manuscript draft (Safety Science format).
+- `manuscript/Manuscript_draft_v0.31.md` - current manuscript draft (Safety Science format).
 - `figures/` - Figures 1 to 5 (600 dpi PNG), captions, source data manifests and verification output.
 
-Table S1 is also available as a Word file (`supplementary/Eurostat_WorkEnv_Table_S1.docx`) and the codebook as a separate markdown file (`supplementary/Eurostat_WorkEnv_Table_S1_codebook.md`). Tables S10, S17 and S18 are provided in both markdown and csv formats in `supplementary/`.
+Table S1 is also available as a Word file (`supplementary/Eurostat_WorkEnv_Table_S1.docx`) and the codebook as a separate markdown file (`supplementary/Eurostat_WorkEnv_Table_S1_codebook.md`). Tables S10, S17, S18 and S19 are provided in both markdown and csv formats in `supplementary/`.
