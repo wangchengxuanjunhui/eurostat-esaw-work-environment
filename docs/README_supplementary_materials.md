@@ -1,6 +1,6 @@
 # Supplementary materials: Tables S1 to S19 and their manuscript sections
 
-This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_draft_v0.33.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`.
+This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_draft_v0.34.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`.
 
 | Table | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -28,10 +28,10 @@ This index maps each supplementary table to its file in the repository and to th
 
 - `docs/table_s1_codebook.md` - column-by-column codebook for Table S1.
 - `docs/table_s1_notes.md` and `docs/table_s1_word_notes.md` - notes for the Table S1 Word file.
-- `docs/STROBE_checklist_v0.33.md` - STROBE checklist for the v0.33 manuscript.
-- `docs/gate_checks_v033.md` - gate checks for the v0.33 manuscript.
+- `docs/STROBE_checklist_v0.34.md` - STROBE checklist for the v0.34 manuscript.
+- `docs/gate_checks_v034.md` - gate checks for the v0.34 manuscript.
 - `docs/api_queries.md` - Eurostat API query log for the `hsw_ph3_02` extraction.
-- `manuscript/Manuscript_draft_v0.33.md` - current manuscript draft (Safety Science format).
+- `manuscript/Manuscript_draft_v0.34.md` - current manuscript draft (Safety Science format).
 - `figures/` - Figures 1 to 5 (600 dpi PNG), captions, source data manifests and verification output.
 
 Table S1 is also available as a Word file (`supplementary/Eurostat_WorkEnv_Table_S1.docx`) and the codebook as a separate markdown file (`supplementary/Eurostat_WorkEnv_Table_S1_codebook.md`). Tables S10, S17, S18 and S19 are provided in both markdown and csv formats in `supplementary/`.
