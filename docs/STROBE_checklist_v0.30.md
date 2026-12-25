@@ -56,6 +56,6 @@
 ## 后续步骤
 
 - 本清单为 v0.30 的 STROBE 报告完整性核查，对应稿件 L173 所写随稿提交的 STROBE 清单，Safety Science 排版时可同文件复用。
-- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 已同步 v0.29（2026-12-25 14:02 轮次，278 个文件 blob 一致，含 Manuscript v0.29、STROBE v0.29、门禁核验 v0.29、补充材料导航 README docs/README_supplementary_materials.md，以及 make_v29、check_v29、make_strobe_v029 脚本），待同步 v0.30（含 Manuscript v0.30、STROBE v0.30、门禁核验 v0.30、三份机器可读 CSV、S17 Panel E 与 S18 表注，以及 make_v30、check_v30、make_strobe_v030 等脚本）。
+- 公开仓库 https://github.com/wangchengxuanjunhui/eurostat-esaw-work-environment 已同步 v0.30（2026-12-25 14:36 轮次，289 个文件 blob 一致，含 Manuscript v0.30、STROBE v0.30、门禁核验 v0.30、三份机器可读 CSV（Table_S1_country_year_full.csv、Table_S17_eu27_benchmark_2024.csv、Table_S18_change_restricted_panel_2024.csv）、S17 Panel E 与 S18 表注与更新后的补充材料导航 README，以及 make_v30、check_v30、make_strobe_v030、make_supp_s17_v030、make_supp_csv_v030 脚本）。
 - 门 B 复评 v0.29 已完成（对抗自审_v029.md，主审 deepseek-v4-pro 判 Minor revision，无 P0，新增 P1 两项与 P2 四项，二厂商 glm-4-flash 判 Major revision 并把尚缺的 CSV 列为 P0，未指出事实或算术错误，仅作同向佐证）。v0.30 处理 P1-1、P1-2 与 P2-1 至 P2-4，门 B 复评 v0.30 待做。随后 Safety Science 排版、门 A 逐页目检、门 C gate_text、paper_quality_gate，通过后投稿。
 - 本清单只核报告完整性，未改稿件正文、表 1 至表 6、图件、阶段 2 数据与结果、文献、公开仓库、台账与投稿锁。
