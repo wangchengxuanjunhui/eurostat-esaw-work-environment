@@ -1,0 +1,11 @@
+{
+ "chars_ms": 102230,
+ "lines_ms": 459,
+ "abstract_words": 198,
+ "diff_chars_vs_v33": 961,
+ "benchmark_words_old": 454,
+ "benchmark_words_new": 382,
+ "sec36_len": 2057,
+ "sec37_len": 1967,
+ "fails": []
+}
