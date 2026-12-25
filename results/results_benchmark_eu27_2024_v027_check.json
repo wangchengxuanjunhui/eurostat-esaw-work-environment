@@ -1,0 +1,33 @@
+{
+ "assertions_total": 258,
+ "assertions_failed": 0,
+ "fails": [],
+ "D_GE4_eu27_2024": {
+  "total": 2780969,
+  "ninfo": 405075,
+  "sum13": 2375895,
+  "ninfo_share": 0.1457,
+  "top5": [
+   "IND",
+   "SERV",
+   "PUB",
+   "CON",
+   "HLTH"
+  ],
+  "spearman_main": 0.9835
+ },
+ "FAT_eu27_2024": {
+  "total": 3367,
+  "ninfo": 407,
+  "sum13": 2959,
+  "ninfo_share": 0.1209,
+  "top5": [
+   "PUB",
+   "IND",
+   "CON",
+   "AGR",
+   "SERV"
+  ],
+  "spearman_main": 0.9665
+ }
+}
