@@ -1,0 +1,8 @@
+{
+ "fails": [],
+ "assertions": 11,
+ "checks_total": 11,
+ "checks_failed": 0,
+ "D_GE4_excludes_zero": 8,
+ "FAT_excludes_zero": 7
+}
