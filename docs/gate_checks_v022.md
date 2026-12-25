@@ -1,0 +1,13 @@
+# 门禁核验 v0.22
+
+- 稿件：`Manuscript_draft_v0.22.md`（438 行，6 表，5 图注，21 条文献，摘要 190 词，93,527 字符，较 v0.21 多 947 字符），v0.21 原稿保留未改。
+- 回应 `对抗自审_v021.md` 的 P0-1、P0-2、P1-3 与 P2-2（P1-1 最小可检变化与 P1-2 随机效应或 logit 模型留待后续分析轮次）：
+  - P0-1：八个领先类别规则在三处写全为 2024 年全有效样本两严重度中位份额的较大者并排除 NINFO 与 TOTAL。§3.2 L93 补 the eight categories with the highest 2024 median share in the full valid sample, taking the larger of the D_GE4 and FAT medians and excluding NINFO and TOTAL。Table 6 表注 L423 改为 the eight highest 2024 median shares in the full valid sample, taking the larger of the D_GE4 and FAT medians and excluding NINFO and TOTAL: IND, SERV, PUB, CON, HLTH, AGR, HOM_IN and SPRT。补充文件 Table S13 表注同步。程序化核对：全有效样本按两严重度中位较大者取前八为 IND、PUB、CON、SERV、AGR、HLTH、HOM_IN、SPRT，与表列一致，受限主样本同法为 AIR 替换 SPRT，确认全有效样本口径必须写明。
+  - P0-2：原 §3.2 混分母四类基准段（2024 年 13 类合计分母国家中位对 2023 年 EU 汇总按报告总数分母）整段替换为同分母全 13 类基准段。新建 `analyze_benchmark_all13_v022.py`、`results_benchmark_all13_v022.json` 与 `results_benchmark_all13_v022_check.json`（11 项断言 0 失败），由同一 hsw_ph3_02 提取（EU27_2020、2023、13 类合计分母）计算 EU27 汇总份额，与 2024 年受限主样本国家中位逐类对比。新建 `Eurostat_WorkEnv_Supplementary_Table_S14.md`（3,835 字符，Panel A 与 Panel B 各 13 行）。正文 §3.2 摘要两个严重度各自前五类，写明 13 类中位移区间含零为 D_GE4 5 类、FAT 6 类，并写明官方 Statistics Explained 按报告总数分母的 EU 汇总另见 §4。审计：按报告总数分母复算 EU27 2023 年 D_GE4 工业 32.04、商业服务 17.81、公共 10.20、建筑 10.20 与 v0.20 印刷值一致。
+  - P1-3：§3.5 L113 首句 The paired differences were stable across sensitivity analyses (Table 4). 改为 The paired differences remained in the same direction across sensitivity analyses (Table 4).。§3.2 L97 的 was stable between 2014 and 2024 改为 had a rank correlation of Spearman ρ = 0.978 between 2014 and 2024。§4 L135 的 was stable between the two years 改为 had a rank correlation of ρ = 0.978 between the two years for both severity categories。全文已无 stable 一词（unstable 一词按统计含义保留）。
+  - P2-2：Data availability L155 补 The analysis files in the repository correspond to the v0.22 snapshot of this manuscript.，并在补充材料导览补 Table S14 文件。
+  - 变更范围：仅第 1、93、97、113、135、155、423 七行变化，其余行与 v0.21 逐字一致。
+- 机器核对：`make_v22.py` 断言 0 失败（`make_v22_check.json`，diff_lines = [1, 93, 97, 113, 135, 155, 423]），`check_v22.py` 595 项 PASS 0 失败（在 v0.21 的 587 项基础上改写基准与规则断言并加入 S14 逐行 26 项核对）。
+- 门禁：writing_check 稿件、Table S14 与 S11 至 S13 补充文件均通过（引号 0、破折号 0、分号 0、省略号 0、AI 腔无），gate_text 稿件、S14 与 S11 至 S13 补充文件均 FAIL 0 / WARN 0，writing-gate 稿件 PASS（AI 率 40.2 low，无阻断无警告）与 S14 PASS（AI 率 51.9 low，无阻断无警告）。
+- 未改：v0.21 及更早原稿、表 1 至表 6、图件 1 至 5 源文件、阶段 2 原数据与结果、文献 1 至 21、Table S11 与 S12 内容、STROBE 清单、公开仓库、台账与投稿锁，未推飞书。
+- 下一步：P1-1 最小可检变化或等效界与 P1-2 随机效应或 logit 模型分析，随后并入 v0.23，再 STROBE 清单更新 v0.22 与 v0.23、公开仓库同步、门 B 复评、Safety Science 排版、门 A 逐页目检、门 C、paper_quality_gate 与投稿。
