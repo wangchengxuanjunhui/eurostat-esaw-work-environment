@@ -1,0 +1,14 @@
+{
+ "chars_ms": 100845,
+ "chars_s15": 20781,
+ "chars_s16": 5656,
+ "chars_s13": 22452,
+ "chars_s14": 4220,
+ "summary_orders": [
+  "S2",
+  "largest D_GE4 median change",
+  "S3",
+  "largest FAT negative change"
+ ],
+ "fails": []
+}
