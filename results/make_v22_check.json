@@ -1,0 +1,29 @@
+{
+ "fails": [],
+ "chars": 93527,
+ "lines": 438,
+ "diff_chars_vs_v21": 947,
+ "diff_lines": [
+  1,
+  93,
+  97,
+  113,
+  135,
+  155,
+  423
+ ],
+ "d_ge4_top5": [
+  "IND",
+  "SERV",
+  "PUB",
+  "CON",
+  "HLTH"
+ ],
+ "fat_top5": [
+  "PUB",
+  "IND",
+  "CON",
+  "AGR",
+  "SERV"
+ ]
+}
