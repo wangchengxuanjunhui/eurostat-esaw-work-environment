@@ -1,0 +1,389 @@
+panel,row_id,row_label,column,value
+A,IND,industrial premises,dge4_count,864239
+A,IND,industrial premises,dge4_sum13_share_pct,36.38
+A,IND,industrial premises,dge4_total_share_pct,31.08
+A,IND,industrial premises,fat_count,698
+A,IND,industrial premises,fat_sum13_share_pct,23.59
+A,IND,industrial premises,fat_total_share_pct,20.73
+A,CON,construction sites,dge4_count,269451
+A,CON,construction sites,dge4_sum13_share_pct,11.34
+A,CON,construction sites,dge4_total_share_pct,9.69
+A,CON,construction sites,fat_count,556
+A,CON,construction sites,fat_sum13_share_pct,18.79
+A,CON,construction sites,fat_total_share_pct,16.51
+A,AGR,agricultural areas,dge4_count,135292
+A,AGR,agricultural areas,dge4_sum13_share_pct,5.69
+A,AGR,agricultural areas,dge4_total_share_pct,4.86
+A,AGR,agricultural areas,fat_count,319
+A,AGR,agricultural areas,fat_sum13_share_pct,10.78
+A,AGR,agricultural areas,fat_total_share_pct,9.47
+A,SERV,commercial services and office areas,dge4_count,484771
+A,SERV,commercial services and office areas,dge4_sum13_share_pct,20.40
+A,SERV,commercial services and office areas,dge4_total_share_pct,17.43
+A,SERV,commercial services and office areas,fat_count,242
+A,SERV,commercial services and office areas,fat_sum13_share_pct,8.18
+A,SERV,commercial services and office areas,fat_total_share_pct,7.19
+A,HLTH,health and medical facilities,dge4_count,172646
+A,HLTH,health and medical facilities,dge4_sum13_share_pct,7.27
+A,HLTH,health and medical facilities,dge4_total_share_pct,6.21
+A,HLTH,health and medical facilities,fat_count,31
+A,HLTH,health and medical facilities,fat_sum13_share_pct,1.05
+A,HLTH,health and medical facilities,fat_total_share_pct,0.92
+A,PUB,public areas,dge4_count,275339
+A,PUB,public areas,dge4_sum13_share_pct,11.59
+A,PUB,public areas,dge4_total_share_pct,9.90
+A,PUB,public areas,fat_count,864
+A,PUB,public areas,fat_sum13_share_pct,29.20
+A,PUB,public areas,fat_total_share_pct,25.66
+A,HOM_IN,residential areas,dge4_count,76845
+A,HOM_IN,residential areas,dge4_sum13_share_pct,3.23
+A,HOM_IN,residential areas,dge4_total_share_pct,2.76
+A,HOM_IN,residential areas,fat_count,83
+A,HOM_IN,residential areas,fat_sum13_share_pct,2.81
+A,HOM_IN,residential areas,fat_total_share_pct,2.47
+A,SPRT,sports facilities,dge4_count,43235
+A,SPRT,sports facilities,dge4_sum13_share_pct,1.82
+A,SPRT,sports facilities,dge4_total_share_pct,1.55
+A,SPRT,sports facilities,fat_count,12
+A,SPRT,sports facilities,fat_sum13_share_pct,0.41
+A,SPRT,sports facilities,fat_total_share_pct,0.36
+A,AIR,air or high altitude,dge4_count,9321
+A,AIR,air or high altitude,dge4_sum13_share_pct,0.39
+A,AIR,air or high altitude,dge4_total_share_pct,0.34
+A,AIR,air or high altitude,fat_count,61
+A,AIR,air or high altitude,fat_sum13_share_pct,2.06
+A,AIR,air or high altitude,fat_total_share_pct,1.81
+A,UNDGRD,underground,dge4_count,4333
+A,UNDGRD,underground,dge4_sum13_share_pct,0.18
+A,UNDGRD,underground,dge4_total_share_pct,0.16
+A,UNDGRD,underground,fat_count,30
+A,UNDGRD,underground,fat_sum13_share_pct,1.01
+A,UNDGRD,underground,fat_total_share_pct,0.89
+A,WTR,water or water-related locations,dge4_count,6684
+A,WTR,water or water-related locations,dge4_sum13_share_pct,0.28
+A,WTR,water or water-related locations,dge4_total_share_pct,0.24
+A,WTR,water or water-related locations,fat_count,42
+A,WTR,water or water-related locations,fat_sum13_share_pct,1.42
+A,WTR,water or water-related locations,fat_total_share_pct,1.25
+A,HPR,high-pressure environments,dge4_count,516
+A,HPR,high-pressure environments,dge4_sum13_share_pct,0.02
+A,HPR,high-pressure environments,dge4_total_share_pct,0.02
+A,HPR,high-pressure environments,fat_count,3
+A,HPR,high-pressure environments,fat_sum13_share_pct,0.10
+A,HPR,high-pressure environments,fat_total_share_pct,0.09
+A,OTH,other locations not elsewhere classified,dge4_count,33223
+A,OTH,other locations not elsewhere classified,dge4_sum13_share_pct,1.40
+A,OTH,other locations not elsewhere classified,dge4_total_share_pct,1.19
+A,OTH,other locations not elsewhere classified,fat_count,18
+A,OTH,other locations not elsewhere classified,fat_sum13_share_pct,0.61
+A,OTH,other locations not elsewhere classified,fat_total_share_pct,0.53
+A,SUM13,13-category sum,dge4_count,2375895
+A,SUM13,13-category sum,dge4_sum13_share_pct,100.00
+A,SUM13,13-category sum,dge4_total_share_pct,85.43
+A,SUM13,13-category sum,fat_count,2959
+A,SUM13,13-category sum,fat_sum13_share_pct,100.00
+A,SUM13,13-category sum,fat_total_share_pct,87.88
+A,TOTAL,Reported total,dge4_count,2780969
+A,TOTAL,Reported total,dge4_sum13_share_pct,
+A,TOTAL,Reported total,dge4_total_share_pct,100.00
+A,TOTAL,Reported total,fat_count,3367
+A,TOTAL,Reported total,fat_sum13_share_pct,
+A,TOTAL,Reported total,fat_total_share_pct,100.00
+A,NINFO,No information,dge4_count,405075
+A,NINFO,No information,dge4_sum13_share_pct,
+A,NINFO,No information,dge4_total_share_pct,14.57
+A,NINFO,No information,fat_count,407
+A,NINFO,No information,fat_sum13_share_pct,
+A,NINFO,No information,fat_total_share_pct,12.09
+B,IND,industrial premises,country_median_pct,39.07
+B,IND,industrial premises,median_bootstrap_ci95_low_pct,31.42
+B,IND,industrial premises,median_bootstrap_ci95_high_pct,42.56
+B,IND,industrial premises,eu27_aggregate_pct,36.38
+B,IND,industrial premises,difference_pp,2.69
+B,IND,industrial premises,shifted_ci95_low_pp,-4.96
+B,IND,industrial premises,shifted_ci95_high_pp,6.18
+B,IND,industrial premises,includes_zero,yes
+B,CON,construction sites,country_median_pct,9.81
+B,CON,construction sites,median_bootstrap_ci95_low_pct,6.77
+B,CON,construction sites,median_bootstrap_ci95_high_pct,13.16
+B,CON,construction sites,eu27_aggregate_pct,11.34
+B,CON,construction sites,difference_pp,-1.53
+B,CON,construction sites,shifted_ci95_low_pp,-4.57
+B,CON,construction sites,shifted_ci95_high_pp,1.82
+B,CON,construction sites,includes_zero,yes
+B,AGR,agricultural areas,country_median_pct,3.25
+B,AGR,agricultural areas,median_bootstrap_ci95_low_pct,2.36
+B,AGR,agricultural areas,median_bootstrap_ci95_high_pct,4.50
+B,AGR,agricultural areas,eu27_aggregate_pct,5.69
+B,AGR,agricultural areas,difference_pp,-2.44
+B,AGR,agricultural areas,shifted_ci95_low_pp,-3.34
+B,AGR,agricultural areas,shifted_ci95_high_pp,-1.19
+B,AGR,agricultural areas,includes_zero,no
+B,SERV,commercial services and office areas,country_median_pct,19.35
+B,SERV,commercial services and office areas,median_bootstrap_ci95_low_pct,16.17
+B,SERV,commercial services and office areas,median_bootstrap_ci95_high_pct,19.59
+B,SERV,commercial services and office areas,eu27_aggregate_pct,20.40
+B,SERV,commercial services and office areas,difference_pp,-1.05
+B,SERV,commercial services and office areas,shifted_ci95_low_pp,-4.23
+B,SERV,commercial services and office areas,shifted_ci95_high_pp,-0.82
+B,SERV,commercial services and office areas,includes_zero,no
+B,HLTH,health and medical facilities,country_median_pct,5.77
+B,HLTH,health and medical facilities,median_bootstrap_ci95_low_pct,4.84
+B,HLTH,health and medical facilities,median_bootstrap_ci95_high_pct,7.06
+B,HLTH,health and medical facilities,eu27_aggregate_pct,7.27
+B,HLTH,health and medical facilities,difference_pp,-1.49
+B,HLTH,health and medical facilities,shifted_ci95_low_pp,-2.43
+B,HLTH,health and medical facilities,shifted_ci95_high_pp,-0.21
+B,HLTH,health and medical facilities,includes_zero,no
+B,PUB,public areas,country_median_pct,13.21
+B,PUB,public areas,median_bootstrap_ci95_low_pct,11.05
+B,PUB,public areas,median_bootstrap_ci95_high_pct,17.58
+B,PUB,public areas,eu27_aggregate_pct,11.59
+B,PUB,public areas,difference_pp,1.63
+B,PUB,public areas,shifted_ci95_low_pp,-0.54
+B,PUB,public areas,shifted_ci95_high_pp,5.99
+B,PUB,public areas,includes_zero,yes
+B,HOM_IN,residential areas,country_median_pct,2.61
+B,HOM_IN,residential areas,median_bootstrap_ci95_low_pct,1.68
+B,HOM_IN,residential areas,median_bootstrap_ci95_high_pct,3.05
+B,HOM_IN,residential areas,eu27_aggregate_pct,3.23
+B,HOM_IN,residential areas,difference_pp,-0.62
+B,HOM_IN,residential areas,shifted_ci95_low_pp,-1.56
+B,HOM_IN,residential areas,shifted_ci95_high_pp,-0.19
+B,HOM_IN,residential areas,includes_zero,no
+B,SPRT,sports facilities,country_median_pct,0.77
+B,SPRT,sports facilities,median_bootstrap_ci95_low_pct,0.63
+B,SPRT,sports facilities,median_bootstrap_ci95_high_pct,1.78
+B,SPRT,sports facilities,eu27_aggregate_pct,1.82
+B,SPRT,sports facilities,difference_pp,-1.05
+B,SPRT,sports facilities,shifted_ci95_low_pp,-1.19
+B,SPRT,sports facilities,shifted_ci95_high_pp,-0.04
+B,SPRT,sports facilities,includes_zero,no
+B,AIR,air or high altitude,country_median_pct,0.24
+B,AIR,air or high altitude,median_bootstrap_ci95_low_pct,0.15
+B,AIR,air or high altitude,median_bootstrap_ci95_high_pct,0.34
+B,AIR,air or high altitude,eu27_aggregate_pct,0.39
+B,AIR,air or high altitude,difference_pp,-0.15
+B,AIR,air or high altitude,shifted_ci95_low_pp,-0.24
+B,AIR,air or high altitude,shifted_ci95_high_pp,-0.05
+B,AIR,air or high altitude,includes_zero,no
+B,UNDGRD,underground,country_median_pct,0.10
+B,UNDGRD,underground,median_bootstrap_ci95_low_pct,0.07
+B,UNDGRD,underground,median_bootstrap_ci95_high_pct,0.21
+B,UNDGRD,underground,eu27_aggregate_pct,0.18
+B,UNDGRD,underground,difference_pp,-0.08
+B,UNDGRD,underground,shifted_ci95_low_pp,-0.11
+B,UNDGRD,underground,shifted_ci95_high_pp,0.02
+B,UNDGRD,underground,includes_zero,yes
+B,WTR,water or water-related locations,country_median_pct,0.47
+B,WTR,water or water-related locations,median_bootstrap_ci95_low_pct,0.12
+B,WTR,water or water-related locations,median_bootstrap_ci95_high_pct,0.66
+B,WTR,water or water-related locations,eu27_aggregate_pct,0.28
+B,WTR,water or water-related locations,difference_pp,0.18
+B,WTR,water or water-related locations,shifted_ci95_low_pp,-0.16
+B,WTR,water or water-related locations,shifted_ci95_high_pp,0.38
+B,WTR,water or water-related locations,includes_zero,yes
+B,HPR,high-pressure environments,country_median_pct,0.00
+B,HPR,high-pressure environments,median_bootstrap_ci95_low_pct,0.00
+B,HPR,high-pressure environments,median_bootstrap_ci95_high_pct,0.00
+B,HPR,high-pressure environments,eu27_aggregate_pct,0.02
+B,HPR,high-pressure environments,difference_pp,-0.02
+B,HPR,high-pressure environments,shifted_ci95_low_pp,-0.02
+B,HPR,high-pressure environments,shifted_ci95_high_pp,-0.02
+B,HPR,high-pressure environments,includes_zero,no
+B,OTH,other locations not elsewhere classified,country_median_pct,0.32
+B,OTH,other locations not elsewhere classified,median_bootstrap_ci95_low_pct,0.02
+B,OTH,other locations not elsewhere classified,median_bootstrap_ci95_high_pct,0.78
+B,OTH,other locations not elsewhere classified,eu27_aggregate_pct,1.40
+B,OTH,other locations not elsewhere classified,difference_pp,-1.08
+B,OTH,other locations not elsewhere classified,shifted_ci95_low_pp,-1.38
+B,OTH,other locations not elsewhere classified,shifted_ci95_high_pp,-0.62
+B,OTH,other locations not elsewhere classified,includes_zero,no
+C,IND,industrial premises,country_median_pct,22.50
+C,IND,industrial premises,median_bootstrap_ci95_low_pct,14.81
+C,IND,industrial premises,median_bootstrap_ci95_high_pct,26.27
+C,IND,industrial premises,eu27_aggregate_pct,23.59
+C,IND,industrial premises,difference_pp,-1.09
+C,IND,industrial premises,shifted_ci95_low_pp,-8.77
+C,IND,industrial premises,shifted_ci95_high_pp,2.68
+C,IND,industrial premises,includes_zero,yes
+C,CON,construction sites,country_median_pct,17.72
+C,CON,construction sites,median_bootstrap_ci95_low_pct,14.06
+C,CON,construction sites,median_bootstrap_ci95_high_pct,23.20
+C,CON,construction sites,eu27_aggregate_pct,18.79
+C,CON,construction sites,difference_pp,-1.07
+C,CON,construction sites,shifted_ci95_low_pp,-4.73
+C,CON,construction sites,shifted_ci95_high_pp,4.41
+C,CON,construction sites,includes_zero,yes
+C,AGR,agricultural areas,country_median_pct,9.27
+C,AGR,agricultural areas,median_bootstrap_ci95_low_pct,7.50
+C,AGR,agricultural areas,median_bootstrap_ci95_high_pct,14.81
+C,AGR,agricultural areas,eu27_aggregate_pct,10.78
+C,AGR,agricultural areas,difference_pp,-1.51
+C,AGR,agricultural areas,shifted_ci95_low_pp,-3.28
+C,AGR,agricultural areas,shifted_ci95_high_pp,4.03
+C,AGR,agricultural areas,includes_zero,yes
+C,SERV,commercial services and office areas,country_median_pct,4.55
+C,SERV,commercial services and office areas,median_bootstrap_ci95_low_pct,1.94
+C,SERV,commercial services and office areas,median_bootstrap_ci95_high_pct,5.56
+C,SERV,commercial services and office areas,eu27_aggregate_pct,8.18
+C,SERV,commercial services and office areas,difference_pp,-3.63
+C,SERV,commercial services and office areas,shifted_ci95_low_pp,-6.24
+C,SERV,commercial services and office areas,shifted_ci95_high_pp,-2.62
+C,SERV,commercial services and office areas,includes_zero,no
+C,HLTH,health and medical facilities,country_median_pct,0.00
+C,HLTH,health and medical facilities,median_bootstrap_ci95_low_pct,0.00
+C,HLTH,health and medical facilities,median_bootstrap_ci95_high_pct,0.25
+C,HLTH,health and medical facilities,eu27_aggregate_pct,1.05
+C,HLTH,health and medical facilities,difference_pp,-1.05
+C,HLTH,health and medical facilities,shifted_ci95_low_pp,-1.05
+C,HLTH,health and medical facilities,shifted_ci95_high_pp,-0.80
+C,HLTH,health and medical facilities,includes_zero,no
+C,PUB,public areas,country_median_pct,29.63
+C,PUB,public areas,median_bootstrap_ci95_low_pct,24.40
+C,PUB,public areas,median_bootstrap_ci95_high_pct,32.50
+C,PUB,public areas,eu27_aggregate_pct,29.20
+C,PUB,public areas,difference_pp,0.43
+C,PUB,public areas,shifted_ci95_low_pp,-4.80
+C,PUB,public areas,shifted_ci95_high_pp,3.30
+C,PUB,public areas,includes_zero,yes
+C,HOM_IN,residential areas,country_median_pct,1.85
+C,HOM_IN,residential areas,median_bootstrap_ci95_low_pct,0.00
+C,HOM_IN,residential areas,median_bootstrap_ci95_high_pct,2.50
+C,HOM_IN,residential areas,eu27_aggregate_pct,2.81
+C,HOM_IN,residential areas,difference_pp,-0.95
+C,HOM_IN,residential areas,shifted_ci95_low_pp,-2.81
+C,HOM_IN,residential areas,shifted_ci95_high_pp,-0.31
+C,HOM_IN,residential areas,includes_zero,no
+C,SPRT,sports facilities,country_median_pct,0.00
+C,SPRT,sports facilities,median_bootstrap_ci95_low_pct,0.00
+C,SPRT,sports facilities,median_bootstrap_ci95_high_pct,0.40
+C,SPRT,sports facilities,eu27_aggregate_pct,0.41
+C,SPRT,sports facilities,difference_pp,-0.41
+C,SPRT,sports facilities,shifted_ci95_low_pp,-0.41
+C,SPRT,sports facilities,shifted_ci95_high_pp,-0.01
+C,SPRT,sports facilities,includes_zero,no
+C,AIR,air or high altitude,country_median_pct,2.40
+C,AIR,air or high altitude,median_bootstrap_ci95_low_pct,0.00
+C,AIR,air or high altitude,median_bootstrap_ci95_high_pct,4.55
+C,AIR,air or high altitude,eu27_aggregate_pct,2.06
+C,AIR,air or high altitude,difference_pp,0.34
+C,AIR,air or high altitude,shifted_ci95_low_pp,-2.06
+C,AIR,air or high altitude,shifted_ci95_high_pp,2.48
+C,AIR,air or high altitude,includes_zero,yes
+C,UNDGRD,underground,country_median_pct,0.00
+C,UNDGRD,underground,median_bootstrap_ci95_low_pct,0.00
+C,UNDGRD,underground,median_bootstrap_ci95_high_pct,0.83
+C,UNDGRD,underground,eu27_aggregate_pct,1.01
+C,UNDGRD,underground,difference_pp,-1.01
+C,UNDGRD,underground,shifted_ci95_low_pp,-1.01
+C,UNDGRD,underground,shifted_ci95_high_pp,-0.18
+C,UNDGRD,underground,includes_zero,no
+C,WTR,water or water-related locations,country_median_pct,1.20
+C,WTR,water or water-related locations,median_bootstrap_ci95_low_pct,0.00
+C,WTR,water or water-related locations,median_bootstrap_ci95_high_pct,2.00
+C,WTR,water or water-related locations,eu27_aggregate_pct,1.42
+C,WTR,water or water-related locations,difference_pp,-0.22
+C,WTR,water or water-related locations,shifted_ci95_low_pp,-1.42
+C,WTR,water or water-related locations,shifted_ci95_high_pp,0.59
+C,WTR,water or water-related locations,includes_zero,yes
+C,HPR,high-pressure environments,country_median_pct,0.00
+C,HPR,high-pressure environments,median_bootstrap_ci95_low_pct,0.00
+C,HPR,high-pressure environments,median_bootstrap_ci95_high_pct,0.00
+C,HPR,high-pressure environments,eu27_aggregate_pct,0.10
+C,HPR,high-pressure environments,difference_pp,-0.10
+C,HPR,high-pressure environments,shifted_ci95_low_pp,-0.10
+C,HPR,high-pressure environments,shifted_ci95_high_pp,-0.10
+C,HPR,high-pressure environments,includes_zero,no
+C,OTH,other locations not elsewhere classified,country_median_pct,0.00
+C,OTH,other locations not elsewhere classified,median_bootstrap_ci95_low_pct,0.00
+C,OTH,other locations not elsewhere classified,median_bootstrap_ci95_high_pct,0.27
+C,OTH,other locations not elsewhere classified,eu27_aggregate_pct,0.61
+C,OTH,other locations not elsewhere classified,difference_pp,-0.61
+C,OTH,other locations not elsewhere classified,shifted_ci95_low_pp,-0.61
+C,OTH,other locations not elsewhere classified,shifted_ci95_high_pp,-0.34
+C,OTH,other locations not elsewhere classified,includes_zero,no
+D,IND,industrial premises,dge4_restricted_country_weighted_pct,38.05
+D,IND,industrial premises,dge4_eu27_pct,36.38
+D,IND,industrial premises,dge4_difference_pp,1.68
+D,IND,industrial premises,fat_restricted_country_weighted_pct,23.71
+D,IND,industrial premises,fat_eu27_pct,23.59
+D,IND,industrial premises,fat_difference_pp,0.12
+D,CON,construction sites,dge4_restricted_country_weighted_pct,12.10
+D,CON,construction sites,dge4_eu27_pct,11.34
+D,CON,construction sites,dge4_difference_pp,0.75
+D,CON,construction sites,fat_restricted_country_weighted_pct,18.64
+D,CON,construction sites,fat_eu27_pct,18.79
+D,CON,construction sites,fat_difference_pp,-0.15
+D,AGR,agricultural areas,dge4_restricted_country_weighted_pct,5.95
+D,AGR,agricultural areas,dge4_eu27_pct,5.69
+D,AGR,agricultural areas,dge4_difference_pp,0.25
+D,AGR,agricultural areas,fat_restricted_country_weighted_pct,11.57
+D,AGR,agricultural areas,fat_eu27_pct,10.78
+D,AGR,agricultural areas,fat_difference_pp,0.79
+D,SERV,commercial services and office areas,dge4_restricted_country_weighted_pct,17.26
+D,SERV,commercial services and office areas,dge4_eu27_pct,20.40
+D,SERV,commercial services and office areas,dge4_difference_pp,-3.14
+D,SERV,commercial services and office areas,fat_restricted_country_weighted_pct,8.72
+D,SERV,commercial services and office areas,fat_eu27_pct,8.18
+D,SERV,commercial services and office areas,fat_difference_pp,0.55
+D,HLTH,health and medical facilities,dge4_restricted_country_weighted_pct,6.79
+D,HLTH,health and medical facilities,dge4_eu27_pct,7.27
+D,HLTH,health and medical facilities,dge4_difference_pp,-0.47
+D,HLTH,health and medical facilities,fat_restricted_country_weighted_pct,1.08
+D,HLTH,health and medical facilities,fat_eu27_pct,1.05
+D,HLTH,health and medical facilities,fat_difference_pp,0.03
+D,PUB,public areas,dge4_restricted_country_weighted_pct,12.63
+D,PUB,public areas,dge4_eu27_pct,11.59
+D,PUB,public areas,dge4_difference_pp,1.04
+D,PUB,public areas,fat_restricted_country_weighted_pct,27.36
+D,PUB,public areas,fat_eu27_pct,29.20
+D,PUB,public areas,fat_difference_pp,-1.84
+D,HOM_IN,residential areas,dge4_restricted_country_weighted_pct,2.87
+D,HOM_IN,residential areas,dge4_eu27_pct,3.23
+D,HOM_IN,residential areas,dge4_difference_pp,-0.36
+D,HOM_IN,residential areas,fat_restricted_country_weighted_pct,3.00
+D,HOM_IN,residential areas,fat_eu27_pct,2.81
+D,HOM_IN,residential areas,fat_difference_pp,0.19
+D,SPRT,sports facilities,dge4_restricted_country_weighted_pct,1.70
+D,SPRT,sports facilities,dge4_eu27_pct,1.82
+D,SPRT,sports facilities,dge4_difference_pp,-0.12
+D,SPRT,sports facilities,fat_restricted_country_weighted_pct,0.42
+D,SPRT,sports facilities,fat_eu27_pct,0.41
+D,SPRT,sports facilities,fat_difference_pp,0.02
+D,AIR,air or high altitude,dge4_restricted_country_weighted_pct,0.43
+D,AIR,air or high altitude,dge4_eu27_pct,0.39
+D,AIR,air or high altitude,dge4_difference_pp,0.04
+D,AIR,air or high altitude,fat_restricted_country_weighted_pct,2.19
+D,AIR,air or high altitude,fat_eu27_pct,2.06
+D,AIR,air or high altitude,fat_difference_pp,0.13
+D,UNDGRD,underground,dge4_restricted_country_weighted_pct,0.21
+D,UNDGRD,underground,dge4_eu27_pct,0.18
+D,UNDGRD,underground,dge4_difference_pp,0.03
+D,UNDGRD,underground,fat_restricted_country_weighted_pct,1.00
+D,UNDGRD,underground,fat_eu27_pct,1.01
+D,UNDGRD,underground,fat_difference_pp,-0.01
+D,WTR,water or water-related locations,dge4_restricted_country_weighted_pct,0.31
+D,WTR,water or water-related locations,dge4_eu27_pct,0.28
+D,WTR,water or water-related locations,dge4_difference_pp,0.03
+D,WTR,water or water-related locations,fat_restricted_country_weighted_pct,1.61
+D,WTR,water or water-related locations,fat_eu27_pct,1.42
+D,WTR,water or water-related locations,fat_difference_pp,0.19
+D,HPR,high-pressure environments,dge4_restricted_country_weighted_pct,0.02
+D,HPR,high-pressure environments,dge4_eu27_pct,0.02
+D,HPR,high-pressure environments,dge4_difference_pp,0.00
+D,HPR,high-pressure environments,fat_restricted_country_weighted_pct,0.08
+D,HPR,high-pressure environments,fat_eu27_pct,0.10
+D,HPR,high-pressure environments,fat_difference_pp,-0.02
+D,OTH,other locations not elsewhere classified,dge4_restricted_country_weighted_pct,1.68
+D,OTH,other locations not elsewhere classified,dge4_eu27_pct,1.40
+D,OTH,other locations not elsewhere classified,dge4_difference_pp,0.28
+D,OTH,other locations not elsewhere classified,fat_restricted_country_weighted_pct,0.61
+D,OTH,other locations not elsewhere classified,fat_eu27_pct,0.61
+D,OTH,other locations not elsewhere classified,fat_difference_pp,0.01
+E,eu27_aggregate,2024 EU27 aggregate NINFO share (%),dge4_pct,14.57
+E,eu27_aggregate,2024 EU27 aggregate NINFO share (%),fat_pct,12.09
+E,restricted_main_sample_median,2024 restricted main-sample country median NINFO share (%),dge4_pct,0.32
+E,restricted_main_sample_median,2024 restricted main-sample country median NINFO share (%),fat_pct,0.00
+E,restricted_same_set_count_weighted,2024 same restricted country set count-weighted NINFO share (%),dge4_pct,4.13
+E,restricted_same_set_count_weighted,2024 same restricted country set count-weighted NINFO share (%),fat_pct,3.56
