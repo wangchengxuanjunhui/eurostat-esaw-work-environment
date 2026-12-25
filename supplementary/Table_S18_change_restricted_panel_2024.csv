@@ -1,0 +1,433 @@
+panel,row_id,row_label,severity,column,value
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,n,22
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,observed_median_pp,-0.26
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,ci95_low_pp,-2.51
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,ci95_high_pp,2.05
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,ci90_low_pp,-2.14
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,ci90_high_pp,1.34
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,sd_pp,4.13
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,mdc_t_pp,2.47
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,mdc_w_pp,2.63
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,mdc_w_bonferroni_pp,3.91
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,mdc_sign_pp,9.60
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,sign_test_p,1.0000
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,larger_abs_ci90_endpoint_pp,2.14
+A,S2,S2 non-fatal industrial premises change | industrial premises (IND),D_GE4,category_code,IND
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,n,22
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,observed_median_pp,1.12
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,ci95_low_pp,0.17
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,ci95_high_pp,1.90
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,ci90_low_pp,0.38
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,ci90_high_pp,1.76
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,sd_pp,2.35
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,mdc_t_pp,
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,mdc_w_pp,
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,mdc_w_bonferroni_pp,
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,mdc_sign_pp,
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,sign_test_p,0.0266
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,larger_abs_ci90_endpoint_pp,
+A,HLTH_largest,Largest D_GE4 median change | health and medical facilities (HLTH),D_GE4,category_code,HLTH
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,n,13
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,observed_median_pp,0.25
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,ci95_low_pp,-4.95
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,ci95_high_pp,4.15
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,ci90_low_pp,-4.95
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,ci90_high_pp,4.15
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,sd_pp,5.54
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,mdc_t_pp,4.30
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,mdc_w_pp,4.80
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,mdc_w_bonferroni_pp,8.06
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,mdc_sign_pp,11.74
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,sign_test_p,1.0000
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,larger_abs_ci90_endpoint_pp,4.95
+A,S3,S3 fatal construction sites change | construction sites (CON),FAT,category_code,CON
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,n,13
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,observed_median_pp,3.31
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,ci95_low_pp,-1.46
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,ci95_high_pp,6.56
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,ci90_low_pp,-1.46
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,ci90_high_pp,6.56
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,sd_pp,6.60
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,mdc_t_pp,
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,mdc_w_pp,
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,mdc_w_bonferroni_pp,
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,mdc_sign_pp,
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,sign_test_p,0.5811
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,larger_abs_ci90_endpoint_pp,
+A,AGR_largest,Largest FAT median change | agricultural areas (AGR),FAT,category_code,AGR
+B,IND,industrial premises,D_GE4,observed_median_pp,-0.26
+B,IND,industrial premises,D_GE4,q1_pp,-2.87
+B,IND,industrial premises,D_GE4,q3_pp,2.75
+B,IND,industrial premises,D_GE4,ci95_low_pp,-2.51
+B,IND,industrial premises,D_GE4,ci95_high_pp,2.05
+B,IND,industrial premises,D_GE4,ci90_low_pp,-2.14
+B,IND,industrial premises,D_GE4,ci90_high_pp,1.34
+B,IND,industrial premises,D_GE4,n_up,11
+B,IND,industrial premises,D_GE4,n_down,11
+B,IND,industrial premises,D_GE4,n_zero,0
+B,IND,industrial premises,D_GE4,sd_pp,4.13
+B,IND,industrial premises,D_GE4,wilcoxon_p,0.7332
+B,IND,industrial premises,D_GE4,sign_test_p,1.0000
+B,IND,industrial premises,D_GE4,bh_q,0.8519
+B,CON,construction sites,D_GE4,observed_median_pp,-0.49
+B,CON,construction sites,D_GE4,q1_pp,-1.63
+B,CON,construction sites,D_GE4,q3_pp,0.21
+B,CON,construction sites,D_GE4,ci95_low_pp,-1.44
+B,CON,construction sites,D_GE4,ci95_high_pp,0.21
+B,CON,construction sites,D_GE4,ci90_low_pp,-1.30
+B,CON,construction sites,D_GE4,ci90_high_pp,0.21
+B,CON,construction sites,D_GE4,n_up,9
+B,CON,construction sites,D_GE4,n_down,13
+B,CON,construction sites,D_GE4,n_zero,0
+B,CON,construction sites,D_GE4,sd_pp,2.82
+B,CON,construction sites,D_GE4,wilcoxon_p,0.3896
+B,CON,construction sites,D_GE4,sign_test_p,0.5235
+B,CON,construction sites,D_GE4,bh_q,0.5628
+B,AGR,agricultural areas,D_GE4,observed_median_pp,-0.35
+B,AGR,agricultural areas,D_GE4,q1_pp,-1.47
+B,AGR,agricultural areas,D_GE4,q3_pp,0.06
+B,AGR,agricultural areas,D_GE4,ci95_low_pp,-1.22
+B,AGR,agricultural areas,D_GE4,ci95_high_pp,0.06
+B,AGR,agricultural areas,D_GE4,ci90_low_pp,-1.20
+B,AGR,agricultural areas,D_GE4,ci90_high_pp,0.02
+B,AGR,agricultural areas,D_GE4,n_up,8
+B,AGR,agricultural areas,D_GE4,n_down,14
+B,AGR,agricultural areas,D_GE4,n_zero,0
+B,AGR,agricultural areas,D_GE4,sd_pp,2.36
+B,AGR,agricultural areas,D_GE4,wilcoxon_p,0.0459
+B,AGR,agricultural areas,D_GE4,sign_test_p,0.2863
+B,AGR,agricultural areas,D_GE4,bh_q,0.1989
+B,SERV,commercial services and office areas,D_GE4,observed_median_pp,0.87
+B,SERV,commercial services and office areas,D_GE4,q1_pp,-0.39
+B,SERV,commercial services and office areas,D_GE4,q3_pp,1.70
+B,SERV,commercial services and office areas,D_GE4,ci95_low_pp,0.01
+B,SERV,commercial services and office areas,D_GE4,ci95_high_pp,1.70
+B,SERV,commercial services and office areas,D_GE4,ci90_low_pp,0.28
+B,SERV,commercial services and office areas,D_GE4,ci90_high_pp,1.70
+B,SERV,commercial services and office areas,D_GE4,n_up,15
+B,SERV,commercial services and office areas,D_GE4,n_down,7
+B,SERV,commercial services and office areas,D_GE4,n_zero,0
+B,SERV,commercial services and office areas,D_GE4,sd_pp,3.04
+B,SERV,commercial services and office areas,D_GE4,wilcoxon_p,0.0883
+B,SERV,commercial services and office areas,D_GE4,sign_test_p,0.1338
+B,SERV,commercial services and office areas,D_GE4,bh_q,0.2870
+B,HLTH,health and medical facilities,D_GE4,observed_median_pp,1.12
+B,HLTH,health and medical facilities,D_GE4,q1_pp,0.00
+B,HLTH,health and medical facilities,D_GE4,q3_pp,2.03
+B,HLTH,health and medical facilities,D_GE4,ci95_low_pp,0.17
+B,HLTH,health and medical facilities,D_GE4,ci95_high_pp,1.90
+B,HLTH,health and medical facilities,D_GE4,ci90_low_pp,0.38
+B,HLTH,health and medical facilities,D_GE4,ci90_high_pp,1.76
+B,HLTH,health and medical facilities,D_GE4,n_up,16
+B,HLTH,health and medical facilities,D_GE4,n_down,5
+B,HLTH,health and medical facilities,D_GE4,n_zero,1
+B,HLTH,health and medical facilities,D_GE4,sd_pp,2.35
+B,HLTH,health and medical facilities,D_GE4,wilcoxon_p,0.0457
+B,HLTH,health and medical facilities,D_GE4,sign_test_p,0.0266
+B,HLTH,health and medical facilities,D_GE4,bh_q,0.1989
+B,PUB,public areas,D_GE4,observed_median_pp,-0.55
+B,PUB,public areas,D_GE4,q1_pp,-1.44
+B,PUB,public areas,D_GE4,q3_pp,0.89
+B,PUB,public areas,D_GE4,ci95_low_pp,-1.31
+B,PUB,public areas,D_GE4,ci95_high_pp,0.50
+B,PUB,public areas,D_GE4,ci90_low_pp,-1.19
+B,PUB,public areas,D_GE4,ci90_high_pp,0.12
+B,PUB,public areas,D_GE4,n_up,8
+B,PUB,public areas,D_GE4,n_down,14
+B,PUB,public areas,D_GE4,n_zero,0
+B,PUB,public areas,D_GE4,sd_pp,3.10
+B,PUB,public areas,D_GE4,wilcoxon_p,0.3548
+B,PUB,public areas,D_GE4,sign_test_p,0.2863
+B,PUB,public areas,D_GE4,bh_q,0.5628
+B,HOM_IN,residential areas,D_GE4,observed_median_pp,0.43
+B,HOM_IN,residential areas,D_GE4,q1_pp,0.03
+B,HOM_IN,residential areas,D_GE4,q3_pp,0.79
+B,HOM_IN,residential areas,D_GE4,ci95_low_pp,0.10
+B,HOM_IN,residential areas,D_GE4,ci95_high_pp,0.79
+B,HOM_IN,residential areas,D_GE4,ci90_low_pp,0.14
+B,HOM_IN,residential areas,D_GE4,ci90_high_pp,0.69
+B,HOM_IN,residential areas,D_GE4,n_up,17
+B,HOM_IN,residential areas,D_GE4,n_down,5
+B,HOM_IN,residential areas,D_GE4,n_zero,0
+B,HOM_IN,residential areas,D_GE4,sd_pp,0.84
+B,HOM_IN,residential areas,D_GE4,wilcoxon_p,0.0309
+B,HOM_IN,residential areas,D_GE4,sign_test_p,0.0169
+B,HOM_IN,residential areas,D_GE4,bh_q,0.1989
+B,SPRT,sports facilities,D_GE4,observed_median_pp,0.03
+B,SPRT,sports facilities,D_GE4,q1_pp,-0.24
+B,SPRT,sports facilities,D_GE4,q3_pp,0.29
+B,SPRT,sports facilities,D_GE4,ci95_low_pp,-0.19
+B,SPRT,sports facilities,D_GE4,ci95_high_pp,0.29
+B,SPRT,sports facilities,D_GE4,ci90_low_pp,-0.18
+B,SPRT,sports facilities,D_GE4,ci90_high_pp,0.23
+B,SPRT,sports facilities,D_GE4,n_up,13
+B,SPRT,sports facilities,D_GE4,n_down,9
+B,SPRT,sports facilities,D_GE4,n_zero,0
+B,SPRT,sports facilities,D_GE4,sd_pp,0.45
+B,SPRT,sports facilities,D_GE4,wilcoxon_p,0.3548
+B,SPRT,sports facilities,D_GE4,sign_test_p,0.5235
+B,SPRT,sports facilities,D_GE4,bh_q,0.5628
+B,AIR,air or high altitude,D_GE4,observed_median_pp,-0.03
+B,AIR,air or high altitude,D_GE4,q1_pp,-0.26
+B,AIR,air or high altitude,D_GE4,q3_pp,0.04
+B,AIR,air or high altitude,D_GE4,ci95_low_pp,-0.16
+B,AIR,air or high altitude,D_GE4,ci95_high_pp,0.04
+B,AIR,air or high altitude,D_GE4,ci90_low_pp,-0.14
+B,AIR,air or high altitude,D_GE4,ci90_high_pp,0.04
+B,AIR,air or high altitude,D_GE4,n_up,10
+B,AIR,air or high altitude,D_GE4,n_down,12
+B,AIR,air or high altitude,D_GE4,n_zero,0
+B,AIR,air or high altitude,D_GE4,sd_pp,0.82
+B,AIR,air or high altitude,D_GE4,wilcoxon_p,0.1579
+B,AIR,air or high altitude,D_GE4,sign_test_p,0.8318
+B,AIR,air or high altitude,D_GE4,bh_q,0.3421
+B,UNDGRD,underground,D_GE4,observed_median_pp,-0.02
+B,UNDGRD,underground,D_GE4,q1_pp,-0.31
+B,UNDGRD,underground,D_GE4,q3_pp,0.01
+B,UNDGRD,underground,D_GE4,ci95_low_pp,-0.24
+B,UNDGRD,underground,D_GE4,ci95_high_pp,0.01
+B,UNDGRD,underground,D_GE4,ci90_low_pp,-0.17
+B,UNDGRD,underground,D_GE4,ci90_high_pp,0.01
+B,UNDGRD,underground,D_GE4,n_up,9
+B,UNDGRD,underground,D_GE4,n_down,13
+B,UNDGRD,underground,D_GE4,n_zero,0
+B,UNDGRD,underground,D_GE4,sd_pp,0.84
+B,UNDGRD,underground,D_GE4,wilcoxon_p,0.1440
+B,UNDGRD,underground,D_GE4,sign_test_p,0.5235
+B,UNDGRD,underground,D_GE4,bh_q,0.3421
+B,WTR,water or water-related locations,D_GE4,observed_median_pp,-0.01
+B,WTR,water or water-related locations,D_GE4,q1_pp,-0.15
+B,WTR,water or water-related locations,D_GE4,q3_pp,0.13
+B,WTR,water or water-related locations,D_GE4,ci95_low_pp,-0.10
+B,WTR,water or water-related locations,D_GE4,ci95_high_pp,0.08
+B,WTR,water or water-related locations,D_GE4,ci90_low_pp,-0.06
+B,WTR,water or water-related locations,D_GE4,ci90_high_pp,0.08
+B,WTR,water or water-related locations,D_GE4,n_up,10
+B,WTR,water or water-related locations,D_GE4,n_down,12
+B,WTR,water or water-related locations,D_GE4,n_zero,0
+B,WTR,water or water-related locations,D_GE4,sd_pp,0.26
+B,WTR,water or water-related locations,D_GE4,wilcoxon_p,0.8076
+B,WTR,water or water-related locations,D_GE4,sign_test_p,0.8318
+B,WTR,water or water-related locations,D_GE4,bh_q,0.8519
+B,HPR,high-pressure environments,D_GE4,observed_median_pp,0.00
+B,HPR,high-pressure environments,D_GE4,q1_pp,-0.01
+B,HPR,high-pressure environments,D_GE4,q3_pp,0.00
+B,HPR,high-pressure environments,D_GE4,ci95_low_pp,-0.00
+B,HPR,high-pressure environments,D_GE4,ci95_high_pp,0.00
+B,HPR,high-pressure environments,D_GE4,ci90_low_pp,0.00
+B,HPR,high-pressure environments,D_GE4,ci90_high_pp,0.00
+B,HPR,high-pressure environments,D_GE4,n_up,8
+B,HPR,high-pressure environments,D_GE4,n_down,7
+B,HPR,high-pressure environments,D_GE4,n_zero,7
+B,HPR,high-pressure environments,D_GE4,sd_pp,0.13
+B,HPR,high-pressure environments,D_GE4,wilcoxon_p,0.7764
+B,HPR,high-pressure environments,D_GE4,sign_test_p,1.0000
+B,HPR,high-pressure environments,D_GE4,bh_q,0.8519
+B,OTH,other locations not elsewhere classified,D_GE4,observed_median_pp,-0.00
+B,OTH,other locations not elsewhere classified,D_GE4,q1_pp,-0.17
+B,OTH,other locations not elsewhere classified,D_GE4,q3_pp,0.21
+B,OTH,other locations not elsewhere classified,D_GE4,ci95_low_pp,-0.07
+B,OTH,other locations not elsewhere classified,D_GE4,ci95_high_pp,0.21
+B,OTH,other locations not elsewhere classified,D_GE4,ci90_low_pp,-0.04
+B,OTH,other locations not elsewhere classified,D_GE4,ci90_high_pp,0.14
+B,OTH,other locations not elsewhere classified,D_GE4,n_up,9
+B,OTH,other locations not elsewhere classified,D_GE4,n_down,11
+B,OTH,other locations not elsewhere classified,D_GE4,n_zero,2
+B,OTH,other locations not elsewhere classified,D_GE4,sd_pp,2.80
+B,OTH,other locations not elsewhere classified,D_GE4,wilcoxon_p,0.8519
+B,OTH,other locations not elsewhere classified,D_GE4,sign_test_p,0.8238
+B,OTH,other locations not elsewhere classified,D_GE4,bh_q,0.8519
+C,IND,industrial premises,FAT,observed_median_pp,-2.29
+C,IND,industrial premises,FAT,q1_pp,-4.58
+C,IND,industrial premises,FAT,q3_pp,1.99
+C,IND,industrial premises,FAT,ci95_low_pp,-4.58
+C,IND,industrial premises,FAT,ci95_high_pp,1.99
+C,IND,industrial premises,FAT,ci90_low_pp,-4.58
+C,IND,industrial premises,FAT,ci90_high_pp,1.99
+C,IND,industrial premises,FAT,n_up,6
+C,IND,industrial premises,FAT,n_down,7
+C,IND,industrial premises,FAT,n_zero,0
+C,IND,industrial premises,FAT,sd_pp,9.20
+C,IND,industrial premises,FAT,wilcoxon_p,0.5525
+C,IND,industrial premises,FAT,sign_test_p,1.0000
+C,IND,industrial premises,FAT,bh_q,0.7957
+C,CON,construction sites,FAT,observed_median_pp,0.25
+C,CON,construction sites,FAT,q1_pp,-4.95
+C,CON,construction sites,FAT,q3_pp,4.15
+C,CON,construction sites,FAT,ci95_low_pp,-4.95
+C,CON,construction sites,FAT,ci95_high_pp,4.15
+C,CON,construction sites,FAT,ci90_low_pp,-4.95
+C,CON,construction sites,FAT,ci90_high_pp,4.15
+C,CON,construction sites,FAT,n_up,7
+C,CON,construction sites,FAT,n_down,6
+C,CON,construction sites,FAT,n_zero,0
+C,CON,construction sites,FAT,sd_pp,5.54
+C,CON,construction sites,FAT,wilcoxon_p,0.9165
+C,CON,construction sites,FAT,sign_test_p,1.0000
+C,CON,construction sites,FAT,bh_q,0.9165
+C,AGR,agricultural areas,FAT,observed_median_pp,3.31
+C,AGR,agricultural areas,FAT,q1_pp,-1.46
+C,AGR,agricultural areas,FAT,q3_pp,6.56
+C,AGR,agricultural areas,FAT,ci95_low_pp,-1.46
+C,AGR,agricultural areas,FAT,ci95_high_pp,6.56
+C,AGR,agricultural areas,FAT,ci90_low_pp,-1.46
+C,AGR,agricultural areas,FAT,ci90_high_pp,6.56
+C,AGR,agricultural areas,FAT,n_up,8
+C,AGR,agricultural areas,FAT,n_down,5
+C,AGR,agricultural areas,FAT,n_zero,0
+C,AGR,agricultural areas,FAT,sd_pp,6.60
+C,AGR,agricultural areas,FAT,wilcoxon_p,0.0869
+C,AGR,agricultural areas,FAT,sign_test_p,0.5811
+C,AGR,agricultural areas,FAT,bh_q,0.5649
+C,SERV,commercial services and office areas,FAT,observed_median_pp,-0.21
+C,SERV,commercial services and office areas,FAT,q1_pp,-1.14
+C,SERV,commercial services and office areas,FAT,q3_pp,1.15
+C,SERV,commercial services and office areas,FAT,ci95_low_pp,-1.14
+C,SERV,commercial services and office areas,FAT,ci95_high_pp,1.15
+C,SERV,commercial services and office areas,FAT,ci90_low_pp,-1.14
+C,SERV,commercial services and office areas,FAT,ci90_high_pp,1.15
+C,SERV,commercial services and office areas,FAT,n_up,5
+C,SERV,commercial services and office areas,FAT,n_down,8
+C,SERV,commercial services and office areas,FAT,n_zero,0
+C,SERV,commercial services and office areas,FAT,sd_pp,2.38
+C,SERV,commercial services and office areas,FAT,wilcoxon_p,0.9165
+C,SERV,commercial services and office areas,FAT,sign_test_p,0.5811
+C,SERV,commercial services and office areas,FAT,bh_q,0.9165
+C,HLTH,health and medical facilities,FAT,observed_median_pp,0.00
+C,HLTH,health and medical facilities,FAT,q1_pp,-0.11
+C,HLTH,health and medical facilities,FAT,q3_pp,0.00
+C,HLTH,health and medical facilities,FAT,ci95_low_pp,-0.11
+C,HLTH,health and medical facilities,FAT,ci95_high_pp,0.00
+C,HLTH,health and medical facilities,FAT,ci90_low_pp,-0.11
+C,HLTH,health and medical facilities,FAT,ci90_high_pp,0.00
+C,HLTH,health and medical facilities,FAT,n_up,2
+C,HLTH,health and medical facilities,FAT,n_down,4
+C,HLTH,health and medical facilities,FAT,n_zero,7
+C,HLTH,health and medical facilities,FAT,sd_pp,1.32
+C,HLTH,health and medical facilities,FAT,wilcoxon_p,0.4631
+C,HLTH,health and medical facilities,FAT,sign_test_p,0.6875
+C,HLTH,health and medical facilities,FAT,bh_q,0.7957
+C,PUB,public areas,FAT,observed_median_pp,-1.25
+C,PUB,public areas,FAT,q1_pp,-3.74
+C,PUB,public areas,FAT,q3_pp,2.14
+C,PUB,public areas,FAT,ci95_low_pp,-3.74
+C,PUB,public areas,FAT,ci95_high_pp,2.14
+C,PUB,public areas,FAT,ci90_low_pp,-3.74
+C,PUB,public areas,FAT,ci90_high_pp,2.14
+C,PUB,public areas,FAT,n_up,5
+C,PUB,public areas,FAT,n_down,8
+C,PUB,public areas,FAT,n_zero,0
+C,PUB,public areas,FAT,sd_pp,6.02
+C,PUB,public areas,FAT,wilcoxon_p,0.5067
+C,PUB,public areas,FAT,sign_test_p,0.5811
+C,PUB,public areas,FAT,bh_q,0.7957
+C,HOM_IN,residential areas,FAT,observed_median_pp,0.10
+C,HOM_IN,residential areas,FAT,q1_pp,-0.85
+C,HOM_IN,residential areas,FAT,q3_pp,1.15
+C,HOM_IN,residential areas,FAT,ci95_low_pp,-0.85
+C,HOM_IN,residential areas,FAT,ci95_high_pp,1.15
+C,HOM_IN,residential areas,FAT,ci90_low_pp,-0.85
+C,HOM_IN,residential areas,FAT,ci90_high_pp,1.15
+C,HOM_IN,residential areas,FAT,n_up,7
+C,HOM_IN,residential areas,FAT,n_down,5
+C,HOM_IN,residential areas,FAT,n_zero,1
+C,HOM_IN,residential areas,FAT,sd_pp,1.28
+C,HOM_IN,residential areas,FAT,wilcoxon_p,0.5303
+C,HOM_IN,residential areas,FAT,sign_test_p,0.7744
+C,HOM_IN,residential areas,FAT,bh_q,0.7957
+C,SPRT,sports facilities,FAT,observed_median_pp,0.00
+C,SPRT,sports facilities,FAT,q1_pp,0.00
+C,SPRT,sports facilities,FAT,q3_pp,0.40
+C,SPRT,sports facilities,FAT,ci95_low_pp,0.00
+C,SPRT,sports facilities,FAT,ci95_high_pp,0.40
+C,SPRT,sports facilities,FAT,ci90_low_pp,0.00
+C,SPRT,sports facilities,FAT,ci90_high_pp,0.40
+C,SPRT,sports facilities,FAT,n_up,4
+C,SPRT,sports facilities,FAT,n_down,1
+C,SPRT,sports facilities,FAT,n_zero,8
+C,SPRT,sports facilities,FAT,sd_pp,1.33
+C,SPRT,sports facilities,FAT,wilcoxon_p,0.0796
+C,SPRT,sports facilities,FAT,sign_test_p,0.3750
+C,SPRT,sports facilities,FAT,bh_q,0.5649
+C,AIR,air or high altitude,FAT,observed_median_pp,-1.63
+C,AIR,air or high altitude,FAT,q1_pp,-4.88
+C,AIR,air or high altitude,FAT,q3_pp,1.26
+C,AIR,air or high altitude,FAT,ci95_low_pp,-4.88
+C,AIR,air or high altitude,FAT,ci95_high_pp,1.26
+C,AIR,air or high altitude,FAT,ci90_low_pp,-4.88
+C,AIR,air or high altitude,FAT,ci90_high_pp,1.26
+C,AIR,air or high altitude,FAT,n_up,4
+C,AIR,air or high altitude,FAT,n_down,7
+C,AIR,air or high altitude,FAT,n_zero,2
+C,AIR,air or high altitude,FAT,sd_pp,4.39
+C,AIR,air or high altitude,FAT,wilcoxon_p,0.1549
+C,AIR,air or high altitude,FAT,sign_test_p,0.5488
+C,AIR,air or high altitude,FAT,bh_q,0.6712
+C,UNDGRD,underground,FAT,observed_median_pp,0.00
+C,UNDGRD,underground,FAT,q1_pp,-1.71
+C,UNDGRD,underground,FAT,q3_pp,0.05
+C,UNDGRD,underground,FAT,ci95_low_pp,-1.71
+C,UNDGRD,underground,FAT,ci95_high_pp,0.05
+C,UNDGRD,underground,FAT,ci90_low_pp,-1.71
+C,UNDGRD,underground,FAT,ci90_high_pp,0.05
+C,UNDGRD,underground,FAT,n_up,4
+C,UNDGRD,underground,FAT,n_down,4
+C,UNDGRD,underground,FAT,n_zero,5
+C,UNDGRD,underground,FAT,sd_pp,2.06
+C,UNDGRD,underground,FAT,wilcoxon_p,0.3270
+C,UNDGRD,underground,FAT,sign_test_p,1.0000
+C,UNDGRD,underground,FAT,bh_q,0.7957
+C,WTR,water or water-related locations,FAT,observed_median_pp,0.00
+C,WTR,water or water-related locations,FAT,q1_pp,-0.21
+C,WTR,water or water-related locations,FAT,q3_pp,0.00
+C,WTR,water or water-related locations,FAT,ci95_low_pp,-0.21
+C,WTR,water or water-related locations,FAT,ci95_high_pp,0.00
+C,WTR,water or water-related locations,FAT,ci90_low_pp,-0.21
+C,WTR,water or water-related locations,FAT,ci90_high_pp,0.00
+C,WTR,water or water-related locations,FAT,n_up,3
+C,WTR,water or water-related locations,FAT,n_down,4
+C,WTR,water or water-related locations,FAT,n_zero,6
+C,WTR,water or water-related locations,FAT,sd_pp,1.97
+C,WTR,water or water-related locations,FAT,wilcoxon_p,0.6121
+C,WTR,water or water-related locations,FAT,sign_test_p,1.0000
+C,WTR,water or water-related locations,FAT,bh_q,0.7957
+C,HPR,high-pressure environments,FAT,observed_median_pp,0.00
+C,HPR,high-pressure environments,FAT,q1_pp,0.00
+C,HPR,high-pressure environments,FAT,q3_pp,0.00
+C,HPR,high-pressure environments,FAT,ci95_low_pp,0.00
+C,HPR,high-pressure environments,FAT,ci95_high_pp,0.00
+C,HPR,high-pressure environments,FAT,ci90_low_pp,0.00
+C,HPR,high-pressure environments,FAT,ci90_high_pp,0.00
+C,HPR,high-pressure environments,FAT,n_up,1
+C,HPR,high-pressure environments,FAT,n_down,2
+C,HPR,high-pressure environments,FAT,n_zero,10
+C,HPR,high-pressure environments,FAT,sd_pp,0.32
+C,HPR,high-pressure environments,FAT,wilcoxon_p,0.2850
+C,HPR,high-pressure environments,FAT,sign_test_p,1.0000
+C,HPR,high-pressure environments,FAT,bh_q,0.7957
+C,OTH,other locations not elsewhere classified,FAT,observed_median_pp,0.00
+C,OTH,other locations not elsewhere classified,FAT,q1_pp,-0.62
+C,OTH,other locations not elsewhere classified,FAT,q3_pp,0.00
+C,OTH,other locations not elsewhere classified,FAT,ci95_low_pp,-0.62
+C,OTH,other locations not elsewhere classified,FAT,ci95_high_pp,0.00
+C,OTH,other locations not elsewhere classified,FAT,ci90_low_pp,-0.62
+C,OTH,other locations not elsewhere classified,FAT,ci90_high_pp,0.00
+C,OTH,other locations not elsewhere classified,FAT,n_up,3
+C,OTH,other locations not elsewhere classified,FAT,n_down,4
+C,OTH,other locations not elsewhere classified,FAT,n_zero,6
+C,OTH,other locations not elsewhere classified,FAT,sd_pp,1.98
+C,OTH,other locations not elsewhere classified,FAT,wilcoxon_p,0.7353
+C,OTH,other locations not elsewhere classified,FAT,sign_test_p,1.0000
+C,OTH,other locations not elsewhere classified,FAT,bh_q,0.8690
+D,S2,S2 non-fatal industrial premises change,D_GE4,n,25
+D,S2,S2 non-fatal industrial premises change,D_GE4,observed_median_pp,-0.53
+D,S2,S2 non-fatal industrial premises change,D_GE4,ci95_low_pp,-2.71
+D,S2,S2 non-fatal industrial premises change,D_GE4,ci95_high_pp,1.34
+D,S2,S2 non-fatal industrial premises change,D_GE4,wilcoxon_p,0.4751
+D,S2,S2 non-fatal industrial premises change,D_GE4,mdc_w_80_power_pp,2.42
+D,S3,S3 fatal construction sites change,FAT,n,25
+D,S3,S3 fatal construction sites change,FAT,observed_median_pp,1.50
+D,S3,S3 fatal construction sites change,FAT,ci95_low_pp,-2.05
+D,S3,S3 fatal construction sites change,FAT,ci95_high_pp,10.23
+D,S3,S3 fatal construction sites change,FAT,wilcoxon_p,0.0814
+D,S3,S3 fatal construction sites change,FAT,mdc_w_80_power_pp,7.24
