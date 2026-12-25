@@ -1,0 +1,497 @@
+{
+ "purpose": "v0.22 P0-2 full 13-category benchmark contrast, same 13-category sum denominator",
+ "source": "hsw_ph3_02 NR_all cache (EU27_2020 2023) + results_main_restricted_v09.json (2024)",
+ "denominator": "SUM13 for both the 2023 EU27 aggregate and the 2024 restricted-main-sample country medians",
+ "rows": {
+  "D_GE4": {
+   "eu27_total": 2824711,
+   "eu27_ninfo": 340678,
+   "eu27_s13": 2484033,
+   "eu27_counts": {
+    "IND": 905178,
+    "CON": 288089,
+    "AGR": 135728,
+    "SERV": 503179,
+    "HLTH": 181866,
+    "PUB": 288142,
+    "HOM_IN": 81372,
+    "SPRT": 45846,
+    "AIR": 9132,
+    "UNDGRD": 4266,
+    "WTR": 6611,
+    "HPR": 311,
+    "OTH": 34313
+   },
+   "rows": [
+    {
+     "cat": "IND",
+     "n": 25,
+     "median": 39.07,
+     "ci": [
+      31.42,
+      42.56
+     ],
+     "eu_s13": 36.44,
+     "eu_total_audit": 32.04,
+     "diff": 2.63,
+     "shifted_ci": [
+      -5.02,
+      6.12
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "CON",
+     "n": 25,
+     "median": 9.81,
+     "ci": [
+      6.77,
+      13.16
+     ],
+     "eu_s13": 11.6,
+     "eu_total_audit": 10.2,
+     "diff": -1.78,
+     "shifted_ci": [
+      -4.83,
+      1.56
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "AGR",
+     "n": 25,
+     "median": 3.25,
+     "ci": [
+      2.36,
+      4.5
+     ],
+     "eu_s13": 5.46,
+     "eu_total_audit": 4.81,
+     "diff": -2.21,
+     "shifted_ci": [
+      -3.11,
+      -0.96
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "SERV",
+     "n": 25,
+     "median": 19.35,
+     "ci": [
+      16.17,
+      19.59
+     ],
+     "eu_s13": 20.26,
+     "eu_total_audit": 17.81,
+     "diff": -0.9,
+     "shifted_ci": [
+      -4.08,
+      -0.67
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "HLTH",
+     "n": 25,
+     "median": 5.77,
+     "ci": [
+      4.84,
+      7.06
+     ],
+     "eu_s13": 7.32,
+     "eu_total_audit": 6.44,
+     "diff": -1.55,
+     "shifted_ci": [
+      -2.48,
+      -0.26
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "PUB",
+     "n": 25,
+     "median": 13.21,
+     "ci": [
+      11.05,
+      17.58
+     ],
+     "eu_s13": 11.6,
+     "eu_total_audit": 10.2,
+     "diff": 1.61,
+     "shifted_ci": [
+      -0.55,
+      5.98
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "HOM_IN",
+     "n": 25,
+     "median": 2.61,
+     "ci": [
+      1.68,
+      3.05
+     ],
+     "eu_s13": 3.28,
+     "eu_total_audit": 2.88,
+     "diff": -0.66,
+     "shifted_ci": [
+      -1.6,
+      -0.23
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "SPRT",
+     "n": 25,
+     "median": 0.77,
+     "ci": [
+      0.63,
+      1.78
+     ],
+     "eu_s13": 1.85,
+     "eu_total_audit": 1.62,
+     "diff": -1.08,
+     "shifted_ci": [
+      -1.21,
+      -0.06
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "AIR",
+     "n": 25,
+     "median": 0.24,
+     "ci": [
+      0.15,
+      0.34
+     ],
+     "eu_s13": 0.37,
+     "eu_total_audit": 0.32,
+     "diff": -0.13,
+     "shifted_ci": [
+      -0.22,
+      -0.02
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "UNDGRD",
+     "n": 25,
+     "median": 0.1,
+     "ci": [
+      0.07,
+      0.21
+     ],
+     "eu_s13": 0.17,
+     "eu_total_audit": 0.15,
+     "diff": -0.07,
+     "shifted_ci": [
+      -0.1,
+      0.03
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "WTR",
+     "n": 25,
+     "median": 0.47,
+     "ci": [
+      0.12,
+      0.66
+     ],
+     "eu_s13": 0.27,
+     "eu_total_audit": 0.23,
+     "diff": 0.2,
+     "shifted_ci": [
+      -0.15,
+      0.4
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "HPR",
+     "n": 25,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "eu_s13": 0.01,
+     "eu_total_audit": 0.01,
+     "diff": -0.01,
+     "shifted_ci": [
+      -0.01,
+      -0.01
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "OTH",
+     "n": 25,
+     "median": 0.32,
+     "ci": [
+      0.02,
+      0.78
+     ],
+     "eu_s13": 1.38,
+     "eu_total_audit": 1.21,
+     "diff": -1.06,
+     "shifted_ci": [
+      -1.36,
+      -0.6
+     ],
+     "excludes_zero": true
+    }
+   ],
+   "n_excludes_zero": 8,
+   "n_includes_zero": 5
+  },
+  "FAT": {
+   "eu27_total": 3322,
+   "eu27_ninfo": 393,
+   "eu27_s13": 2927,
+   "eu27_counts": {
+    "IND": 662,
+    "CON": 569,
+    "AGR": 349,
+    "SERV": 223,
+    "HLTH": 19,
+    "PUB": 825,
+    "HOM_IN": 92,
+    "SPRT": 13,
+    "AIR": 59,
+    "UNDGRD": 36,
+    "WTR": 44,
+    "HPR": 2,
+    "OTH": 34
+   },
+   "rows": [
+    {
+     "cat": "IND",
+     "n": 17,
+     "median": 22.5,
+     "ci": [
+      14.81,
+      26.27
+     ],
+     "eu_s13": 22.62,
+     "eu_total_audit": 19.93,
+     "diff": -0.12,
+     "shifted_ci": [
+      -7.8,
+      3.65
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "CON",
+     "n": 17,
+     "median": 17.72,
+     "ci": [
+      14.06,
+      23.2
+     ],
+     "eu_s13": 19.44,
+     "eu_total_audit": 17.13,
+     "diff": -1.72,
+     "shifted_ci": [
+      -5.38,
+      3.76
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "AGR",
+     "n": 17,
+     "median": 9.27,
+     "ci": [
+      7.5,
+      14.81
+     ],
+     "eu_s13": 11.92,
+     "eu_total_audit": 10.51,
+     "diff": -2.65,
+     "shifted_ci": [
+      -4.42,
+      2.89
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "SERV",
+     "n": 17,
+     "median": 4.55,
+     "ci": [
+      1.94,
+      5.56
+     ],
+     "eu_s13": 7.62,
+     "eu_total_audit": 6.71,
+     "diff": -3.07,
+     "shifted_ci": [
+      -5.68,
+      -2.06
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "HLTH",
+     "n": 17,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.25
+     ],
+     "eu_s13": 0.65,
+     "eu_total_audit": 0.57,
+     "diff": -0.65,
+     "shifted_ci": [
+      -0.65,
+      -0.4
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "PUB",
+     "n": 17,
+     "median": 29.63,
+     "ci": [
+      24.4,
+      32.5
+     ],
+     "eu_s13": 28.19,
+     "eu_total_audit": 24.83,
+     "diff": 1.44,
+     "shifted_ci": [
+      -3.79,
+      4.31
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "HOM_IN",
+     "n": 17,
+     "median": 1.85,
+     "ci": [
+      0.0,
+      2.5
+     ],
+     "eu_s13": 3.14,
+     "eu_total_audit": 2.77,
+     "diff": -1.29,
+     "shifted_ci": [
+      -3.14,
+      -0.64
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "SPRT",
+     "n": 17,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.4
+     ],
+     "eu_s13": 0.44,
+     "eu_total_audit": 0.39,
+     "diff": -0.44,
+     "shifted_ci": [
+      -0.44,
+      -0.04
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "AIR",
+     "n": 17,
+     "median": 2.4,
+     "ci": [
+      0.0,
+      4.55
+     ],
+     "eu_s13": 2.02,
+     "eu_total_audit": 1.78,
+     "diff": 0.38,
+     "shifted_ci": [
+      -2.02,
+      2.53
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "UNDGRD",
+     "n": 17,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.83
+     ],
+     "eu_s13": 1.23,
+     "eu_total_audit": 1.08,
+     "diff": -1.23,
+     "shifted_ci": [
+      -1.23,
+      -0.4
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "WTR",
+     "n": 17,
+     "median": 1.2,
+     "ci": [
+      0.0,
+      2.0
+     ],
+     "eu_s13": 1.5,
+     "eu_total_audit": 1.32,
+     "diff": -0.3,
+     "shifted_ci": [
+      -1.5,
+      0.5
+     ],
+     "excludes_zero": false
+    },
+    {
+     "cat": "HPR",
+     "n": 17,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "eu_s13": 0.07,
+     "eu_total_audit": 0.06,
+     "diff": -0.07,
+     "shifted_ci": [
+      -0.07,
+      -0.07
+     ],
+     "excludes_zero": true
+    },
+    {
+     "cat": "OTH",
+     "n": 17,
+     "median": 0.0,
+     "ci": [
+      0.0,
+      0.27
+     ],
+     "eu_s13": 1.16,
+     "eu_total_audit": 1.02,
+     "diff": -1.16,
+     "shifted_ci": [
+      -1.16,
+      -0.89
+     ],
+     "excludes_zero": true
+    }
+   ],
+   "n_excludes_zero": 7,
+   "n_includes_zero": 6
+  }
+ }
+}
