@@ -1,0 +1,934 @@
+{
+ "task": "退稿处理车道 R-03 · 内容升级 U5：JOSE 本刊自引并入（JOSE 改投标准）",
+ "date": "2026-12-30",
+ "script": "upgrade_U5_selfcitations.py",
+ "inputs": {
+  "Manuscript_draft_v0.34_SafetyScience_submission.md": {
+   "sha256": "17d6f35400729fe5654bf245d21e6d548cb1c4c2e9f6d3232780452926579e5e",
+   "sha256_16": "17d6f35400729fe5",
+   "bytes": 103186
+  },
+  "目标刊推荐_改投_JOSE_20261230.md": {
+   "sha256": "6a6a50ddf8d3ef1897d622bfe7a2686b7dcec24c7b85f38bbd0ce53288e2babc",
+   "sha256_16": "6a6a50ddf8d3ef18",
+   "bytes": 21634
+  },
+  "upgrade_U4_implications.json": {
+   "sha256": "3a673baa46ddcf3106ac8aefad4bf25e572a71d348581f1a7aef56dbcfdb3117",
+   "sha256_16": "3a673baa46ddcf31",
+   "bytes": 43624
+  }
+ },
+ "A_metadata_verification": [
+  {
+   "key": "olcay2022",
+   "surname": "Olcay",
+   "authors_nlm": "Olcay ZF, Sakalli AE, Temur S, Yazici A",
+   "title": "A study of the shift in fatal construction work-related accidents during 2012-2019 in Turkey",
+   "journal": "International Journal of Occupational Safety and Ergonomics",
+   "journal_abbrev": "Int J Occup Saf Ergon",
+   "issue_year": 2022,
+   "online_first": "2021-04-05",
+   "year_note": "online first 2021-04-05，PubMed 期次 2022 Sep；NLM 样式取期次年 2022，2026-12-30 目标刊推荐原记 online-first 年 2021，U5 统一为期次年",
+   "volume": "28",
+   "issue": "3",
+   "pages": "1522-1532",
+   "doi": "10.1080/10803548.2021.1900503",
+   "pmid": "33687311",
+   "cited_by_openalex_20261230": 56,
+   "verification": {
+    "paper_get": "ok",
+    "pubmed_esummary": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-30"
+   },
+   "evidence_quotes": [
+    "A total 51% of 3517 fatal accidents examined occurred in the construction of buildings.",
+    "Most deaths in the construction sector in Turkey are caused by falling from height, like many countries (41.6%).",
+    "Occupational accidents that occurred between 2012 and 2019 are examined according to occupational groups, working environments, etc."
+   ]
+  },
+  {
+   "key": "izci2024",
+   "surname": "Izci",
+   "authors_nlm": "Izci FB, Gökyay O, Barlas B",
+   "title": "Investigation of non-fatal occupational accidents and their causes in Turkish shipyards",
+   "journal": "International Journal of Occupational Safety and Ergonomics",
+   "journal_abbrev": "Int J Occup Saf Ergon",
+   "issue_year": 2024,
+   "online_first": "2023-01-15",
+   "year_note": "online first 2023-01-15，PubMed 期次 2024 Mar；NLM 样式取期次年 2024，2026-12-30 目标刊推荐原记 online-first 年 2023，U5 统一为期次年",
+   "volume": "30",
+   "issue": "1",
+   "pages": "33-40",
+   "doi": "10.1080/10803548.2022.2157545",
+   "pmid": "36495027",
+   "cited_by_openalex_20261230": 12,
+   "verification": {
+    "paper_get": "ok",
+    "pubmed_esummary": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-30"
+   },
+   "evidence_quotes": [
+    "This study reports new data for 1028 non-fatal occupational accidents dated between January 2010 and April 2015",
+    "inadequate safety equipment and protective clothing, unsuitable usage of machines and tools, and disobeying occupational health and safety (OHS) procedures were the most common risk factors for the accidents",
+    "the preventive measures could be identified by analyzing non-fatal accident data"
+   ]
+  },
+  {
+   "key": "goyal2025",
+   "surname": "Goyal",
+   "authors_nlm": "Goyal S, Singh SK, Bhunia H",
+   "title": "Analysing accident trends and safety factors in scrap-based steelmaking plants: a case study from Punjab, India (2017-2022)",
+   "journal": "International Journal of Occupational Safety and Ergonomics",
+   "journal_abbrev": "Int J Occup Saf Ergon",
+   "issue_year": 2025,
+   "online_first": "2025-04-04",
+   "year_note": "online first 2025-04-04，PubMed 期次 2025 Dec；NLM 样式取期次年 2025",
+   "volume": "31",
+   "issue": "4",
+   "pages": "1166-1177",
+   "doi": "10.1080/10803548.2025.2480942",
+   "pmid": "40183323",
+   "cited_by_openalex_20261230": 0,
+   "verification": {
+    "paper_get": "ok",
+    "pubmed_esummary": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-30"
+   },
+   "evidence_quotes": [
+    "fatal accidents contributed to around 13% of total accidents",
+    "The maximum contribution in non-fatal accidents is from lost-time injury, at around 85% of total non-fatal accidents.",
+    "compared to 2017, this study demonstrated a 78 and 45% decrease in non-fatal and fatal accidents in 2022",
+    "data for 2017-2022 from different scrap-based steelmaking plants"
+   ]
+  },
+  {
+   "key": "ronconi2025",
+   "surname": "Ronconi",
+   "authors_nlm": "Ronconi L, Anchorena J, Paz J",
+   "title": "The incidence and severe consequences of occupational injuries among informal workers in a developing country",
+   "journal": "International Journal of Occupational Safety and Ergonomics",
+   "journal_abbrev": "Int J Occup Saf Ergon",
+   "issue_year": 2025,
+   "online_first": "2025-02-06",
+   "year_note": "online first 2025-02-06，PubMed 期次 2025 Jun；NLM 样式取期次年 2025",
+   "volume": "31",
+   "issue": "2",
+   "pages": "560-567",
+   "doi": "10.1080/10803548.2025.2454152",
+   "pmid": "39912721",
+   "cited_by_openalex_20261230": 7,
+   "verification": {
+    "paper_get": "ok",
+    "pubmed_esummary": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-30"
+   },
+   "evidence_quotes": [
+    "the prevalence of injuries is roughly similar between informal and formal workers",
+    "the socio-economic consequences are substantially more severe for informal workers and their families",
+    "a reduction in consumption of basic goods and services"
+   ]
+  }
+ ],
+ "B_first_appearance_plan": {
+  "reading_order_blocks": [
+   "I-P3",
+   "I-P4",
+   "D-P3",
+   "D-P4",
+   "D-P6"
+  ],
+  "first_appearance_order": [
+   "ronconi2025",
+   "olcay2022",
+   "izci2024",
+   "goyal2025"
+  ],
+  "expected": [
+   "Ronconi et al., 2025",
+   "Olcay et al., 2022",
+   "Izci et al., 2024",
+   "Goyal et al., 2025"
+  ],
+  "note": "JOSE v1 采用 NLM 编号制，四条 JOSE 自引按全稿正文首现顺序编号；U5 锁定四条相对次序为 Ronconi -> Olcay -> Izci -> Goyal，最终编号在 v1 全稿装配时按全稿首现顺序生成"
+ },
+ "C_placement_and_draft_blocks": {
+  "placement": [
+   {
+    "block": "I-P3",
+    "section": "Introduction",
+    "paragraph": "第 3 段",
+    "anchor": "The official Statistics Explained product on causes and circumstances",
+    "mode": "段末追加 1 句",
+    "jose_refs": [
+     "Ronconi 2025"
+    ],
+    "first_appearance_of": [
+     "Ronconi 2025"
+    ]
+   },
+   {
+    "block": "I-P4",
+    "section": "Introduction",
+    "paragraph": "第 4 段",
+    "anchor": "Evidence on the physical circumstances of occupational accidents",
+    "mode": "原第 2 句拆分并插入 2 句，其余 4 句保留",
+    "jose_refs": [
+     "Olcay 2022",
+     "Izci 2024",
+     "Goyal 2025"
+    ],
+    "first_appearance_of": [
+     "Olcay 2022",
+     "Izci 2024",
+     "Goyal 2025"
+    ]
+   },
+   {
+    "block": "D-P3",
+    "section": "Discussion",
+    "paragraph": "第 3 段",
+    "anchor": "The findings are consistent with single-country and sector studies",
+    "mode": "段落中部（The fatal fall analysis 句后）插入 1 句",
+    "jose_refs": [
+     "Olcay 2022",
+     "Izci 2024",
+     "Goyal 2025"
+    ],
+    "first_appearance_of": []
+   },
+   {
+    "block": "D-P4",
+    "section": "Discussion",
+    "paragraph": "第 4 段",
+    "anchor": "The contrast between fatal and non-fatal working-environment profiles",
+    "mode": "首句群后追加 1 句",
+    "jose_refs": [
+     "Ronconi 2025"
+    ],
+    "first_appearance_of": []
+   },
+   {
+    "block": "D-P6",
+    "section": "Discussion",
+    "paragraph": "第 6 段",
+    "anchor": "Between 2014 and 2024 no change in composition was detected",
+    "mode": "段末追加 1 句",
+    "jose_refs": [
+     "Goyal 2025"
+    ],
+    "first_appearance_of": []
+   }
+  ],
+  "inserted_sentences": {
+   "I-P3": "Evidence from outside Europe shows that the prevalence of occupational injuries can be similar among formal and informal workers while the socio-economic consequences fall more heavily on informal workers and their families (Ronconi et al., 2025).",
+   "I-P4_new1": "Studies from Turkey examined the working environments of 3,517 fatal construction accidents, of which 51% occurred in building construction and 41.6% of deaths involved falls from height (Olcay et al., 2022), and the risk factors of 1,028 non-fatal accidents in Turkish shipyards, where inadequate safety equipment and non-compliance with occupational safety procedures were the most common (Izci et al., 2024).",
+   "I-P4_new2": "In scrap-based steelmaking plants in India, fatal accidents accounted for around 13% of recorded accidents, lost-time injuries accounted for around 85% of non-fatal accidents, and non-fatal and fatal accidents decreased by 78% and 45% between 2017 and 2022 (Goyal et al., 2025).",
+   "D-P3": "Sector studies from Turkey and India show a comparable severity contrast: fatal construction accidents in Turkey were concentrated in building construction and falls from height (Olcay et al., 2022), non-fatal shipyard accidents in Turkey were attributed mainly to inadequate safety equipment and non-compliance with safety procedures (Izci et al., 2024), and about 13% of recorded accidents in scrap-based steelmaking plants in India were fatal (Goyal et al., 2025).",
+   "D-P4": "The consequences of occupational injuries also weigh more heavily on informal workers and their households even when injury prevalence is similar to that of formal workers (Ronconi et al., 2025).",
+   "D-P6": "Industry case studies can show declining accident counts over shorter periods, for example 78% and 45% decreases in non-fatal and fatal accidents between 2017 and 2022 in scrap-based steelmaking plants in India (Goyal et al., 2025), whereas the present analysis examined the composition of recorded accidents and did not estimate trends in counts."
+  },
+  "revised_paragraphs": {
+   "I-P3": "The official Statistics Explained product on causes and circumstances of accidents at work reports a working-environment composition for the European Union aggregate in 2023 and for five selected activity sectors (Eurostat, 2025); it does not describe the country-level distribution of working-environment shares, the dispersion between countries, the paired contrast between fatal and non-fatal profiles within the same country-year, or changes over time at the country level. Analyses of European Union accident statistics have described overall counts, rates and their cross-country variation (Rađenović, 2023), the social and working conditions associated with fatal and non-fatal accidents (Coelho, 2017, 2020), the macro-level drivers of cross-country heterogeneity (Castaldo et al., 2023), and the reliability and validity of ESAW variable coding (Molinero-Ruiz et al., 2015), under-reporting of non-fatal injuries (Kreshpaj et al., 2021) and the information value of official accident investigation reports (Salguero-Caparrós et al., 2015). Evidence from outside Europe shows that the prevalence of occupational injuries can be similar among formal and informal workers while the socio-economic consequences fall more heavily on informal workers and their families (Ronconi et al., 2025).",
+   "I-P4": "Evidence on the physical circumstances and patterns of occupational accidents also comes from single-country and sector studies. Studies have compared fatal and non-fatal accidents in industrial maintenance (Lind, 2008) and their differential causation (Salminen et al., 1992), and described fatal occupational accidents in Spain (Fuentes-Bargues et al., 2023) and in the Nordic countries (Gústafsson and Tómasson, 2011). Studies from Turkey examined the working environments of 3,517 fatal construction accidents, of which 51% occurred in building construction and 41.6% of deaths involved falls from height (Olcay et al., 2022), and the risk factors of 1,028 non-fatal accidents in Turkish shipyards, where inadequate safety equipment and non-compliance with occupational safety procedures were the most common (Izci et al., 2024). In scrap-based steelmaking plants in India, fatal accidents accounted for around 13% of recorded accidents, lost-time injuries accounted for around 85% of non-fatal accidents, and non-fatal and fatal accidents decreased by 78% and 45% between 2017 and 2022 (Goyal et al., 2025). Other studies evaluated Turkish accident statistics (Çınar and Şensöğüt, 2023), described accidents in Slovak military forests (Allman et al., 2024), analysed fatal fall-related accidents in the construction industry (Rafindadi et al., 2022), and profiled work-related head injuries by industry in Finland (Heimonen et al., 2023) and occupational burn injuries in Finland (Purola et al., 2022). These studies report place and circumstance patterns in particular countries or sectors, and we did not identify a cross-country description of the working-environment composition of recorded fatal and non-fatal accidents across all 13 available categories in Europe.",
+   "D-P3": "The findings are consistent with single-country and sector studies. Studies of fatal and severe non-fatal accidents in industrial maintenance (Lind, 2008) and of the differential causation of fatal and non-fatal accidents (Salminen et al., 1992) report that fatal events involve different circumstances from non-fatal events, and single-country analyses describe fatal accidents in Spain (Fuentes-Bargues et al., 2023) and the Nordic countries (Gústafsson and Tómasson, 2011), as well as national accident statistics in Turkey (Çınar and Şensöğüt, 2023) and accidents in Slovak military forests (Allman et al., 2024). The fatal fall analysis in construction (Rafindadi et al., 2022) and the industry profile of work-related head injuries in Finland (Heimonen et al., 2023) show how severe events concentrate in particular places and sectors. Sector studies from Turkey and India show a comparable severity contrast: fatal construction accidents in Turkey were concentrated in building construction and falls from height (Olcay et al., 2022), non-fatal shipyard accidents in Turkey were attributed mainly to inadequate safety equipment and non-compliance with safety procedures (Izci et al., 2024), and about 13% of recorded accidents in scrap-based steelmaking plants in India were fatal (Goyal et al., 2025). The present analysis differs in covering all 13 available categories, both severity categories and 29 countries with valid data within one harmonised framework. Public areas and construction sites carry a higher share among fatal than non-fatal accidents, and agricultural areas also show a consistent excess among fatal accidents; this pattern is consistent with the severity of events occurring in public spaces and in construction and agricultural activities.",
+   "D-P4": "The contrast between fatal and non-fatal working-environment profiles must be read alongside measurement features of the source. The reliability and validity of ESAW variable coding have been questioned (Molinero-Ruiz et al., 2015), the information value and coding limits of official accident investigation reports have been described (Salguero-Caparrós et al., 2015), under-reporting of non-fatal injuries varies with employment conditions (Kreshpaj et al., 2021), and cross-country differences in accident rates have been related to economic and working conditions (Castaldo et al., 2023; Coelho, 2020). The consequences of occupational injuries also weigh more heavily on informal workers and their households even when injury prevalence is similar to that of formal workers (Ronconi et al., 2025). Previous analyses of Eurostat accident statistics have described overall counts and rates (Rađenović, 2023) and the association between national social and working conditions and fatal and non-fatal accidents (Coelho, 2017, 2020); the present study describes the place composition of those recorded accidents rather than their rates. National reporting systems differ in how the working environment is recorded and classified, and the no-information share was above 20% in some countries, particularly for fatal accidents. The direction and statistical significance of the primary differences were unchanged across the full valid sample, the two denominators, the 20-fatal-accident threshold and the exclusion of break-flagged country-years, but the magnitude of the fatal composition estimates depends on which countries and denominators are used. In a sensitivity analysis adjusting for sector composition in the full valid sample (Supplementary Table S9), the three differences remained in the same direction with intervals excluding zero (+15.78, +7.23 and −12.56 points), narrowing the construction-site difference and the industrial-premises deficit relative to the unadjusted estimates in Section 3.4; the remaining contrast cannot be separated from sector-level differences in reporting or in within-sector composition. The standardised estimates are unstable: the largest country shifts occurred where one-digit sector counts are small (up to 19.49 points in Iceland for fatal construction sites and 15.08 points in Malta for fatal public areas), the sector-specific working-environment distributions are pooled across countries with large recorded accident counts, and the regression-adjusted fatal construction-site median differed between ordinary (26.59%) and count-weighted (23.06%) least squares.",
+   "D-P6": "Between 2014 and 2024 no change in composition was detected in the restricted complete-report paired panel. For non-fatal accidents, the largest median change was +1.12 points for health and medical facilities with 16 of 22 countries increasing, and for fatal accidents +3.31 points for agricultural areas with 8 of 13 countries increasing; neither change was detected after Benjamini–Hochberg correction (q = 0.1989 and q = 0.5649). The sign agreement between the 2014 and 2024 paired differences is reported in Supplementary Table S18 Panel D, and the order of the 13 categories had a rank correlation of ρ = 0.978 between the two years for both severity categories. Several explanations are possible and cannot be distinguished with these data: changes in reporting and coding practice, changes in the activity composition of the covered economy, the 2020 break in series, and genuine changes in the distribution of accident locations could each produce a change of the observed magnitude. The change should therefore be read as a change in the recorded composition rather than as evidence of a change in accident risk. A joint test of year indicators in the repeated-measures model (Supplementary Table S7) was significant for construction sites (p = 0.0073), reflecting variation in the annual country means (6.32 points in 2014 and 6.65 in 2016 against 14.04 in 2022) rather than the 2014-to-2024 paired change, which was not detected. Industry case studies can show declining accident counts over shorter periods, for example 78% and 45% decreases in non-fatal and fatal accidents between 2017 and 2022 in scrap-based steelmaking plants in India (Goyal et al., 2025), whereas the present analysis examined the composition of recorded accidents and did not estimate trends in counts."
+  },
+  "originals_sha_note": "原 v0.34 只读，未写回任何稿件文件",
+  "number_whitelist_check": {
+   "numbers_found": [
+    "1028",
+    "13%",
+    "2017",
+    "2022",
+    "2024",
+    "2025",
+    "3517",
+    "41.6%",
+    "45%",
+    "51%",
+    "78%",
+    "85%"
+   ],
+   "unknown": [],
+   "whitelist_source": {
+    "3,517": "Olcay 摘录 3517",
+    "51%": "Olcay 摘录 51%",
+    "41.6%": "Olcay 摘录 41.6%",
+    "1,028": "Izci 摘录 1028",
+    "13%": "Goyal 摘录 around 13%",
+    "85%": "Goyal 摘录 around 85%",
+    "78%": "Goyal 摘录 78%",
+    "45%": "Goyal 摘录 45%",
+    "2017": "Goyal 数据起点 2017",
+    "2022": "Goyal 数据终点 2022 与引用年",
+    "2024": "Izci 期次年与引用年",
+    "2025": "Goyal 与 Ronconi 期次年与引用年"
+   }
+  }
+ },
+ "D_substantive_integration": [
+  {
+   "ref": "Ronconi 2025",
+   "key": "ronconi2025",
+   "first_block": "I-P3",
+   "also_blocks": [
+    "D-P4"
+   ],
+   "finding_in_text": "职业伤害发生率在正规与非正规劳动者间相近，社会经济后果对非正规劳动者及家庭更重",
+   "abstract_quote_used": "the prevalence of injuries is roughly similar between informal and formal workers / the socio-economic consequences are substantially more severe for informal workers and their families",
+   "argument_link": "Introduction 第 3 段在欧盟文献与漏报讨论之后补非欧洲证据，D-P4 与 Kreshpaj 漏报文献并列支撑测量局限（记录事故统计不等于全部负担）",
+   "removal_loses": "non-fatal 漏报与后果不均的证据线索，测量局限段少一类外部证据"
+  },
+  {
+   "ref": "Olcay 2022",
+   "key": "olcay2022",
+   "first_block": "I-P4",
+   "also_blocks": [
+    "D-P3"
+   ],
+   "finding_in_text": "土耳其 3517 起致死建筑事故中 51% 发生在建筑施工，41.6% 死亡涉高处坠落",
+   "abstract_quote_used": "A total 51% of 3517 fatal accidents examined occurred in the construction of buildings. Most deaths ... falling from height ... (41.6%).",
+   "argument_link": "Introduction 单国与行业研究段的致死事故作业环境证据，D-P3 与本稿 FAT 中建筑工地份額偏高的发现相呼应",
+   "removal_loses": "建筑行业致死事故的场所与坠落证据链，D-P3 严重度对比少一例"
+  },
+  {
+   "ref": "Izci 2024",
+   "key": "izci2024",
+   "first_block": "I-P4",
+   "also_blocks": [
+    "D-P3"
+   ],
+   "finding_in_text": "土耳其船厂 1028 起非致死事故，最常见风险因素为安全装备不足与不遵守职业安全程序",
+   "abstract_quote_used": "1028 non-fatal occupational accidents / inadequate safety equipment and protective clothing ... were the most common risk factors",
+   "argument_link": "Introduction 单国与行业研究段的非致死事故原因证据，D-P3 支撑作业环境中的安全条件与程序因素而非仅场所类别",
+   "removal_loses": "非致死事故原因与预防措施的外国证据，D-P3 缺少非致死一侧的行业研究"
+  },
+  {
+   "ref": "Goyal 2025",
+   "key": "goyal2025",
+   "first_block": "I-P4",
+   "also_blocks": [
+    "D-P3",
+    "D-P6"
+   ],
+   "finding_in_text": "印度废钢炼钢企业 2017–2022 致死事故约 13%，非致死中 85% 为损失工时伤，2017 至 2022 非致死与致死事故分别降 78% 与 45%",
+   "abstract_quote_used": "fatal accidents contributed to around 13% of total accidents / 85% of total non-fatal accidents / 78 and 45% decrease ... in 2022",
+   "argument_link": "Introduction 行业研究的严重度构成与趋势证据，D-P3 支撑致死与非致死的严重度差异，D-P6 对照本稿 composition 无变化与行业案例计数下降的口径差异",
+   "removal_loses": "行业层面严重度构成与计数趋势的对照证据，D-P6 少一个区分 count 与 composition 的具体例子"
+  }
+ ],
+ "E_nlm_reference_entries": [
+  {
+   "rank_by_first_appearance": 1,
+   "relative_jose_order": 1,
+   "key": "ronconi2025",
+   "in_text_placeholder": "Ronconi et al., 2025",
+   "entry": "Ronconi L, Anchorena J, Paz J. The incidence and severe consequences of occupational injuries among informal workers in a developing country. Int J Occup Saf Ergon. 2025;31(2):560-567. doi:10.1080/10803548.2025.2454152."
+  },
+  {
+   "rank_by_first_appearance": 2,
+   "relative_jose_order": 2,
+   "key": "olcay2022",
+   "in_text_placeholder": "Olcay et al., 2022",
+   "entry": "Olcay ZF, Sakalli AE, Temur S, Yazici A. A study of the shift in fatal construction work-related accidents during 2012-2019 in Turkey. Int J Occup Saf Ergon. 2022;28(3):1522-1532. doi:10.1080/10803548.2021.1900503."
+  },
+  {
+   "rank_by_first_appearance": 3,
+   "relative_jose_order": 3,
+   "key": "izci2024",
+   "in_text_placeholder": "Izci et al., 2024",
+   "entry": "Izci FB, Gökyay O, Barlas B. Investigation of non-fatal occupational accidents and their causes in Turkish shipyards. Int J Occup Saf Ergon. 2024;30(1):33-40. doi:10.1080/10803548.2022.2157545."
+  },
+  {
+   "rank_by_first_appearance": 4,
+   "relative_jose_order": 4,
+   "key": "goyal2025",
+   "in_text_placeholder": "Goyal et al., 2025",
+   "entry": "Goyal S, Singh SK, Bhunia H. Analysing accident trends and safety factors in scrap-based steelmaking plants: a case study from Punjab, India (2017-2022). Int J Occup Saf Ergon. 2025;31(4):1166-1177. doi:10.1080/10803548.2025.2480942."
+  }
+ ],
+ "F_selfcitation_accounting": {
+  "rule": "质量标准 第六节第 10 条与 2026-12-27 用户令：每篇至少 3 条目标期刊自身文章，优先近 5 年、主题直接相关、经 DOI/Crossref/OpenAlex 核实并正文实质引用",
+  "target_journal": "International Journal of Occupational Safety and Ergonomics (JOSE)",
+  "jose_self_citations_n": 4,
+  "minimum_required": 3,
+  "all_within_5_years_of_2026": true,
+  "all_doi_pmid_verified": true,
+  "all_retraction_clear": true,
+  "safety_science_papers_remain": 3,
+  "note": "v0.34 的 3 条 Safety Science 文献（Molinero-Ruiz 2015、Salguero-Caparrós 2015、Salminen 1992）仍为方法学实质文献保留，但不计入 JOSE 本刊自引；JOSE 本刊自引 4 条全部为新并入"
+ },
+ "G_word_budget": {
+  "v0_34_body_words_split": 9563,
+  "jose_research_article_limit": 8000,
+  "excess_over_limit_before_insertions": 1563,
+  "added_words_U5_insertions": 289,
+  "note": "v0.34 正文（Introduction 至 Conclusions）按空白切分计 9,563 词，已超 JOSE Research Article 8,000 词上限 1,563 词，U5 插入再增 289 词；JOSE v1 装配时须同步压缩约 1,850 词以上并保留全部主结果数字与 U1-U4 升级内容，U5 不执行压缩",
+  "word_count_method": "whitespace-split tokens containing at least one alphanumeric character, sections 1-4 including Limitations and Conclusions, excluding front matter, declarations, references, tables and figure legends"
+ },
+ "summary": {
+  "n_checks": 107,
+  "n_failed": 0,
+  "jose_self_citations_n": 4,
+  "first_appearance_order": [
+   "Ronconi et al., 2025",
+   "Olcay et al., 2022",
+   "Izci et al., 2024",
+   "Goyal et al., 2025"
+  ],
+  "n_revised_paragraphs": 5,
+  "added_words": 289,
+  "u4_cumulative_assertions": 62
+ },
+ "checks": [
+  {
+   "ok": true,
+   "name": "pmid match olcay2022",
+   "detail": "33687311"
+  },
+  {
+   "ok": true,
+   "name": "issue year match olcay2022",
+   "detail": "2022"
+  },
+  {
+   "ok": true,
+   "name": "volume issue match olcay2022",
+   "detail": "28(3)"
+  },
+  {
+   "ok": true,
+   "name": "pages match olcay2022",
+   "detail": "1522-1532"
+  },
+  {
+   "ok": true,
+   "name": "first author match olcay2022",
+   "detail": "Olcay ZF"
+  },
+  {
+   "ok": true,
+   "name": "journal name olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "journal abbrev olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE doi prefix olcay2022",
+   "detail": "10.1080/10803548.2021.1900503"
+  },
+  {
+   "ok": true,
+   "name": "within 5 years of 2026 olcay2022",
+   "detail": "2022"
+  },
+  {
+   "ok": true,
+   "name": "doi listed in target recommendation olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "evidence quotes are substrings of abstract olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "pmid match izci2024",
+   "detail": "36495027"
+  },
+  {
+   "ok": true,
+   "name": "issue year match izci2024",
+   "detail": "2024"
+  },
+  {
+   "ok": true,
+   "name": "volume issue match izci2024",
+   "detail": "30(1)"
+  },
+  {
+   "ok": true,
+   "name": "pages match izci2024",
+   "detail": "33-40"
+  },
+  {
+   "ok": true,
+   "name": "first author match izci2024",
+   "detail": "Izci FB"
+  },
+  {
+   "ok": true,
+   "name": "journal name izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "journal abbrev izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE doi prefix izci2024",
+   "detail": "10.1080/10803548.2022.2157545"
+  },
+  {
+   "ok": true,
+   "name": "within 5 years of 2026 izci2024",
+   "detail": "2024"
+  },
+  {
+   "ok": true,
+   "name": "doi listed in target recommendation izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "evidence quotes are substrings of abstract izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "pmid match goyal2025",
+   "detail": "40183323"
+  },
+  {
+   "ok": true,
+   "name": "issue year match goyal2025",
+   "detail": "2025"
+  },
+  {
+   "ok": true,
+   "name": "volume issue match goyal2025",
+   "detail": "31(4)"
+  },
+  {
+   "ok": true,
+   "name": "pages match goyal2025",
+   "detail": "1166-1177"
+  },
+  {
+   "ok": true,
+   "name": "first author match goyal2025",
+   "detail": "Goyal S"
+  },
+  {
+   "ok": true,
+   "name": "journal name goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "journal abbrev goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE doi prefix goyal2025",
+   "detail": "10.1080/10803548.2025.2480942"
+  },
+  {
+   "ok": true,
+   "name": "within 5 years of 2026 goyal2025",
+   "detail": "2025"
+  },
+  {
+   "ok": true,
+   "name": "doi listed in target recommendation goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "evidence quotes are substrings of abstract goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "pmid match ronconi2025",
+   "detail": "39912721"
+  },
+  {
+   "ok": true,
+   "name": "issue year match ronconi2025",
+   "detail": "2025"
+  },
+  {
+   "ok": true,
+   "name": "volume issue match ronconi2025",
+   "detail": "31(2)"
+  },
+  {
+   "ok": true,
+   "name": "pages match ronconi2025",
+   "detail": "560-567"
+  },
+  {
+   "ok": true,
+   "name": "first author match ronconi2025",
+   "detail": "Ronconi L"
+  },
+  {
+   "ok": true,
+   "name": "journal name ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "journal abbrev ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE doi prefix ronconi2025",
+   "detail": "10.1080/10803548.2025.2454152"
+  },
+  {
+   "ok": true,
+   "name": "within 5 years of 2026 ronconi2025",
+   "detail": "2025"
+  },
+  {
+   "ok": true,
+   "name": "doi listed in target recommendation ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "evidence quotes are substrings of abstract ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "four distinct DOIs",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "four distinct PMIDs",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P3 is original plus appended sentence",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "D-P3 original sentences retained around insertion",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "D-P4 original sentences retained around insertion",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "D-P6 is original plus appended sentence",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Allman et al., 2024)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Castaldo et al., 2023; Coelho, 2020)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Coelho, 2017, 2020)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Fuentes-Bargues et al., 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Heimonen et al., 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Kreshpaj et al., 2021)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Lind, 2008)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Molinero-Ruiz et al., 2015)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Purola et al., 2022)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Rafindadi et al., 2022)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Rađenović, 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Salguero-Caparrós et al., 2015)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Salminen et al., 1992)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "original citation retained: (Çınar and Şensöğüt, 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Lind, 2008)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Salminen et al., 1992)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Fuentes-Bargues et al., 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Gústafsson and Tómasson, 2011)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Çınar and Şensöğüt, 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Allman et al., 2024)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Rafindadi et al., 2022)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Heimonen et al., 2023)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "I-P4 original citation retained: (Purola et al., 2022)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "cited at least twice (substantive reuse): Olcay et al., 2022",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "name": "cited at least twice (substantive reuse): Izci et al., 2024",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "name": "cited at least twice (substantive reuse): Goyal et al., 2025",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "name": "cited at least twice (substantive reuse): Ronconi et al., 2025",
+   "detail": "2"
+  },
+  {
+   "ok": true,
+   "name": "first-appearance order across revised blocks",
+   "detail": "Ronconi et al., 2025 -> Olcay et al., 2022 -> Izci et al., 2024 -> Goyal et al., 2025"
+  },
+  {
+   "ok": true,
+   "name": "appears in Introduction: Olcay et al., 2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Discussion: Olcay et al., 2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Introduction: Izci et al., 2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Discussion: Izci et al., 2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Introduction: Goyal et al., 2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Discussion: Goyal et al., 2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Introduction: Ronconi et al., 2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "appears in Discussion: Ronconi et al., 2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "inserted-sentence numbers all whitelisted",
+   "detail": "[]"
+  },
+  {
+   "ok": true,
+   "name": "no online-first years in inserted sentences",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "only the four JOSE refs are cited in inserted sentences",
+   "detail": "[('Goyal', '2025'), ('Izci', '2024'), ('Olcay', '2022'), ('Ronconi', '2025')]"
+  },
+  {
+   "ok": true,
+   "name": "NLM entry format ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry fields ronconi2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry format olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry fields olcay2022",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry format izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry fields izci2024",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry format goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "NLM entry fields goyal2025",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "v0.34 reference entries == 21",
+   "detail": "21"
+  },
+  {
+   "ok": true,
+   "name": "no existing duplicate of Olcay in v0.34 references",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no existing duplicate of Izci in v0.34 references",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no existing duplicate of Goyal in v0.34 references",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no existing duplicate of Ronconi in v0.34 references",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "three Safety Science papers in v0.34 refs",
+   "detail": "['Molinero-Ruiz', 'Salguero-Caparrós', 'Salminen']"
+  },
+  {
+   "ok": true,
+   "name": "v0.34 self-cited Safety Science papers identified",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE named in recommendation",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "recommendation marks first choice",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "v0.34 body exceeds JOSE 8,000-word limit and requires compression in v1",
+   "detail": "9563"
+  }
+ ]
+}
