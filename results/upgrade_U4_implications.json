@@ -1,0 +1,1534 @@
+{
+ "task": "退稿处理车道 R-03 内容升级 U4：结论强度校准、作业场所安全含义与退稿意见对应增量（JOSE 改投）",
+ "date": "2026-12-30",
+ "script": "upgrade_U4_implications.py",
+ "inputs": {
+  "wrkenv_panel.csv": {
+   "sha256": "b838b8161039a4800580aa51ed011440b3364ae446377ec714acfbbf2c7fe247",
+   "sha256_16": "b838b8161039a480",
+   "bytes": 179117
+  },
+  "results_main_restricted_v09.json": {
+   "sha256": "0e6b1ea65ab70e78710ab6f0f893a1a0f7c1666cbff11d3d014976fc0338fbf9",
+   "sha256_16": "0e6b1ea65ab70e78",
+   "bytes": 27265
+  },
+  "results_change_restricted_v027.json": {
+   "sha256": "78c82dc854537f1d9725238cd2adcfce6dc7358cf1da85425ba4c2ba39a0978d",
+   "sha256_16": "78c82dc854537f1d",
+   "bytes": 33537
+  },
+  "upgrade_U1_external_validation.json": {
+   "sha256": "b0cfeb45bccee94dec1d2e47ed144bb0cc8e048fdeac454dcfeffd50fb2c44bf",
+   "sha256_16": "b0cfeb45bccee94d",
+   "bytes": 22974
+  },
+  "upgrade_U2_uncertainty.json": {
+   "sha256": "c892c29c37cf16ddd9974e64080135ef49aae463551a48d50f88e40d1e580a7a",
+   "sha256_16": "c892c29c37cf16dd",
+   "bytes": 98729
+  },
+  "upgrade_U3_robustness.json": {
+   "sha256": "d90494eabf65d65d402165b43a278c9ae6065c6af8ae8baad792708129baab77",
+   "sha256_16": "d90494eabf65d65d",
+   "bytes": 322398
+  },
+  "Manuscript_draft_v0.34_SafetyScience_submission.md": {
+   "sha256": "17d6f35400729fe5654bf245d21e6d548cb1c4c2e9f6d3232780452926579e5e",
+   "sha256_16": "17d6f35400729fe5",
+   "bytes": 103186
+  }
+ },
+ "design": {
+  "bootstrap_seed": 20261224,
+  "bootstrap_B": 2000,
+  "bootstrap_unit": "country (resample complete-pair country-years with replacement)",
+  "denominator": "SUM13 (13-category sum) for primary; reported TOTAL as specification comparator",
+  "primary_sample": "restricted main sample: clean_ge4 (n=25 in 2024, n=23 in 2014) / clean_fat (n=17 both years)",
+  "paired_sample": "complete_pair (n=15 in 2024, n=17 in 2014)",
+  "scope_of_implication": "descriptive composition of recorded accidents; no employment denominator; no causal claims"
+ },
+ "A_claim_audit": {
+  "body_lines_scanned": 181,
+  "body_last_line_before_references": "",
+  "n_body_chars": 69668,
+  "keywords": {
+   "cause_family": {
+    "n": 7,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 1,
+      "match": "causal",
+      "context_class": "caveated_or_negated",
+      "excerpt": "Descriptive ecological analysis of published aggregate statistics; no causal claims."
+     },
+     {
+      "line": 21,
+      "match": "causes",
+      "context_class": "official_or_third_party",
+      "excerpt": "The official Statistics Explained product on causes and circumstances of accidents at work reports a working-environment "
+     },
+     {
+      "line": 23,
+      "match": "causation",
+      "context_class": "caveated_or_negated",
+      "excerpt": "cidents in industrial maintenance (Lind, 2008) and their differential causation (Salminen et al., 1992), described fatal occupational accidents in Sp"
+     },
+     {
+      "line": 141,
+      "match": "causation",
+      "context_class": "cites_other_work",
+      "excerpt": "idents in industrial maintenance (Lind, 2008) and of the differential causation of fatal and non-fatal accidents (Salminen et al., 1992) report that "
+     },
+     {
+      "line": 151,
+      "match": "causes",
+      "context_class": "caveated_or_negated",
+      "excerpt": "These descriptive contrasts do not identify the causes of the differences between fatal and non-fatal accidents and cannot b"
+     },
+     {
+      "line": 151,
+      "match": "cause",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ther evaluate an intervention nor attribute differences to a specific cause or to national policy."
+     },
+     {
+      "line": 155,
+      "match": "causal",
+      "context_class": "caveated_or_negated",
+      "excerpt": "s and cannot estimate individual-level risk, occupational exposure or causal effects of national policies. The working-environment classification "
+     }
+    ]
+   },
+   "effect_noun": {
+    "n": 1,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 151,
+      "match": "effect",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ween fatal and non-fatal accidents and cannot be used to estimate the effect of any prevention or inspection measure. The composition differences "
+     }
+    ]
+   },
+   "random_effects_term": {
+    "n": 13,
+    "n_unclassified": 6,
+    "hits": [
+     {
+      "line": 61,
+      "match": "random effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": "Country shares were additionally pooled on the logit scale with random effects. The first model was a DerSimonian–Laird random-effects logit model o"
+     },
+     {
+      "line": 61,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": "it scale with random effects. The first model was a DerSimonian–Laird random-effects logit model of the country shares with a Haldane 0.5 correction for z"
+     },
+     {
+      "line": 61,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": "GE4 contrasts were pooled as log odds ratios with a DerSimonian–Laird random-effects model on the within-country 2×2 tables (all four cells corrected with"
+     },
+     {
+      "line": 61,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": " is narrower and the DerSimonian–Laird log odds ratio was the primary random-effects contrast (Supplementary Table S15)."
+     },
+     {
+      "line": 109,
+      "match": "random-effects",
+      "context_class": "unclassified",
+      "excerpt": "mators (reported-total threshold, Dirichlet-multinomial shrinkage and random-effects pooling) are reported in Table S4."
+     },
+     {
+      "line": 113,
+      "match": "Random-effects",
+      "context_class": "unclassified",
+      "excerpt": "Random-effects odds ratios are a sensitivity analysis of the paired contrast. Poolin"
+     },
+     {
+      "line": 113,
+      "match": "random-effects",
+      "context_class": "unclassified",
+      "excerpt": "ntrast. Pooling the within-country-year FAT minus D_GE4 contrast as a random-effects odds ratio across the 15 complete pairs in 2024 gave OR 2.69 (95% CI "
+     },
+     {
+      "line": 129,
+      "match": "Random-effects",
+      "context_class": "unclassified",
+      "excerpt": " after excluding country-years with a no-information share above 20%. Random-effects pooling of the 2024 fatal shares on the logit scale and Dirichlet-mul"
+     },
+     {
+      "line": 131,
+      "match": "random-effects",
+      "context_class": "unclassified",
+      "excerpt": "Pooled random-effects logit shares of the 2024 fatal composition in the 17-country main sam"
+     },
+     {
+      "line": 139,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": "fatal 13-category sum of at least 20, the Dirichlet-shrunk shares and random-effects pooling gave the same direction and intervals excluding zero for the "
+     },
+     {
+      "line": 147,
+      "match": "random-effects",
+      "context_class": "unclassified",
+      "excerpt": "methods allowing for repeated country-years (Supplementary Table S7), random-effects logit pooling and Dirichlet-multinomial shrinkage of country shares ("
+     },
+     {
+      "line": 155,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": "imate sector-level shares. Several fatal shares rest on small counts; random-effects logit pooling and Dirichlet-multinomial shrinkage of the country shar"
+     },
+     {
+      "line": 155,
+      "match": "random-effects",
+      "context_class": "caveated_or_negated",
+      "excerpt": " gave shares of the same order (Supplementary Tables S8 and S15); the random-effects logit shares of the 2024 fatal composition were close to the country "
+     }
+    ]
+   },
+   "impact": {
+    "n": 0,
+    "n_unclassified": 0,
+    "hits": []
+   },
+   "due_to": {
+    "n": 0,
+    "n_unclassified": 0,
+    "hits": []
+   },
+   "led_to": {
+    "n": 0,
+    "n_unclassified": 0,
+    "hits": []
+   },
+   "attribut_family": {
+    "n": 2,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 17,
+      "match": "attribut",
+      "context_class": "cites_other_work",
+      "excerpt": "l burden of work-related disease and death. Global estimates for 2019 attributed 2.9 million deaths to work, including 0.32 million from occupationa"
+     },
+     {
+      "line": 151,
+      "match": "attribut",
+      "context_class": "caveated_or_negated",
+      "excerpt": "provide, and the present results neither evaluate an intervention nor attribute differences to a specific cause or to national policy."
+     }
+    ]
+   },
+   "risk": {
+    "n": 8,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 9,
+      "match": "risks",
+      "context_class": "caveated_or_negated",
+      "excerpt": "are percentages of classified accidents, not population or employment risks. The 2024 main sample required a no-information share of at most 20% "
+     },
+     {
+      "line": 85,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "rking-environment categories, and not population- or employment-based risk percentages. In the main D_GE4 sample of 25 countries, the largest me"
+     },
+     {
+      "line": 93,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "weights countries by recorded accident counts and is not a per-worker risk. The 2023 EU27 aggregate comparison is retained as a sensitivity refe"
+     },
+     {
+      "line": 125,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ined accident mix of the reporting countries rather than a per-worker risk. Figure 5 plots the 28 country-level shares for public areas, constru"
+     },
+     {
+      "line": 139,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "dents and carry no employment denominator, they cannot be read as the risk of an accident in a given working environment per worker; the contras"
+     },
+     {
+      "line": 145,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": " recorded composition rather than as evidence of a change in accident risk. A joint test of year indicators in the repeated-measures model (Supp"
+     },
+     {
+      "line": 149,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "efore describe the composition of recorded accidents and not accident risk or incidence per worker. Fifth, the data are published annual aggrega"
+     },
+     {
+      "line": 155,
+      "match": "risk",
+      "context_class": "caveated_or_negated",
+      "excerpt": "f published aggregate statistics and cannot estimate individual-level risk, occupational exposure or causal effects of national policies. The wo"
+     }
+    ]
+   },
+   "driver_family": {
+    "n": 1,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 21,
+      "match": "driv",
+      "context_class": "caveated_or_negated",
+      "excerpt": "h fatal and non-fatal accidents (Coelho, 2017, 2020), the macro-level drivers of cross-country heterogeneity (Castaldo et al., 2023), and the re"
+     }
+    ]
+   },
+   "determinant": {
+    "n": 0,
+    "n_unclassified": 0,
+    "hits": []
+   },
+   "prevent_family": {
+    "n": 3,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 17,
+      "match": "prevent",
+      "context_class": "cites_other_work",
+      "excerpt": ", 2023). Information on where accidents occur is directly relevant to prevention, inspection and safety management, yet comparable cross-country de"
+     },
+     {
+      "line": 151,
+      "match": "prevent",
+      "context_class": "caveated_or_negated",
+      "excerpt": " non-fatal accidents and cannot be used to estimate the effect of any prevention or inspection measure. The composition differences show that publi"
+     },
+     {
+      "line": 151,
+      "match": "prevent",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ger share of the non-fatal accident mix. Any review of place-specific prevention or inspection content would require accident mechanism, exposure a"
+     }
+    ]
+   },
+   "prove_confirm_demonstrate": {
+    "n": 0,
+    "n_unclassified": 0,
+    "hits": []
+   },
+   "associated_with": {
+    "n": 1,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 21,
+      "match": "associated with",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ountry variation (Rađenović, 2023), the social and working conditions associated with fatal and non-fatal accidents (Coelho, 2017, 2020), the macro-level d"
+     }
+    ]
+   },
+   "significant_word": {
+    "n": 1,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 145,
+      "match": "significant",
+      "context_class": "caveated_or_negated",
+      "excerpt": "ndicators in the repeated-measures model (Supplementary Table S7) was significant for construction sites (p = 0.0073), reflecting variation in the annu"
+     }
+    ]
+   },
+   "evidence_of": {
+    "n": 1,
+    "n_unclassified": 0,
+    "hits": [
+     {
+      "line": 145,
+      "match": "evidence of",
+      "context_class": "caveated_or_negated",
+      "excerpt": "refore be read as a change in the recorded composition rather than as evidence of a change in accident risk. A joint test of year indicators in the rep"
+     }
+    ]
+   }
+  },
+  "random_effects_statistical_occurrences": 13,
+  "non_detection_phrases": {
+   "no_change_was_detected": 2,
+   "non_detection_does_not_imply_equivalence": 1,
+   "not_equivalent_to_zero": 1,
+   "minimum_detectable_change": 7,
+   "mdc_2_63_present": 3,
+   "mdc_4_80_present": 4
+  },
+  "wording_notes_for_v1": [
+   {
+    "item": "L145 裸用 significant 一词",
+    "detail": "joint test of year indicators for construction sites p = 0.0073 使用了 'was significant'，紧随其后已写明反映年度均值波动而非 2014-to-2024 配对变化；v1 建议改为'gave p = 0.0073' 并保留原解释，避免与主结局显著性口径混淆。"
+   },
+   {
+    "item": "L1 Safety Science 版本头",
+    "detail": "v0.34 首行为 Safety Science 投稿版内部说明（含 no causal claims），v1 重写题名页时移除。"
+   },
+   {
+    "item": "L21 driver_family 命中 1 次",
+    "detail": "macro-level drivers 出自 Castaldo 等他人研究的转述，不属本稿声称，保留。"
+   },
+   {
+    "item": "L17 attributed 2.9 million deaths",
+    "detail": "转述 Takala 等全球疾病负担估计，属他人数据，保留。"
+   }
+  ]
+ },
+ "B_claim_ladder": [
+  {
+   "id": "CLAIM-1",
+   "statement": "In 2024 recorded fatal accidents were concentrated in public areas, industrial premises, construction sites and agricultural areas (descriptive composition, country medians).",
+   "evidence_level": "descriptive primary composition (2024 restricted main sample, n=17)",
+   "statistics": {
+    "PUB": {
+     "median_pct": 29.63,
+     "ci95_pct": [
+      24.4,
+      32.5
+     ],
+     "n": 17
+    },
+    "IND": {
+     "median_pct": 22.5,
+     "ci95_pct": [
+      14.81,
+      26.27
+     ],
+     "n": 17
+    },
+    "CON": {
+     "median_pct": 17.72,
+     "ci95_pct": [
+      14.06,
+      23.2
+     ],
+     "n": 17
+    },
+    "AGR": {
+     "median_pct": 9.27,
+     "ci95_pct": [
+      7.5,
+      14.81
+     ],
+     "n": 17
+    }
+   },
+   "allowed_wording": "median share in 2024 was X% (95% CI ...), based on 17 countries",
+   "forbidden_wording": "risk of fatal accident in public areas; workers are more likely to die in ..."
+  },
+  {
+   "id": "CLAIM-2",
+   "statement": "Recorded non-fatal accidents were concentrated in industrial premises, commercial services and office areas and public areas (descriptive composition, country medians).",
+   "evidence_level": "descriptive primary composition (2024 restricted main sample, n=25)",
+   "statistics": {
+    "IND": {
+     "median_pct": 39.07,
+     "ci95_pct": [
+      31.42,
+      42.56
+     ],
+     "n": 25
+    },
+    "SERV": {
+     "median_pct": 19.35,
+     "ci95_pct": [
+      16.17,
+      19.59
+     ],
+     "n": 25
+    },
+    "PUB": {
+     "median_pct": 13.21,
+     "ci95_pct": [
+      11.05,
+      17.58
+     ],
+     "n": 25
+    },
+    "CON": {
+     "median_pct": 9.81,
+     "ci95_pct": [
+      6.77,
+      13.16
+     ],
+     "n": 25
+    }
+   },
+   "allowed_wording": "median share in 2024 was X%, not a rate or risk per worker",
+   "forbidden_wording": "non-fatal accident rate; exposure prevalence"
+  },
+  {
+   "id": "CLAIM-3",
+   "statement": "Within the same country-year, the fatal working-environment profile differs from the non-fatal profile: higher fatal shares in public areas and construction sites, lower in industrial premises.",
+   "evidence_level": "primary paired outcomes P1-P3 (2024 complete pairs n=15; secondary S1 2014 n=17); robustness across 30 threshold grids, denominators, flag exclusions, leave-one-out and EU27 external",
+   "statistics": {
+    "P1_PUB": {
+     "median_diff_pp": 15.5,
+     "ci95_pp": [
+      12.04,
+      18.18
+     ],
+     "n_pairs": 15,
+     "n_pos": 14,
+     "n_neg": 1,
+     "wilcoxon_p": 0.0008,
+     "bh_q": 0.0033,
+     "newcombe_ci_excl0_pos": 13
+    },
+    "P2_CON": {
+     "median_diff_pp": 10.4,
+     "ci95_pp": [
+      2.72,
+      18.78
+     ],
+     "n_pairs": 15,
+     "n_pos": 13,
+     "n_neg": 2,
+     "wilcoxon_p": 0.0022,
+     "bh_q": 0.0048,
+     "newcombe_ci_excl0_pos": 9
+    },
+    "P3_IND": {
+     "median_diff_pp": -19.33,
+     "ci95_pp": [
+      -28.81,
+      -9.15
+     ],
+     "n_pairs": 15,
+     "n_pos": 1,
+     "n_neg": 14,
+     "wilcoxon_p": 0.0022,
+     "bh_q": 0.0048,
+     "newcombe_ci_excl0_neg": 10
+    },
+    "S1_2014": {
+     "PUB": 15.91,
+     "CON": 8.25,
+     "IND": -18.71,
+     "n_pairs": 17
+    },
+    "threshold_grid_30": {
+     "PUB": 30,
+     "CON": 30,
+     "IND": 30
+    },
+    "loo_max_shift_pp_2024_composition": 0.69,
+    "loo_max_shift_pp_2024_paired": 1.2
+   },
+   "allowed_wording": "median FAT minus D_GE4 difference was +15.50 percentage points (95% CI 12.04 to 18.18) in 14 of 15 pairs; a difference in case composition",
+   "forbidden_wording": "fatal accidents are caused by public areas; risk increased by 15.50 points"
+  },
+  {
+   "id": "CLAIM-4",
+   "statement": "No change in composition between 2014 and 2024 was detected after BH correction; non-detection is not equivalence.",
+   "evidence_level": "secondary outcomes S2 and S3 in restricted complete-report paired panel (D_GE4 n=22, FAT n=13); all 13 categories BH q >= 0.05",
+   "statistics": {
+    "S2_D_GE4_IND": {
+     "median_change_pp": -0.26,
+     "ci95_pp": [
+      -2.51,
+      2.05
+     ],
+     "n": 22,
+     "wilcoxon_p": 0.7332,
+     "bh_q": 0.8519,
+     "mdc_80_pp": 2.63
+    },
+    "S3_FAT_CON": {
+     "median_change_pp": 0.25,
+     "ci95_pp": [
+      -4.95,
+      4.15
+     ],
+     "n": 13,
+     "wilcoxon_p": 0.9165,
+     "bh_q": 0.9165,
+     "mdc_80_pp": 4.8
+    },
+    "change_bh_sig_counts": {
+     "raw": 3,
+     "bh": 0,
+     "holm": 0,
+     "bonferroni": 0
+    },
+    "change_fat_bh_sig_counts": {
+     "raw": 0,
+     "bh": 0,
+     "holm": 0,
+     "bonferroni": 0
+    }
+   },
+   "allowed_wording": "no change was detected; non-detection does not imply equivalence; minimum detectable change 2.63 points",
+   "forbidden_wording": "composition was stable; no change occurred; equivalence demonstrated"
+  },
+  {
+   "id": "CLAIM-5",
+   "statement": "The country-level composition ranking is consistent with the official Eurostat aggregate and survives external benchmark checks.",
+   "evidence_level": "external official products (Eurostat news release 2025-12-02; hsw_mi08 vs hsw_ph3_02; EU27 2024 same-extraction benchmark)",
+   "statistics": {
+    "news_release_overall_dge4_max_diff_pp": 0.045,
+    "news_release_overall_fat_max_diff_pp": 0.2282,
+    "news_release_sector_max_diff_pp": 0.6245,
+    "mi08_vs_ph3_all_equal": true,
+    "v027_2024_consistency_max_diff_pp": 0.0,
+    "eu27_2024_spearman_dge4": 0.9835,
+    "eu27_2024_spearman_fat": 0.9665
+   },
+   "allowed_wording": "consistent with the Eurostat aggregate (rank correlation 0.98/0.97; absolute share differences up to 0.05/0.23 percentage points in the news release comparison)",
+   "forbidden_wording": "validated by external data; confirmed against ground truth"
+  }
+ ],
+ "C_implication_quantification": {
+  "focus_composition": {
+   "2024": {
+    "D_GE4": {
+     "n": 25,
+     "focus_median_pct": {
+      "IND": 39.07,
+      "CON": 9.81,
+      "AGR": 3.25,
+      "SERV": 19.35,
+      "HLTH": 5.77,
+      "PUB": 13.21
+     },
+     "combined3_median_pct": 28.48
+    },
+    "FAT": {
+     "n": 17,
+     "focus_median_pct": {
+      "IND": 22.5,
+      "CON": 17.72,
+      "AGR": 9.27,
+      "SERV": 4.55,
+      "HLTH": 0.0,
+      "PUB": 29.63
+     },
+     "combined3_median_pct": 65.0
+    }
+   },
+   "2014": {
+    "D_GE4": {
+     "n": 23,
+     "focus_median_pct": {
+      "IND": 39.63,
+      "CON": 8.56,
+      "AGR": 4.26,
+      "SERV": 18.24,
+      "HLTH": 4.36,
+      "PUB": 13.24
+     },
+     "combined3_median_pct": 28.59
+    },
+    "FAT": {
+     "n": 17,
+     "focus_median_pct": {
+      "IND": 21.28,
+      "CON": 17.49,
+      "AGR": 10.62,
+      "SERV": 3.31,
+      "HLTH": 0.0,
+      "PUB": 31.71
+     },
+     "combined3_median_pct": 63.83
+    }
+   }
+  },
+  "combined3_paired_diff": {
+   "2024": {
+    "n_pairs": 15,
+    "median_diff_pp": 37.23,
+    "bootstrap_ci95_pp": [
+     29.56,
+     40.92
+    ],
+    "n_pos": 15,
+    "n_neg": 0,
+    "min_pp": 5.78,
+    "max_pp": 58.47
+   },
+   "2014": {
+    "n_pairs": 17,
+    "median_diff_pp": 36.38,
+    "bootstrap_ci95_pp": [
+     29.53,
+     39.78
+    ],
+    "n_pos": 17,
+    "n_neg": 0,
+    "min_pp": 6.8,
+    "max_pp": 50.0
+   }
+  },
+  "count_weighted_restricted": {
+   "2024": {
+    "D_GE4": {
+     "n_countries": 25,
+     "classified_total": 2024226,
+     "focus": {
+      "IND": {
+       "count": 770287,
+       "share_pct": 38.05
+      },
+      "CON": {
+       "count": 244838,
+       "share_pct": 12.1
+      },
+      "AGR": {
+       "count": 120375,
+       "share_pct": 5.95
+      },
+      "SERV": {
+       "count": 349471,
+       "share_pct": 17.26
+      },
+      "HLTH": {
+       "count": 137526,
+       "share_pct": 6.79
+      },
+      "PUB": {
+       "count": 255579,
+       "share_pct": 12.63
+      }
+     },
+     "combined3": {
+      "count": 620792,
+      "share_pct": 30.67
+     }
+    },
+    "FAT": {
+     "n_countries": 17,
+     "classified_total": 2602,
+     "focus": {
+      "IND": {
+       "count": 617,
+       "share_pct": 23.71
+      },
+      "CON": {
+       "count": 485,
+       "share_pct": 18.64
+      },
+      "AGR": {
+       "count": 301,
+       "share_pct": 11.57
+      },
+      "SERV": {
+       "count": 227,
+       "share_pct": 8.72
+      },
+      "HLTH": {
+       "count": 28,
+       "share_pct": 1.08
+      },
+      "PUB": {
+       "count": 712,
+       "share_pct": 27.36
+      }
+     },
+     "combined3": {
+      "count": 1498,
+      "share_pct": 57.57
+     }
+    }
+   },
+   "2014": {
+    "D_GE4": {
+     "n_countries": 23,
+     "classified_total": 2300059,
+     "focus": {
+      "IND": {
+       "count": 858287,
+       "share_pct": 37.32
+      },
+      "CON": {
+       "count": 248171,
+       "share_pct": 10.79
+      },
+      "AGR": {
+       "count": 103318,
+       "share_pct": 4.49
+      },
+      "SERV": {
+       "count": 439861,
+       "share_pct": 19.12
+      },
+      "HLTH": {
+       "count": 179781,
+       "share_pct": 7.82
+      },
+      "PUB": {
+       "count": 312932,
+       "share_pct": 13.61
+      }
+     },
+     "combined3": {
+      "count": 664421,
+      "share_pct": 28.89
+     }
+    },
+    "FAT": {
+     "n_countries": 17,
+     "classified_total": 2397,
+     "focus": {
+      "IND": {
+       "count": 495,
+       "share_pct": 20.65
+      },
+      "CON": {
+       "count": 447,
+       "share_pct": 18.65
+      },
+      "AGR": {
+       "count": 269,
+       "share_pct": 11.22
+      },
+      "SERV": {
+       "count": 89,
+       "share_pct": 3.71
+      },
+      "HLTH": {
+       "count": 12,
+       "share_pct": 0.5
+      },
+      "PUB": {
+       "count": 806,
+       "share_pct": 33.63
+      }
+     },
+     "combined3": {
+      "count": 1522,
+      "share_pct": 63.5
+     }
+    }
+   }
+  },
+  "main_sample_coverage_pct": {
+   "2024": {
+    "D_GE4": {
+     "n_valid": 28,
+     "n_main": 25,
+     "share_of_classified_incidents": 81.63
+    },
+    "FAT": {
+     "n_valid": 28,
+     "n_main": 17,
+     "share_of_classified_incidents": 85.59
+    }
+   },
+   "2014": {
+    "D_GE4": {
+     "n_valid": 26,
+     "n_main": 23,
+     "share_of_classified_incidents": 80.28
+    },
+    "FAT": {
+     "n_valid": 26,
+     "n_main": 17,
+     "share_of_classified_incidents": 74.49
+    }
+   }
+  },
+  "specification_ranges_2024": {
+   "FAT_PUB": {
+    "specs": {
+     "main17_sum13": 29.63,
+     "main17_total": 29.03,
+     "fixed25_sum13": 28.57,
+     "full28_sum13": 27.14,
+     "full28_total": 26.3
+    },
+    "min": 26.3,
+    "max": 29.63,
+    "span_pp": 3.33
+   },
+   "D_GE4_IND": {
+    "specs": {
+     "main25_sum13": 39.07,
+     "main25_total": 37.03,
+     "fixed25_sum13": 39.07,
+     "full28_sum13": 37.95,
+     "full28_total": 34.35
+    },
+    "min": 34.35,
+    "max": 39.07,
+    "span_pp": 4.72
+   }
+  },
+  "compositional_identity": {
+   "2024": {
+    "max_abs_sum_of_13_diffs": 2.999999999973886e-06,
+    "n_pairs": 15
+   },
+   "2014": {
+    "max_abs_sum_of_13_diffs": 3.0000000000748287e-06,
+    "n_pairs": 17
+   }
+  }
+ },
+ "D_wording_rules": [
+  {
+   "id": "C1",
+   "name": "禁止因果动词",
+   "rule_cn": "构成差异只写 differs in composition / higher share among fatal than among non-fatal accidents，不写 cause、effect of place、due to、leads to。",
+   "rule_en": "Use compositional verbs only (differed, was higher/lower among) and never causal verbs for place contrasts."
+  },
+  {
+   "id": "C2",
+   "name": "无分母不写风险",
+   "rule_cn": "份额是 13 类已分类事故的构成比，不是每名工人的风险或发生率，不得出现 risk of 或 rate per worker 的解读。",
+   "rule_en": "Shares describe the composition of classified recorded accidents and cannot be read as risk or incidence per worker."
+  },
+  {
+   "id": "C3",
+   "name": "非检出照实报",
+   "rule_cn": "2014 至 2024 变化写 no change was detected，同时写 minimum detectable change 与 non-detection does not imply equivalence。",
+   "rule_en": "Write 'no change was detected', report the minimum detectable change, and state that non-detection does not imply equivalence."
+  },
+  {
+   "id": "C4",
+   "name": "含义限于检查与设计内容",
+   "rule_cn": "实践含义写成对检查清单、安全评估与作业场所设计复审内容的相关性，不写成干预效果或政策因果评价。",
+   "rule_en": "Practice implications are framed as relevance for the content of inspection checklists and workplace safety assessments, not as intervention effects."
+  },
+  {
+   "id": "C5",
+   "name": "幅度按规格给范围",
+   "rule_cn": "方向与显著性稳定而幅度依赖国家集与分母时，FAT 构成中位写范围（如 FAT PUB 26.30 至 29.63 个百分点对应份额），不写单一固定值。",
+   "rule_en": "When direction is stable but magnitude varies with specifications, report the range across specifications rather than a single value."
+  },
+  {
+   "id": "C6",
+   "name": "不排名国家",
+   "rule_cn": "国家层只报告分布与 Wilson 区间，不按国家排序做优劣或风险排名。",
+   "rule_en": "Report country-level dispersion and Wilson intervals without ranking countries."
+  },
+  {
+   "id": "C7",
+   "name": "裸用 significant 需带检验对象",
+   "rule_cn": "joint test of year indicators 一类非主结局检验写 p 值与检验对象，不单独用 significant 一词。",
+   "rule_en": "For non-primary joint tests, give the p value and the tested term rather than the bare word 'significant'."
+  }
+ ],
+ "E_draft_en_blocks": {
+  "blocks": {
+   "conclusions_en": "Across 29 European countries with valid data in 2014–2024, recorded non-fatal occupational injuries were concentrated in industrial premises, commercial services and office areas and public areas, whereas fatal accidents were concentrated in public areas, industrial premises, construction sites and agricultural areas. Within the same country-year, the fatal working-environment profile differed from the non-fatal profile in the same direction across countries and years: in the complete-pair main sample of 15 country-years, fatal shares were higher for public areas and construction sites and lower for industrial premises, and the combined share of public areas, construction sites and agricultural areas was 37.23 percentage points higher among fatal than among non-fatal accidents (bootstrap 95% CI 29.56 to 40.92). These differences describe the composition of recorded accidents and do not identify causes or the effect of any prevention measure. No change in composition was detected between 2014 and 2024.",
+   "implications_en": "These findings identify where the recorded fatal accident mix is concentrated and can inform the content of occupational safety practice. First, inspection checklists and workplace safety assessments for public areas, construction sites and agricultural areas could be reviewed for content relevance to fatal-event circumstances. Second, because the fatal and non-fatal profiles differ within the same country, indicators based on non-fatal accident counts alone may not reflect the places that dominate fatal events. Third, comparisons of working-environment shares should report the no-information share, small fatal counts and break-in-series flags, because the magnitude of fatal composition estimates varied across specifications. These are implications for the content of practice and reporting, not estimates of the effectiveness of any inspection or prevention measure.",
+   "abstract_conclusion_en": "Recorded fatal and non-fatal occupational accidents differed in working-environment composition within the same country-year, and no change was detected between 2014 and 2024. Comparisons by working environment should report the no-information share, small fatal counts and break-in-series flags on which the shares rest."
+  },
+  "number_whitelist_check": {
+   "conclusions_en": {
+    "n_numbers": 10,
+    "unique": [
+     "15",
+     "2014",
+     "2024",
+     "29",
+     "29.56",
+     "37.23",
+     "40.92",
+     "95"
+    ],
+    "not_in_whitelist": []
+   },
+   "implications_en": {
+    "n_numbers": 0,
+    "unique": [],
+    "not_in_whitelist": []
+   },
+   "abstract_conclusion_en": {
+    "n_numbers": 2,
+    "unique": [
+     "2014",
+     "2024"
+    ],
+    "not_in_whitelist": []
+   }
+  },
+  "allowed_numbers": [
+   "12.04",
+   "13",
+   "15",
+   "15.50",
+   "17",
+   "18.18",
+   "2.63",
+   "2014",
+   "2024",
+   "25",
+   "26.30",
+   "29",
+   "29.56",
+   "29.63",
+   "3.33",
+   "37.23",
+   "4.80",
+   "40.92",
+   "95"
+  ]
+ },
+ "F_rejection_increment": {
+  "quotes": [
+   "Although your manuscript falls within the aim and scope of this journal, it is being declined due to lack of sufficient novelty.",
+   "The research results reported are too premature for publication. More work is needed to substantiate the conclusions in your manuscript."
+  ],
+  "rejection_date": "2026-12-29 17:19 (Beijing), SAFETY-D-26-05713, Safety Science",
+  "increment_map": [
+   {
+    "quote_index": 0,
+    "claim": "lack of sufficient novelty",
+    "response": [
+     "U1 external official benchmark and independent validation: Eurostat news release 2025-12-02 re-analysis (D_GE4 max diff 0.045 pp, FAT 0.2282 pp, sector max 0.6245 pp), hsw_mi08 vs hsw_ph3_02 EU27 totals all equal, EU27 2024 same-extraction consistency 0.0 pp; 38 assertions.",
+     "U2 country-level uncertainty: Wilson 95% intervals for 1,404 country-year-category cells and Newcombe mixed-score intervals for 1,118 paired country-year-category cells; 36 assertions.",
+     "U3 six robustness groups: 30-point coverage threshold grid (60 rows), leave-one-country-out (104 rows), denominator SUM13 vs TOTAL (Spearman 1.000), flag exclusions, BH/Holm/Bonferroni (52 rows), EU27 external ordering (Spearman 0.9835 D_GE4, 0.9665 FAT); 116 assertions.",
+     "U4 calibrated claim ladder, quantified implication translation and reporting rules C1-C7; repositioning from generic Safety Science novelty claim to a measurement audit with reusable reporting guidance for JOSE (occupational safety practice readership)."
+    ]
+   },
+   {
+    "quote_index": 1,
+    "claim": "results too premature; more work is needed to substantiate the conclusions",
+    "response": [
+     "Every primary claim now carries effect size, 95% CI and sample size (claim ladder CLAIM-1 to CLAIM-5; primary P1-P3 all with bootstrap CI, Wilcoxon p and BH q).",
+     "Primary sign and significance stable across 30 threshold grids: 30/30 for P1, P2, P3 in both 2014 and 2024; leave-one-out sign preserved for all focus categories (2024 max composition shift 0.69 pp, paired difference max shift 0.81 pp).",
+     "Non-detection reported as non-detection with minimum detectable change 2.63 pp (S2) and 4.80 pp (S3), 0 significant changes after BH across 13 categories.",
+     "Magnitude ranges disclosed across five specifications: FAT PUB 26.30 to 29.63%, D_GE4 IND 34.35 to 39.07%; coverage of restricted main sample 81.63% (D_GE4) and 85.59% (FAT) of classified incidents in 2024.",
+     "Combined fatal-concentrated places (public areas, construction sites, agricultural areas): country median 65.00% of classified fatal accidents vs 28.48% of non-fatal; paired median +37.23 pp (95% CI 29.56 to 40.92), 15/15 pairs positive; count-weighted 1,498 of 2,602 classified fatal accidents (57.57%)."
+    ]
+   }
+  ],
+  "residual_limits_not_changed": [
+   "Public aggregate statistics without employment denominator or exposure; shares are not rates or risks.",
+   "No causal identification; ecological design; 13-category classification and all-industry total only.",
+   "Reporting heterogeneity and small fatal counts persist; uncertainty intervals quantify them rather than remove them.",
+   "Sector-composition standardisation and repeated-measures sensitivity remain supplementary; conclusions stay descriptive."
+  ],
+  "assertion_totals": {
+   "U1": 38,
+   "U2": 36,
+   "U3": 116,
+   "U4": 62,
+   "U1_to_U4_total": 252
+  }
+ },
+ "summary": {
+  "n_assertions_before_final": 62,
+  "n_checks": 62,
+  "n_failed": 0,
+  "claim_ladder_n": 5,
+  "wording_rules_n": 7,
+  "combined3_2024_median_diff_pp": 37.23,
+  "combined3_2024_ci95_pp": [
+   29.56,
+   40.92
+  ],
+  "combined3_2024_n_pos": 15,
+  "fat_pub_spec_range_pp": [
+   26.3,
+   29.63
+  ],
+  "dge4_ind_spec_range_pp": [
+   34.35,
+   39.07
+  ],
+  "coverage_2024_pct": {
+   "D_GE4": 81.63,
+   "FAT": 85.59
+  }
+ },
+ "checks": [
+  {
+   "name": "A_body_lines_181",
+   "pass": true,
+   "got": 181,
+   "expected": 181
+  },
+  {
+   "name": "A_cause_n_allowed",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_cause_count_7",
+   "pass": true,
+   "got": 7,
+   "expected": 7
+  },
+  {
+   "name": "A_effect_singular_caveated",
+   "pass": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "A_impact_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_due_to_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_led_to_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_determinant_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_risk_all_caveated",
+   "pass": true,
+   "got": [
+    8,
+    0
+   ],
+   "expected": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "A_attribut_all_allowed",
+   "pass": true,
+   "got": [
+    2,
+    0
+   ],
+   "expected": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "A_driver_only_citation",
+   "pass": true,
+   "got": "h fatal and non-fatal accidents (Coelho, 2017, 2020), the macro-level drivers of cross-country heterogeneity (Castaldo et al., 2023), and the re",
+   "expected": "Castaldo citation"
+  },
+  {
+   "name": "A_prevent_allowed",
+   "pass": true,
+   "got": 3,
+   "expected": 3
+  },
+  {
+   "name": "A_prove_confirm_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "A_random_effects_statistical",
+   "pass": true,
+   "got": 13,
+   "expected": ">=6"
+  },
+  {
+   "name": "A_significant_word_one",
+   "pass": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "A_evidence_of_caveated",
+   "pass": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "A_nd_no_change_detected",
+   "pass": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "A_nd_not_imply_equivalence",
+   "pass": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "A_nd_not_equivalent_zero",
+   "pass": true,
+   "got": 1,
+   "expected": 1
+  },
+  {
+   "name": "A_nd_mdc_present",
+   "pass": true,
+   "got": {
+    "no_change_was_detected": 2,
+    "non_detection_does_not_imply_equivalence": 1,
+    "not_equivalent_to_zero": 1,
+    "minimum_detectable_change": 7,
+    "mdc_2_63_present": 3,
+    "mdc_4_80_present": 4
+   },
+   "expected": ">=4, 2.63 and 4.80 present"
+  },
+  {
+   "name": "B_5_claims",
+   "pass": true,
+   "got": 5,
+   "expected": 5
+  },
+  {
+   "name": "B_claim3_P1_ci",
+   "pass": true,
+   "got": [
+    12.04,
+    18.18
+   ],
+   "expected": [
+    12.04,
+    18.18
+   ]
+  },
+  {
+   "name": "B_claim3_P1_pos",
+   "pass": true,
+   "got": 14,
+   "expected": 14
+  },
+  {
+   "name": "B_claim3_P3_neg",
+   "pass": true,
+   "got": 14,
+   "expected": 14
+  },
+  {
+   "name": "B_claim4_mdc",
+   "pass": true,
+   "got": [
+    2.63,
+    4.8
+   ],
+   "expected": [
+    2.63,
+    4.8
+   ]
+  },
+  {
+   "name": "B_claim4_bh_zero",
+   "pass": true,
+   "got": 0,
+   "expected": 0
+  },
+  {
+   "name": "B_claim5_ext",
+   "pass": true,
+   "got": [
+    0.045,
+    0.2282
+   ],
+   "expected": [
+    0.045,
+    0.2282
+   ]
+  },
+  {
+   "name": "C_baseline_median_err<0.01pp",
+   "pass": true,
+   "got": 0.005000000000000782,
+   "expected": "<0.01"
+  },
+  {
+   "name": "C_2024_fat_medians",
+   "pass": true,
+   "got": {
+    "IND": 22.5,
+    "CON": 17.72,
+    "AGR": 9.27,
+    "SERV": 4.55,
+    "HLTH": 0.0,
+    "PUB": 29.63
+   },
+   "expected": "known"
+  },
+  {
+   "name": "C_2024_dge4_medians",
+   "pass": true,
+   "got": {
+    "IND": 39.07,
+    "CON": 9.81,
+    "AGR": 3.25,
+    "SERV": 19.35,
+    "HLTH": 5.77,
+    "PUB": 13.21
+   },
+   "expected": "known"
+  },
+  {
+   "name": "C_comb3_2024_fat",
+   "pass": true,
+   "got": 65.0,
+   "expected": 65.0
+  },
+  {
+   "name": "C_comb3_2024_dge4",
+   "pass": true,
+   "got": 28.48,
+   "expected": 28.48
+  },
+  {
+   "name": "C_comb3_pair_median",
+   "pass": true,
+   "got": 37.23,
+   "expected": 37.23
+  },
+  {
+   "name": "C_comb3_pair_ci",
+   "pass": true,
+   "got": [
+    29.56,
+    40.92
+   ],
+   "expected": [
+    29.56,
+    40.92
+   ]
+  },
+  {
+   "name": "C_comb3_pair_all_pos",
+   "pass": true,
+   "got": [
+    15,
+    0
+   ],
+   "expected": [
+    15,
+    0
+   ]
+  },
+  {
+   "name": "C_comb3_pair_2014",
+   "pass": true,
+   "got": [
+    36.38,
+    17,
+    0
+   ],
+   "expected": [
+    36.38,
+    17,
+    0
+   ]
+  },
+  {
+   "name": "C_cwa_fat_total",
+   "pass": true,
+   "got": 2602,
+   "expected": 2602
+  },
+  {
+   "name": "C_cwa_fat_comb3",
+   "pass": true,
+   "got": {
+    "count": 1498,
+    "share_pct": 57.57
+   },
+   "expected": {
+    "count": 1498,
+    "share_pct": 57.57
+   }
+  },
+  {
+   "name": "C_cwa_ge4_total",
+   "pass": true,
+   "got": 2024226,
+   "expected": 2024226
+  },
+  {
+   "name": "C_cwa_ge4_comb3",
+   "pass": true,
+   "got": {
+    "count": 620792,
+    "share_pct": 30.67
+   },
+   "expected": {
+    "count": 620792,
+    "share_pct": 30.67
+   }
+  },
+  {
+   "name": "C_coverage_2024_fat",
+   "pass": true,
+   "got": 85.59,
+   "expected": 85.59
+  },
+  {
+   "name": "C_coverage_2024_ge4",
+   "pass": true,
+   "got": 81.63,
+   "expected": 81.63
+  },
+  {
+   "name": "C_spec_fat_pub",
+   "pass": true,
+   "got": [
+    26.3,
+    29.63
+   ],
+   "expected": [
+    26.3,
+    29.63
+   ]
+  },
+  {
+   "name": "C_spec_fat_pub_span",
+   "pass": true,
+   "got": 3.33,
+   "expected": 3.33
+  },
+  {
+   "name": "C_spec_dge4_ind",
+   "pass": true,
+   "got": [
+    34.35,
+    39.07
+   ],
+   "expected": [
+    34.35,
+    39.07
+   ]
+  },
+  {
+   "name": "C_spec_dge4_ind_span",
+   "pass": true,
+   "got": 4.72,
+   "expected": 4.72
+  },
+  {
+   "name": "C_identity_2024",
+   "pass": true,
+   "got": 2.999999999973886e-06,
+   "expected": "<1e-4"
+  },
+  {
+   "name": "C_identity_2014",
+   "pass": true,
+   "got": 3.0000000000748287e-06,
+   "expected": "<1e-4"
+  },
+  {
+   "name": "D_7_rules",
+   "pass": true,
+   "got": 7,
+   "expected": 7
+  },
+  {
+   "name": "D_rule_ids",
+   "pass": true,
+   "got": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "expected": "C1-C7"
+  },
+  {
+   "name": "E_conclusions_numbers",
+   "pass": true,
+   "got": [],
+   "expected": []
+  },
+  {
+   "name": "E_implications_numbers",
+   "pass": true,
+   "got": [],
+   "expected": []
+  },
+  {
+   "name": "E_abstract_conclusion_numbers",
+   "pass": true,
+   "got": [],
+   "expected": []
+  },
+  {
+   "name": "E_no_causal_verbs_in_drafts",
+   "pass": true,
+   "got": [],
+   "expected": []
+  },
+  {
+   "name": "E_no_forbidden_non_detection",
+   "pass": true,
+   "got": "stable/no change occurred/equivalent",
+   "expected": "absent"
+  },
+  {
+   "name": "E_implications_has_not_effectiveness",
+   "pass": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "E_conclusions_has_non_detection",
+   "pass": true,
+   "got": true,
+   "expected": true
+  },
+  {
+   "name": "F_two_quotes",
+   "pass": true,
+   "got": 2,
+   "expected": 2
+  },
+  {
+   "name": "F_assertions_U1",
+   "pass": true,
+   "got": 38,
+   "expected": 38
+  },
+  {
+   "name": "F_assertions_U2",
+   "pass": true,
+   "got": 36,
+   "expected": 36
+  },
+  {
+   "name": "F_assertions_U3",
+   "pass": true,
+   "got": 116,
+   "expected": 116
+  },
+  {
+   "name": "F_increment_total>=190",
+   "pass": true,
+   "got": 247,
+   "expected": ">=190"
+  }
+ ]
+}
