@@ -1,0 +1,977 @@
+{
+  "task": "R-03 content upgrade U1: external benchmark and independent validation (JOSE resubmission)",
+  "date": "2026-12-30",
+  "script": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-Eurostat作业环境\\upgrade_U1_external_validation.py",
+  "external_reference": {
+    "title": "25% of fatal work accidents happened in public areas",
+    "publisher": "Eurostat (European Commission)",
+    "published": "2025-12-02",
+    "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20251202-1",
+    "source_dataset": "hsw_ph3_02",
+    "retrieved": "2026-12-30"
+  },
+  "tolerance": {
+    "overall_D_GE4_pp": 0.05,
+    "overall_FAT_pp": 0.25,
+    "sector_D_GE4_pp": 0.05,
+    "sector_FAT_pp": 0.75,
+    "rationale": "Eurostat news article published 2025-12-02 used the 2025 vintage; hsw_ph3_02 updated 2026-10-21 revised 2023 FAT counts (total 3,298 -> 3,322; IND 654 -> 662; CON 556 -> 569). D_GE4 2023 total unchanged (2,824,711)."
+  },
+  "inputs": {
+    "cache": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-Eurostat作业环境\\_cache\\hsw_ph3_02_NR_all.json",
+      "sha256_16": "a26c7997c37e56af",
+      "sha256": "a26c7997c37e56af236866eead5a3da66a4fdeb19a30c691575155fee8ea8b7d"
+    },
+    "sectors_2023": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round010_wrkenv\\u1_eu27_2023_sectors_hsw_ph3_02.json",
+      "sha256_16": "78b8c0cc053219ee",
+      "sha256": "78b8c0cc053219eea5fe92754285ef9ff87e1b1ce04eec153e14edafaa206305"
+    },
+    "mi08": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round010_wrkenv\\u1_eu27_totals_hsw_mi08.json",
+      "sha256_16": "67113aa12396d458",
+      "sha256": "67113aa12396d4581a25a0419e79398ac835a15521008faeabcc50d176fe2bd2"
+    },
+    "v027": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-Eurostat作业环境\\results_benchmark_eu27_2024_v027.json",
+      "sha256_16": "be062b4bbc79976b",
+      "sha256": "be062b4bbc79976b4ba738719f97ecfc8916b2ad4b40c611f80fd2e1ed4827f6"
+    }
+  },
+  "eu27_2023_total_denominator": {
+    "D_GE4": {
+      "total": 2824711,
+      "ninfo": 340678,
+      "sum13": 2484033,
+      "counts": {
+        "IND": 905178,
+        "CON": 288089,
+        "AGR": 135728,
+        "SERV": 503179,
+        "HLTH": 181866,
+        "PUB": 288142,
+        "HOM_IN": 81372,
+        "SPRT": 45846,
+        "AIR": 9132,
+        "UNDGRD": 4266,
+        "WTR": 6611,
+        "HPR": 311,
+        "OTH": 34313
+      },
+      "share_total_pct": {
+        "IND": 32.044977344584986,
+        "CON": 10.19888406282979,
+        "AGR": 4.805022531508533,
+        "SERV": 17.81346835127558,
+        "HLTH": 6.438393166592972,
+        "PUB": 10.20076036097144,
+        "HOM_IN": 2.880719478913064,
+        "SPRT": 1.6230332943794958,
+        "AIR": 0.3232897099915708,
+        "UNDGRD": 0.15102429947700843,
+        "WTR": 0.23404164178211506,
+        "HPR": 0.011009975887798788,
+        "OTH": 1.21474373838598
+      },
+      "share_sum13_pct": {
+        "IND": 36.439854059909834,
+        "CON": 11.597631754489575,
+        "AGR": 5.464017587528024,
+        "SERV": 20.25653443412386,
+        "HLTH": 7.321400319560972,
+        "PUB": 11.599765381538813,
+        "HOM_IN": 3.2758018915207647,
+        "SPRT": 1.8456276547050703,
+        "AIR": 0.3676279662951338,
+        "UNDGRD": 0.17173684890659666,
+        "WTR": 0.26613978155684725,
+        "HPR": 0.01251996249647247,
+        "OTH": 1.3813423573680381
+      },
+      "ninfo_share_pct": 12.060632043419663,
+      "coverage_sum13_pct": 87.93936795658034,
+      "residual_count": 0
+    },
+    "FAT": {
+      "total": 3322,
+      "ninfo": 393,
+      "sum13": 2927,
+      "counts": {
+        "IND": 662,
+        "CON": 569,
+        "AGR": 349,
+        "SERV": 223,
+        "HLTH": 19,
+        "PUB": 825,
+        "HOM_IN": 92,
+        "SPRT": 13,
+        "AIR": 59,
+        "UNDGRD": 36,
+        "WTR": 44,
+        "HPR": 2,
+        "OTH": 34
+      },
+      "share_total_pct": {
+        "IND": 19.927754364840457,
+        "CON": 17.128236002408187,
+        "AGR": 10.505719446116798,
+        "SERV": 6.712823600240819,
+        "HLTH": 0.571944611679711,
+        "PUB": 24.834437086092716,
+        "HOM_IN": 2.769416014449127,
+        "SPRT": 0.3913305237808549,
+        "AIR": 1.7760385310054185,
+        "UNDGRD": 1.0836845273931366,
+        "WTR": 1.3245033112582782,
+        "HPR": 0.060204695966285374,
+        "OTH": 1.0234798314268514
+      },
+      "share_sum13_pct": {
+        "IND": 22.61701400751623,
+        "CON": 19.439699350871198,
+        "AGR": 11.9234711308507,
+        "SERV": 7.618722241202597,
+        "HLTH": 0.6491288008199522,
+        "PUB": 28.18585582507687,
+        "HOM_IN": 3.143149982917663,
+        "SPRT": 0.44414075845575673,
+        "AIR": 2.0157157499145884,
+        "UNDGRD": 1.2299282541851726,
+        "WTR": 1.5032456440040998,
+        "HPR": 0.0683293474547318,
+        "OTH": 1.1615989067304406
+      },
+      "ninfo_share_pct": 11.830222757375076,
+      "coverage_sum13_pct": 88.10957254665864,
+      "residual_count": 2
+    }
+  },
+  "published_overall_2023": {
+    "D_GE4_shares_pct": {
+      "IND": 32.0,
+      "SERV": 17.8,
+      "PUB": 10.2,
+      "CON": 10.2,
+      "HLTH": 6.4,
+      "AGR": 4.8,
+      "HOM_IN": 2.9
+    },
+    "FAT_shares_pct": {
+      "PUB": 25.0,
+      "IND": 19.8,
+      "CON": 16.9,
+      "AGR": 10.6
+    },
+    "FAT_counts": {
+      "PUB": 825,
+      "IND": 654,
+      "CON": 556,
+      "AGR": 349
+    },
+    "FAT_total": 3298,
+    "D_GE4_total_text": "2.82 million"
+  },
+  "comparison_overall_dge4": [
+    {
+      "category": "IND",
+      "published_pct": 32.0,
+      "recomputed_pct": 32.045,
+      "diff_pp": 0.045,
+      "abs_diff_pp": 0.045
+    },
+    {
+      "category": "SERV",
+      "published_pct": 17.8,
+      "recomputed_pct": 17.8135,
+      "diff_pp": 0.0135,
+      "abs_diff_pp": 0.0135
+    },
+    {
+      "category": "PUB",
+      "published_pct": 10.2,
+      "recomputed_pct": 10.2008,
+      "diff_pp": 0.0008,
+      "abs_diff_pp": 0.0008
+    },
+    {
+      "category": "CON",
+      "published_pct": 10.2,
+      "recomputed_pct": 10.1989,
+      "diff_pp": -0.0011,
+      "abs_diff_pp": 0.0011
+    },
+    {
+      "category": "HLTH",
+      "published_pct": 6.4,
+      "recomputed_pct": 6.4384,
+      "diff_pp": 0.0384,
+      "abs_diff_pp": 0.0384
+    },
+    {
+      "category": "AGR",
+      "published_pct": 4.8,
+      "recomputed_pct": 4.805,
+      "diff_pp": 0.005,
+      "abs_diff_pp": 0.005
+    },
+    {
+      "category": "HOM_IN",
+      "published_pct": 2.9,
+      "recomputed_pct": 2.8807,
+      "diff_pp": -0.0193,
+      "abs_diff_pp": 0.0193
+    }
+  ],
+  "comparison_overall_fat": [
+    {
+      "category": "PUB",
+      "published_pct": 25.0,
+      "recomputed_pct": 24.8344,
+      "diff_pp": -0.1656,
+      "abs_diff_pp": 0.1656
+    },
+    {
+      "category": "IND",
+      "published_pct": 19.8,
+      "recomputed_pct": 19.9278,
+      "diff_pp": 0.1278,
+      "abs_diff_pp": 0.1278
+    },
+    {
+      "category": "CON",
+      "published_pct": 16.9,
+      "recomputed_pct": 17.1282,
+      "diff_pp": 0.2282,
+      "abs_diff_pp": 0.2282
+    },
+    {
+      "category": "AGR",
+      "published_pct": 10.6,
+      "recomputed_pct": 10.5057,
+      "diff_pp": -0.0943,
+      "abs_diff_pp": 0.0943
+    }
+  ],
+  "comparison_fat_counts": [
+    {
+      "category": "PUB",
+      "published": 825,
+      "recomputed": 825,
+      "diff": 0
+    },
+    {
+      "category": "IND",
+      "published": 654,
+      "recomputed": 662,
+      "diff": 8
+    },
+    {
+      "category": "CON",
+      "published": 556,
+      "recomputed": 569,
+      "diff": 13
+    },
+    {
+      "category": "AGR",
+      "published": 349,
+      "recomputed": 349,
+      "diff": 0
+    }
+  ],
+  "comparison_sector": [
+    {
+      "severity": "FAT",
+      "nace": "H",
+      "nace_label": "Transportation and storage",
+      "category": "PUB",
+      "count": 316,
+      "sector_total": 546,
+      "published_pct": 58.5,
+      "recomputed_pct": 57.8755,
+      "diff_pp": -0.6245,
+      "abs_diff_pp": 0.6245
+    },
+    {
+      "severity": "FAT",
+      "nace": "G",
+      "nace_label": "Distributive trades",
+      "category": "PUB",
+      "count": 89,
+      "sector_total": 248,
+      "published_pct": 36.3,
+      "recomputed_pct": 35.8871,
+      "diff_pp": -0.4129,
+      "abs_diff_pp": 0.4129
+    },
+    {
+      "severity": "FAT",
+      "nace": "C",
+      "nace_label": "Manufacturing",
+      "category": "IND",
+      "count": 227,
+      "sector_total": 446,
+      "published_pct": 50.9,
+      "recomputed_pct": 50.8969,
+      "diff_pp": -0.0031,
+      "abs_diff_pp": 0.0031
+    },
+    {
+      "severity": "FAT",
+      "nace": "A",
+      "nace_label": "Agriculture, forestry and fishing",
+      "category": "AGR",
+      "count": 275,
+      "sector_total": 426,
+      "published_pct": 64.6,
+      "recomputed_pct": 64.554,
+      "diff_pp": -0.046,
+      "abs_diff_pp": 0.046
+    },
+    {
+      "severity": "FAT",
+      "nace": "F",
+      "nace_label": "Construction",
+      "category": "CON",
+      "count": 416,
+      "sector_total": 802,
+      "published_pct": 51.6,
+      "recomputed_pct": 51.8703,
+      "diff_pp": 0.2703,
+      "abs_diff_pp": 0.2703
+    },
+    {
+      "severity": "D_GE4",
+      "nace": "C",
+      "nace_label": "Manufacturing",
+      "category": "IND",
+      "count": 414424,
+      "sector_total": 522375,
+      "published_pct": 79.3,
+      "recomputed_pct": 79.3346,
+      "diff_pp": 0.0346,
+      "abs_diff_pp": 0.0346
+    },
+    {
+      "severity": "D_GE4",
+      "nace": "F",
+      "nace_label": "Construction",
+      "category": "CON",
+      "count": 219740,
+      "sector_total": 365020,
+      "published_pct": 60.2,
+      "recomputed_pct": 60.1994,
+      "diff_pp": -0.0006,
+      "abs_diff_pp": 0.0006
+    },
+    {
+      "severity": "D_GE4",
+      "nace": "A",
+      "nace_label": "Agriculture, forestry and fishing",
+      "category": "AGR",
+      "count": 82854,
+      "sector_total": 114621,
+      "published_pct": 72.3,
+      "recomputed_pct": 72.2852,
+      "diff_pp": -0.0148,
+      "abs_diff_pp": 0.0148
+    }
+  ],
+  "mi08_vs_ph3_totals": [
+    {
+      "year": 2023,
+      "severity": "D_GE4",
+      "hsw_mi08": 2824711,
+      "hsw_ph3_02_TOTAL": 2824711,
+      "equal": true
+    },
+    {
+      "year": 2023,
+      "severity": "FAT",
+      "hsw_mi08": 3322,
+      "hsw_ph3_02_TOTAL": 3322,
+      "equal": true
+    },
+    {
+      "year": 2024,
+      "severity": "D_GE4",
+      "hsw_mi08": 2780969,
+      "hsw_ph3_02_TOTAL": 2780969,
+      "equal": true
+    },
+    {
+      "year": 2024,
+      "severity": "FAT",
+      "hsw_mi08": 3367,
+      "hsw_ph3_02_TOTAL": 3367,
+      "equal": true
+    }
+  ],
+  "v027_2024_consistency": [
+    {
+      "severity": "D_GE4",
+      "category": "IND",
+      "recomputed_pct": 36.375303,
+      "v027_pct": 36.375303,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "CON",
+      "recomputed_pct": 11.341031,
+      "v027_pct": 11.341031,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "AGR",
+      "recomputed_pct": 5.694359,
+      "v027_pct": 5.694359,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "SERV",
+      "recomputed_pct": 20.403722,
+      "v027_pct": 20.403722,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "HLTH",
+      "recomputed_pct": 7.266567,
+      "v027_pct": 7.266567,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "PUB",
+      "recomputed_pct": 11.588854,
+      "v027_pct": 11.588854,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "HOM_IN",
+      "recomputed_pct": 3.23436,
+      "v027_pct": 3.23436,
+      "diff_pp": -0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "SPRT",
+      "recomputed_pct": 1.819735,
+      "v027_pct": 1.819735,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "AIR",
+      "recomputed_pct": 0.392315,
+      "v027_pct": 0.392315,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "UNDGRD",
+      "recomputed_pct": 0.182373,
+      "v027_pct": 0.182373,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "WTR",
+      "recomputed_pct": 0.281326,
+      "v027_pct": 0.281326,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "HPR",
+      "recomputed_pct": 0.021718,
+      "v027_pct": 0.021718,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "D_GE4",
+      "category": "OTH",
+      "recomputed_pct": 1.398336,
+      "v027_pct": 1.398336,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "IND",
+      "recomputed_pct": 23.58905,
+      "v027_pct": 23.58905,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "CON",
+      "recomputed_pct": 18.790132,
+      "v027_pct": 18.790132,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "AGR",
+      "recomputed_pct": 10.780669,
+      "v027_pct": 10.780669,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "SERV",
+      "recomputed_pct": 8.178439,
+      "v027_pct": 8.178439,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "HLTH",
+      "recomputed_pct": 1.047651,
+      "v027_pct": 1.047651,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "PUB",
+      "recomputed_pct": 29.199054,
+      "v027_pct": 29.199054,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "HOM_IN",
+      "recomputed_pct": 2.805002,
+      "v027_pct": 2.805002,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "SPRT",
+      "recomputed_pct": 0.405542,
+      "v027_pct": 0.405542,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "AIR",
+      "recomputed_pct": 2.061507,
+      "v027_pct": 2.061507,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "UNDGRD",
+      "recomputed_pct": 1.013856,
+      "v027_pct": 1.013856,
+      "diff_pp": -0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "WTR",
+      "recomputed_pct": 1.419398,
+      "v027_pct": 1.419398,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "HPR",
+      "recomputed_pct": 0.101386,
+      "v027_pct": 0.101386,
+      "diff_pp": 0.0
+    },
+    {
+      "severity": "FAT",
+      "category": "OTH",
+      "recomputed_pct": 0.608314,
+      "v027_pct": 0.608314,
+      "diff_pp": 0.0
+    }
+  ],
+  "denominator_demo_2023": {
+    "D_GE4": {
+      "IND": {
+        "total_denom_pct": 32.04,
+        "sum13_denom_pct": 36.44
+      },
+      "SERV": {
+        "total_denom_pct": 17.81,
+        "sum13_denom_pct": 20.26
+      },
+      "PUB": {
+        "total_denom_pct": 10.2,
+        "sum13_denom_pct": 11.6
+      },
+      "CON": {
+        "total_denom_pct": 10.2,
+        "sum13_denom_pct": 11.6
+      },
+      "HLTH": {
+        "total_denom_pct": 6.44,
+        "sum13_denom_pct": 7.32
+      },
+      "AGR": {
+        "total_denom_pct": 4.81,
+        "sum13_denom_pct": 5.46
+      }
+    },
+    "FAT": {
+      "IND": {
+        "total_denom_pct": 19.93,
+        "sum13_denom_pct": 22.62
+      },
+      "SERV": {
+        "total_denom_pct": 6.71,
+        "sum13_denom_pct": 7.62
+      },
+      "PUB": {
+        "total_denom_pct": 24.83,
+        "sum13_denom_pct": 28.19
+      },
+      "CON": {
+        "total_denom_pct": 17.13,
+        "sum13_denom_pct": 19.44
+      },
+      "HLTH": {
+        "total_denom_pct": 0.57,
+        "sum13_denom_pct": 0.65
+      },
+      "AGR": {
+        "total_denom_pct": 10.51,
+        "sum13_denom_pct": 11.92
+      }
+    }
+  },
+  "summary": {
+    "n_checks": 38,
+    "n_failed": 0,
+    "overall_dge4_n": 7,
+    "overall_dge4_max_abs_diff_pp": 0.045,
+    "overall_dge4_mad_pp": 0.0176,
+    "overall_fat_n": 4,
+    "overall_fat_max_abs_diff_pp": 0.2282,
+    "overall_fat_mad_pp": 0.154,
+    "sector_n": 8,
+    "sector_dge4_max_abs_diff_pp": 0.0346,
+    "sector_fat_max_abs_diff_pp": 0.6245,
+    "mi08_vs_ph3_all_equal": true,
+    "v027_2024_sum13_max_abs_diff_pp": 0.0,
+    "overall_max_abs_diff_pp": 0.2282,
+    "sector_max_abs_diff_pp": 0.6245
+  },
+  "checks": [
+    {
+      "name": "cache_updated_2026-10-21",
+      "value": "2026-10-21T23:00:00+0200",
+      "pass": true
+    },
+    {
+      "name": "cache_updated_exact",
+      "value": "2026-10-21T23:00:00+0200",
+      "pass": true
+    },
+    {
+      "name": "mi08_vs_ph3_2023_D_GE4",
+      "value": {
+        "mi08": 2824711,
+        "ph3": 2824711
+      },
+      "pass": true
+    },
+    {
+      "name": "mi08_vs_ph3_2023_FAT",
+      "value": {
+        "mi08": 3322,
+        "ph3": 3322
+      },
+      "pass": true
+    },
+    {
+      "name": "mi08_vs_ph3_2024_D_GE4",
+      "value": {
+        "mi08": 2780969,
+        "ph3": 2780969
+      },
+      "pass": true
+    },
+    {
+      "name": "mi08_vs_ph3_2024_FAT",
+      "value": {
+        "mi08": 3367,
+        "ph3": 3367
+      },
+      "pass": true
+    },
+    {
+      "name": "mi08_updated",
+      "value": "2026-09-25T11:00:00+0200",
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_IND",
+      "value": {
+        "pub": 32.0,
+        "rec": 32.045,
+        "diff": 0.045
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_SERV",
+      "value": {
+        "pub": 17.8,
+        "rec": 17.8135,
+        "diff": 0.0135
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_PUB",
+      "value": {
+        "pub": 10.2,
+        "rec": 10.2008,
+        "diff": 0.0008
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_CON",
+      "value": {
+        "pub": 10.2,
+        "rec": 10.1989,
+        "diff": -0.0011
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_HLTH",
+      "value": {
+        "pub": 6.4,
+        "rec": 6.4384,
+        "diff": 0.0384
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_AGR",
+      "value": {
+        "pub": 4.8,
+        "rec": 4.805,
+        "diff": 0.005
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_overall_HOM_IN",
+      "value": {
+        "pub": 2.9,
+        "rec": 2.8807,
+        "diff": -0.0193
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_2023_overall_PUB",
+      "value": {
+        "pub": 25.0,
+        "rec": 24.8344,
+        "diff": -0.1656
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_2023_overall_IND",
+      "value": {
+        "pub": 19.8,
+        "rec": 19.9278,
+        "diff": 0.1278
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_2023_overall_CON",
+      "value": {
+        "pub": 16.9,
+        "rec": 17.1282,
+        "diff": 0.2282
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_2023_overall_AGR",
+      "value": {
+        "pub": 10.6,
+        "rec": 10.5057,
+        "diff": -0.0943
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_rank_top5",
+      "value": [
+        "IND",
+        "SERV",
+        "PUB",
+        "CON",
+        "HLTH"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fat_2023_rank_top4",
+      "value": [
+        "PUB",
+        "IND",
+        "CON",
+        "AGR"
+      ],
+      "pass": true
+    },
+    {
+      "name": "dge4_2023_rank_top7",
+      "value": [
+        "IND",
+        "SERV",
+        "PUB",
+        "CON",
+        "HLTH",
+        "AGR",
+        "HOM_IN"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fat_count_PUB_exact",
+      "value": 825,
+      "pass": true
+    },
+    {
+      "name": "fat_count_AGR_exact",
+      "value": 349,
+      "pass": true
+    },
+    {
+      "name": "fat_total_within_1pct_revision",
+      "value": {
+        "recomputed": 3322,
+        "published": 3298,
+        "diff": 24,
+        "rel_pct": 0.7277
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_total_rounds_2.82m",
+      "value": 2824711,
+      "pass": true
+    },
+    {
+      "name": "fat_sector_H_PUB",
+      "value": {
+        "pub": 58.5,
+        "rec": 57.8755,
+        "diff": -0.6245
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_sector_G_PUB",
+      "value": {
+        "pub": 36.3,
+        "rec": 35.8871,
+        "diff": -0.4129
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_sector_C_IND",
+      "value": {
+        "pub": 50.9,
+        "rec": 50.8969,
+        "diff": -0.0031
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_sector_A_AGR",
+      "value": {
+        "pub": 64.6,
+        "rec": 64.554,
+        "diff": -0.046
+      },
+      "pass": true
+    },
+    {
+      "name": "fat_sector_F_CON",
+      "value": {
+        "pub": 51.6,
+        "rec": 51.8703,
+        "diff": 0.2703
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_sector_C_IND",
+      "value": {
+        "pub": 79.3,
+        "rec": 79.3346,
+        "diff": 0.0346
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_sector_F_CON",
+      "value": {
+        "pub": 60.2,
+        "rec": 60.1994,
+        "diff": -0.0006
+      },
+      "pass": true
+    },
+    {
+      "name": "dge4_sector_A_AGR",
+      "value": {
+        "pub": 72.3,
+        "rec": 72.2852,
+        "diff": -0.0148
+      },
+      "pass": true
+    },
+    {
+      "name": "v027_2024_counts_D_GE4",
+      "value": {
+        "total": 2780969,
+        "ninfo": 405075,
+        "sum13": 2375895
+      },
+      "pass": true
+    },
+    {
+      "name": "v027_2024_share_sum13_D_GE4_all13",
+      "value": 0.0,
+      "pass": true
+    },
+    {
+      "name": "v027_2024_counts_FAT",
+      "value": {
+        "total": 3367,
+        "ninfo": 407,
+        "sum13": 2959
+      },
+      "pass": true
+    },
+    {
+      "name": "v027_2024_share_sum13_FAT_all13",
+      "value": 0.0,
+      "pass": true
+    },
+    {
+      "name": "denominator_gap_dge4_IND_gt4pp",
+      "value": 4.3949,
+      "pass": true
+    }
+  ]
+}
