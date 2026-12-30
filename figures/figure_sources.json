@@ -7,6 +7,9 @@
   "denominator": "sum of 13 working-environment categories (SUM13)",
   "Figure1": {
     "type": "sample flow diagram",
+    "generated_by": "make_figure1_v2_jose.py",
+    "supersedes": "Figure1 v1 (2026-12-24)",
+    "source_data": "阶段2-Eurostat作业环境/wrkenv_panel.csv; results_stage2.json",
     "checks": {
       "grid": 341,
       "countries": 31,
@@ -16,7 +19,6 @@
         28,
         28
       ],
-      "fat_ge20_2024": 22,
       "clean_2024": [
         25,
         17,
@@ -31,8 +33,25 @@
         17,
         17
       ],
-      "flag_b_2020_pairs": 29,
-      "flag_b_total_pairs": 36
+      "fat_ge20_2024_reported_total": 22,
+      "fat_sum13_ge20_2024": 20,
+      "clean_fat_sum13_equals_reported_total": true,
+      "flag_b_total": 36,
+      "flag_b_in_valid_pairs": 34,
+      "flag_b_2020_valid_pairs": 27,
+      "valid_2020_pairs": 28
+    },
+    "files": {
+      "png": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-Eurostat作业环境\\figures\\Figure1.png",
+        "bytes": 788914,
+        "sha256": "6bfada6cebf6d6b94e91f965d1bff6e2c73af26859bf605e4771461c6e255220"
+      },
+      "tif": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-Eurostat作业环境\\figures\\Figure1.tif",
+        "bytes": 1506986,
+        "sha256": "5c89523d022b6b3c9eacdc3ec292a98d6044abdb434404630afb5695f3167dbd"
+      }
     }
   },
   "Figure2": {
