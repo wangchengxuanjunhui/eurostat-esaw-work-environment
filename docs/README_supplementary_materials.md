@@ -1,6 +1,6 @@
 # Supplementary materials: Tables S1 to S25 and their manuscript sections
 
-This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_en_v3_JOSE.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`. The combined JOSE supplementary file is `supplementary/Additional_file_1_JOSE_v3.md`.
+This index maps each supplementary table to its file in the repository and to the sections of `manuscript/Manuscript_en_v3.1_JOSE.md` that cite or describe it. Table numbering follows the manuscript. All shares use the 13-category sum denominator unless a table note states otherwise. Supplementary Sections S1 to S3 are included in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S2_S9.md`. The combined JOSE supplementary file is `supplementary/Additional_file_1_JOSE_v3.1.md`.
 
 | Table | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -34,12 +34,12 @@ This index maps each supplementary table to its file in the repository and to th
 
 - `docs/table_s1_codebook.md` - column-by-column codebook for Table S1.
 - `docs/table_s1_notes.md` and `docs/table_s1_word_notes.md` - notes for the Table S1 Word file.
-- `docs/STROBE_checklist_v3_JOSE.md` - STROBE checklist for the JOSE v3 manuscript.
-- `docs/gate_a_proof_record_en_v3_JOSE.md`, `docs/gate_c_checks_en_v3_JOSE.md`, `docs/numbers_reconciliation_en_v3_JOSE.md` and `docs/quality_gate_report_JOSE_v3.md` - proof inspection, mechanical gate, number reconciliation and quality-gate records for JOSE v3.
+- `docs/STROBE_checklist_v3.1_JOSE.md` - STROBE checklist for the JOSE v3.1 manuscript (v3 checklist retained as `docs/STROBE_checklist_v3_JOSE.md`).
+- `docs/gate_a_proof_record_en_v3.1_JOSE.md`, `docs/gate_c_checks_en_v3.1_JOSE.md`, `docs/numbers_reconciliation_en_v3.1_JOSE.md` and `docs/quality_gate_report_JOSE_v3.1.md` - proof inspection, mechanical gate, number reconciliation and quality-gate records for JOSE v3.1 (v3 records retained as `docs/gate_a_proof_record_en_v3_JOSE.md`, `docs/gate_c_checks_en_v3_JOSE.md`, `docs/numbers_reconciliation_en_v3_JOSE.md` and `docs/quality_gate_report_JOSE_v3.md`).
 - `docs/adversarial_review_en_v1_JOSE.md` and `docs/adversarial_review_en_v2_JOSE.md` - multi-vendor adversarial review records for JOSE v1 and the v2 re-review.
-- `docs/revision_record_en_v3_JOSE.md` - revision record for JOSE v3.
+- `docs/revision_record_en_v3.1_JOSE.md` - revision record for JOSE v3.1 (v3: `docs/revision_record_en_v3_JOSE.md`, authorship note: `docs/jose_upgrade_U14_author_v3_1.md`).
 - `docs/api_queries.md` - Eurostat API query log for the `hsw_ph3_02` extraction.
-- `manuscript/Manuscript_en_v3_JOSE.md` - current manuscript (JOSE format). Earlier Safety Science-format drafts v0.9 to v0.34 are retained under `manuscript/`.
+- `manuscript/Manuscript_en_v3.1_JOSE.md` - current manuscript (JOSE format, v3.1). Earlier JOSE v1 to v3 manuscripts and Safety Science-format drafts v0.9 to v0.34 are retained under `manuscript/`.
 - `figures/` - Figures 1 to 5 (600 dpi PNG), captions, source data manifests and verification output.
 
 Table S1 is also available as a Word file (`supplementary/Eurostat_WorkEnv_Table_S1.docx`) and the codebook as a separate markdown file (`supplementary/Eurostat_WorkEnv_Table_S1_codebook.md`). Tables S10, S17, S18 and S19 are provided in both markdown and csv formats in `supplementary/`; Tables S21 to S25 are provided as markdown in `supplementary/Eurostat_WorkEnv_Supplementary_Tables_S20_S25.md` and as machine-readable CSV files in `supplementary/`.
