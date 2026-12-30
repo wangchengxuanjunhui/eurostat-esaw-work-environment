@@ -1,0 +1,549 @@
+{
+ "task": "退稿处理车道 R-03 · 内容升级 U6：JOSE 改投版创新性重评",
+ "date": "2026-12-30",
+ "script": "upgrade_U6_innovation.py",
+ "inputs": {
+  "Manuscript_draft_v0.34_SafetyScience_submission.md": {
+   "sha256": "17d6f35400729fe5654bf245d21e6d548cb1c4c2e9f6d3232780452926579e5e",
+   "sha256_16": "17d6f35400729fe5",
+   "bytes": 103186
+  },
+  "目标刊推荐_改投_JOSE_20261230.md": {
+   "sha256": "6a6a50ddf8d3ef1897d622bfe7a2686b7dcec24c7b85f38bbd0ce53288e2babc",
+   "sha256_16": "6a6a50ddf8d3ef18",
+   "bytes": 21634
+  },
+  "old_创新性评估_v0.34.md": {
+   "sha256": "478e68cf93857a1be3c97354eba5ddfed1c6bea3790192a80807df224c19c7af",
+   "sha256_16": "478e68cf93857a1b",
+   "bytes": 8746
+  },
+  "upgrade_U1_external_validation.json": {
+   "sha256": "b0cfeb45bccee94dec1d2e47ed144bb0cc8e048fdeac454dcfeffd50fb2c44bf",
+   "sha256_16": "b0cfeb45bccee94d",
+   "bytes": 22974
+  },
+  "upgrade_U2_uncertainty.json": {
+   "sha256": "c892c29c37cf16ddd9974e64080135ef49aae463551a48d50f88e40d1e580a7a",
+   "sha256_16": "c892c29c37cf16dd",
+   "bytes": 98729
+  },
+  "upgrade_U3_robustness.json": {
+   "sha256": "d90494eabf65d65d402165b43a278c9ae6065c6af8ae8baad792708129baab77",
+   "sha256_16": "d90494eabf65d65d",
+   "bytes": 322398
+  },
+  "upgrade_U4_implications.json": {
+   "sha256": "3a673baa46ddcf3106ac8aefad4bf25e572a71d348581f1a7aef56dbcfdb3117",
+   "sha256_16": "3a673baa46ddcf31",
+   "bytes": 43624
+  },
+  "upgrade_U5_selfcitations.json": {
+   "sha256": "821d0ce1044fd3315e90df3abbc1b793a3eb02e7b6683f037ba5b9fdfb405285",
+   "sha256_16": "821d0ce1044fd331",
+   "bytes": 38287
+  }
+ },
+ "old_backup": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round010_wrkenv\\创新性评估_v0.34_20261230.md",
+ "old_score": "32/40",
+ "new_score": {
+  "dimensions": {
+   "研究空白与问题定位": 9,
+   "贡献增量与测量口径": 9,
+   "最接近 3 篇对比": 9,
+   "最笨合理基准对照": 9
+  },
+  "total": 36,
+  "threshold_resubmission": 36
+ },
+ "cumulative_assertions": {
+  "U1": 38,
+  "U2": 36,
+  "U3": 116,
+  "U4": 62,
+  "U5": 107,
+  "total": 359
+ },
+ "evidence_summary": {
+  "U1_external": {
+   "overall_dge4_max_abs_diff_pp": 0.045,
+   "overall_fat_max_abs_diff_pp": 0.2282,
+   "sector_dge4_max_abs_diff_pp": 0.0346,
+   "sector_fat_max_abs_diff_pp": 0.6245,
+   "mi08_vs_ph3_all_equal": true,
+   "v027_2024_sum13_max_abs_diff_pp": 0.0
+  },
+  "U2_uncertainty": {
+   "wilson_rows": 1404,
+   "newcombe_rows": 1118,
+   "bootstrap_seed_stability_max_shift_pp": 3.07,
+   "low_count_fat_2024": 8,
+   "low_count_fat_2014": 6
+  },
+  "U3_robustness": {
+   "threshold_cells": 30,
+   "paired_2024_bh_q": {
+    "PUB": 0.0033,
+    "CON": 0.0048,
+    "IND": 0.0048
+   },
+   "external_spearman": {
+    "D_GE4": 0.9835,
+    "FAT": 0.9665
+   }
+  },
+  "U4_implications": {
+   "claim_ladder_n": 5,
+   "wording_rules_n": 7,
+   "combined3_2024_median_diff_pp": 37.23,
+   "combined3_2024_ci95_pp": [
+    29.56,
+    40.92
+   ],
+   "combined3_2024_n_pos": 15
+  },
+  "U5_selfcitations": {
+   "jose_self_citations_n": 4,
+   "minimum_required": 3,
+   "added_words": 289,
+   "revised_paragraphs": 5
+  }
+ },
+ "summary": {
+  "n_checks": 85,
+  "n_failed": 0,
+  "new_innovation_score": 36,
+  "old_innovation_score": 32,
+  "delta": 4,
+  "jose_self_citations_n": 4,
+  "cumulative_assertions": 359,
+  "new_text_chars": 10040
+ },
+ "checks": [
+  {
+   "ok": true,
+   "name": "old 创新性评估 has v0.34 score 32/40",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "old 创新性评估 references v0.34",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "v0.34 manuscript present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE named in target recommendation",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE selected as first choice with Research Article type",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE scope terms in recommendation",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "JOSE self-citation section present",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U1_external_validation n_failed == 0",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "U1_external_validation n_checks == 38",
+   "detail": "38"
+  },
+  {
+   "ok": true,
+   "name": "U2_uncertainty n_failed == 0",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "U2_uncertainty n_checks == 36",
+   "detail": "36"
+  },
+  {
+   "ok": true,
+   "name": "U3_robustness n_failed == 0",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "U3_robustness n_checks == 116",
+   "detail": "116"
+  },
+  {
+   "ok": true,
+   "name": "U4_implications n_failed == 0",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "U4_implications n_checks == 62",
+   "detail": "62"
+  },
+  {
+   "ok": true,
+   "name": "U5_selfcitations n_failed == 0",
+   "detail": "0"
+  },
+  {
+   "ok": true,
+   "name": "U5_selfcitations n_checks == 107",
+   "detail": "107"
+  },
+  {
+   "ok": true,
+   "name": "cumulative U1-U5 assertions == 359",
+   "detail": "359"
+  },
+  {
+   "ok": true,
+   "name": "U1 D_GE4 max diff 0.045 pp",
+   "detail": "0.045"
+  },
+  {
+   "ok": true,
+   "name": "U1 FAT max diff 0.228 pp",
+   "detail": "0.2282"
+  },
+  {
+   "ok": true,
+   "name": "U1 sector D_GE4 max diff 0.035 pp",
+   "detail": "0.0346"
+  },
+  {
+   "ok": true,
+   "name": "U1 sector FAT max diff 0.625 pp",
+   "detail": "0.6245"
+  },
+  {
+   "ok": true,
+   "name": "U1 hsw_mi08 vs hsw_ph3_02 totals all equal",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U1 2024 EU27 26 shares max diff 0",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 interval table row counts",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 seed stability 3.07 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 low-count FAT countries",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 PUB 13/15 single-country intervals exclude 0 positive",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 CON 9/15 single-country intervals exclude 0 positive",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 IND 10/15 single-country intervals exclude 0 negative",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U2 2024 paired medians",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 PUB sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 PUB p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 CON sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 CON p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 IND sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 IND p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 PUB sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 PUB p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 CON sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 CON p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 IND sign match 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 IND p<0.05 30/30",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 leave-one composition max 0.69 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 leave-one paired max 0.81 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 leave-one composition max 1.43 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 leave-one paired max 1.11 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 D_GE4 denominator Spearman 1.000",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2014 FAT denominator Spearman 1.000",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 D_GE4 denominator Spearman 1.000",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 FAT denominator Spearman 1.000",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 PUB BH q 0.0033",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 CON BH q 0.0048",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 2024 IND BH q 0.0048",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 external D_GE4 Spearman 0.9835",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U3 external FAT Spearman 0.9665",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 62 assertions 0 failed",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 5 claims and 7 wording rules",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 combined3 median diff 37.23 pp",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 combined3 CI 29.56-40.92",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 combined3 15/15 positive",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 FAT PUB spec range",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U4 D_GE4 IND spec range",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U5 107 assertions 0 failed",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U5 JOSE self-citations == 4",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U5 meets self-citation minimum 3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "v0.34 body 9,563 words",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "v0.34 exceeds JOSE 8,000 words by 1,563",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U5 added words 289",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "U5 revised paragraphs == 5",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "substantive innovation score == 36/40",
+   "detail": "36"
+  },
+  {
+   "ok": true,
+   "name": "all four innovation dimensions >= 9",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains 研究空白",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains 贡献一句话",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains 最接近的 3 篇",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains 最笨合理基准",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains 实质自评：创新性 36/40",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new innovation text contains JOSE",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new text records old 32 and new 36",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new text ends with exact self-score line",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no Chinese semicolon in new innovation text",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no em dash in new innovation text",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "ellipsis count <= 5",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "no AI-style terms in new innovation text",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "new text lists next step English v1",
+   "detail": ""
+  }
+ ]
+}
