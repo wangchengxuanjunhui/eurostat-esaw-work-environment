@@ -1,0 +1,53 @@
+﻿family,label,category,n_units,n_tests,raw_p,bh_q,bh_q_stored,holm_p,bonferroni_p,raw_sig_05,bh_sig_05,holm_sig_05,bonf_sig_05
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,IND,15,13,0.0022,0.0048,0.0048,0.0198,0.0286,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,CON,15,13,0.0022,0.0048,0.0048,0.0198,0.0286,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,AGR,15,13,0.0008,0.0033,0.0033,0.0096,0.0104,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,SERV,15,13,0.0007,0.0033,0.0033,0.0091,0.0091,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,HLTH,15,13,0.001,0.0033,0.0033,0.01,0.013,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,PUB,15,13,0.0008,0.0033,0.0033,0.0096,0.0104,True,True,True,True
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,HOM_IN,15,13,0.1118,0.1453,0.1453,0.4472,1.0,False,False,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,SPRT,15,13,0.124,0.1465,0.1465,0.4472,1.0,False,False,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,AIR,15,13,0.0106,0.0197,0.0197,0.0742,0.1378,True,True,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,UNDGRD,15,13,0.4216,0.4216,0.4216,0.4472,1.0,False,False,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,WTR,15,13,0.0268,0.0387,0.0387,0.1374,0.3484,True,True,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,HPR,15,13,0.1609,0.1743,0.1743,0.4472,1.0,False,False,False,False
+paired_2024,2024 within-country-year FAT minus D_GE4 paired difference,OTH,15,13,0.0229,0.0372,0.0372,0.1374,0.2977,True,True,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,IND,17,13,0.0014,0.003,0.003,0.0112,0.0182,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,CON,17,13,0.0026,0.0048,0.0048,0.0182,0.0338,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,AGR,17,13,0.0004,0.0013,0.0013,0.0048,0.0052,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,SERV,17,13,0.0003,0.0013,0.0013,0.0039,0.0039,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,HLTH,17,13,0.0004,0.0013,0.0013,0.0048,0.0052,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,PUB,17,13,0.0004,0.0013,0.0013,0.0048,0.0052,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,HOM_IN,17,13,0.0191,0.031,0.031,0.1146,0.2483,True,True,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,SPRT,17,13,0.0005,0.0013,0.0013,0.0048,0.0065,True,True,True,True
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,AIR,17,13,0.0395,0.0571,0.0571,0.1975,0.5135,True,False,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,UNDGRD,17,13,0.8361,0.8361,0.8361,0.8361,1.0,False,False,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,WTR,17,13,0.0494,0.0642,0.0642,0.1976,0.6422,True,False,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,HPR,17,13,0.3329,0.3606,0.3606,0.6658,1.0,False,False,False,False
+paired_2014,2014 within-country-year FAT minus D_GE4 paired difference,OTH,17,13,0.0691,0.0817,0.0817,0.2073,0.8983,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),IND,22,13,0.7332,0.8519,0.8519,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),CON,22,13,0.3896,0.5628,0.5628,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),AGR,22,13,0.0459,0.1989,0.1989,0.5484,0.5967,True,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),SERV,22,13,0.0883,0.287,0.287,0.883,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),HLTH,22,13,0.0457,0.1989,0.1989,0.5484,0.5941,True,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),PUB,22,13,0.3548,0.5628,0.5628,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),HOM_IN,22,13,0.0309,0.1989,0.1989,0.4017,0.4017,True,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),SPRT,22,13,0.3548,0.5628,0.5628,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),AIR,22,13,0.1579,0.3421,0.3421,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),UNDGRD,22,13,0.144,0.3421,0.3421,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),WTR,22,13,0.8076,0.8519,0.8519,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),HPR,22,13,0.7764,0.8519,0.8519,1.0,1.0,False,False,False,False
+change_D_GE4,2014-2024 paired change (D_GE4),OTH,22,13,0.8519,0.8519,0.8519,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),IND,13,13,0.5525,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),CON,13,13,0.9165,0.9165,0.9165,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),AGR,13,13,0.0869,0.5649,0.5649,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),SERV,13,13,0.9165,0.9165,0.9165,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),HLTH,13,13,0.4631,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),PUB,13,13,0.5067,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),HOM_IN,13,13,0.5303,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),SPRT,13,13,0.0796,0.5649,0.5649,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),AIR,13,13,0.1549,0.6712,0.6712,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),UNDGRD,13,13,0.327,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),WTR,13,13,0.6121,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),HPR,13,13,0.285,0.7957,0.7957,1.0,1.0,False,False,False,False
+change_FAT,2014-2024 paired change (FAT),OTH,13,13,0.7353,0.869,0.869,1.0,1.0,False,False,False,False
