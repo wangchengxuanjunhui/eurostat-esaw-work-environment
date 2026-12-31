@@ -24,9 +24,9 @@
 - **Additional file 1**：`Additional_file_1_JOSE_v3.2.md`，2,318 行，214,355 字节，212,270 字符，SHA-256 `34cbcf3bb76e76d92fdd82dc91901a32e9036a7a1124986d7811619ed310bc02`，177 项断言 0 失败，S1 至 S25 全收录。
 - **数字对账**：`check_numbers_en_v3_2_JOSE.py` 1,475 项断言 0 失败，结果 `check_numbers_en_v3.2_JOSE_result.json`，记录 `数字对账_en_v3_2_JOSE_2026-12-31.md`（1,625 字节，SHA-256 `f44268a7…`）。
 - **Title Page 与 Cover Letter**：`Title_Page_JOSE_v3.2_2026-12-31.md`（38 行，4,275 字节，SHA-256 `dbcfd327…`）与 `.docx`（38,412 字节，20 段，2 页，SHA-256 `ca5a3a10…`），`Cover_Letter_JOSE_v3.2_2026-12-31.md`（40 行，7,674 字节，SHA-256 `a17ad5ac…`）与 `.docx`（39,647 字节，23 段，3 页，SHA-256 `2281301b…`）。署名 Chengxuan Wang 单一作者兼通讯作者，通讯邮箱 16263597@cumt.edu.cn，ORCID 0009-0002-9609-2968，94 项断言 0 失败，writing_check、gate_text、writing-gate 与 110 dpi 5 页逐页目检均 PASS，见 `TitlePage与CoverLetter制作核验记录_JOSE_v3.2_2026-12-31.md`（8,079 字节，SHA-256 `dd9b6686…`）。
-- **投稿包**：`投稿包_JOSE_v3.2` 待下一步按 v3.2 组装，以 `UPLOAD_MANIFEST.json` 为准。`投稿包_JOSE_v3.1`（10 项，`UPLOAD_MANIFEST.json` SHA-256 `f6677ab1…`，219 项检查 0 失败）仅作历史追溯，不再用于提交。
-- **阶段 3 新版手册两项文件**：`论证链自检.md`（21,393 字节，SHA-256 `08bbdde7…`）与 `AI使用记录.md`（12,946 字节，SHA-256 `f36dfdd0…`）已同步 v3.2，writing_check 通过（破折号 0 分号 0 省略号 0 AI 腔无），gate_text 均 FAIL 0 / WARN 0。
-- **通讯邮箱硬门槛**：`python _ops/scripts/check_correspondence_email.py 论文流水线/阶段3-Eurostat作业环境` 于 2026-12-31 08:20 复跑 PASS，11 个文件明示通讯邮箱 16263597@cumt.edu.cn，未发现通讯语境非指定邮箱，输出存 `correspondence_check_JOSE_v3.2_20261231.txt`。
+- **投稿包**：`投稿包_JOSE_v3.2`（10 项清单：Cover Letter 39,647 字节、Title Page 38,412 字节、Manuscript_en_v3.2_JOSE.docx 79,588 字节、Additional_file_1_JOSE_v3.2.docx 201,448 字节、STROBE_checklist_v3.2_JOSE.docx 51,386 字节、Figure1 至 Figure5 600 dpi RGB TIFF 5 件，`UPLOAD_MANIFEST.json` 4,407 字节、SHA-256 `d63990cc137d02e5…`），独立核验 238 项检查 0 失败，DOCX 卫生与双匿名与单一作者核验通过，STROBE 6 页与 Additional file 1 抽检 12 页 110 dpi 目检 PASS，见 `投稿包_JOSE_v3.2组装与核验记录_2026-12-31.md`（9,079 字节，SHA-256 `a3098c32…`）。`投稿包_JOSE_v3.1`（10 项，`UPLOAD_MANIFEST.json` SHA-256 `f6677ab1…`，219 项检查 0 失败）仅作历史追溯，不再用于提交。
+- **阶段 3 新版手册两项文件**：`论证链自检.md`（22,023 字节，SHA-256 `15ddf026…`）与 `AI使用记录.md`（14,390 字节，SHA-256 `f80c102c…`）已同步 v3.2 投稿包状态，writing_check 通过（破折号 0 分号 0 省略号 0 AI 腔无），gate_text 均 FAIL 0 / WARN 0。
+- **通讯邮箱硬门槛**：`python _ops/scripts/check_correspondence_email.py 论文流水线/阶段3-Eurostat作业环境` 于 2026-12-31 08:32 门 C 复跑与本轮复跑均 PASS，12 个文件明示通讯邮箱 16263597@cumt.edu.cn，未发现通讯语境非指定邮箱，输出存 `correspondence_check_JOSE_v3.2_20261231.txt`。
 
 ## 三、Aims & Scope 原文逐条对应（T&F 官网 2026-12-30 直读，摘录见 `目标刊推荐_改投_JOSE_20261230.md` 第四节）
 
@@ -51,8 +51,8 @@
 | 4 | 摘要每个数字可查，对账 0 失败，跨节一致 | 是 | `check_numbers_en_v3_2_JOSE.py` 1,475 项断言 0 失败，见 `数字对账_en_v3_2_JOSE_2026-12-31.md` |
 | 5 | 核心前提、分母、字段定义有一手依据，缺失不等于漏报 | 是 | §2.1 L39 至 L51 引 hsw_ph3_02 DOI 10.2908/HSW_PH3_02 与 ESAW 方法文献 [2,3]，NINFO 与 coverage ratio 与残差定义明确，缺失按 NINFO 报告，Table 1 给出覆盖率与 NINFO 分布 |
 | 6 | 敏感性不少于 3 项且含外部对照，结论强度不超证据 | 是 | U1 外部验证 19 项已发布百分比复算最大差 0.045/0.228/0.035/0.625 个百分点与 hsw_mi08 四项总数全等，U2 Wilson 1,404 行与 Newcombe 1,118 行，U3 阈值网格 30 组与留一与双分母与 BH/Holm/Bonferroni 与旗标，U4 主张强度规则 C1 至 C7 与不等价声明 |
-| 7 | 全部上传文件（含补充）身份词 0 命中，双盲件不含姓名、单位、邮箱、ORCID | 是（投稿包组装时复核） | v3.2 主稿独立核验 7 个身份词 0 命中，STROBE v3.2 与 Additional file 1 v3.2 重建 177 项断言 0 失败，Title Page 与 Cover Letter v3.2 为独立非匿名件且无 Weihua 与 Yang 与 first author 与 the authors 等表述。投稿包 DOCX 双匿名核验在 投稿包_JOSE_v3.2 组装时逐件重跑 |
-| 8 | 体例为期刊要求的论文结构，门 A 逐页、门 B 不少于 3 家厂商、门 C 通过 | 待重跑（v3.1 已过） | IMRaD 结构（Introduction、Materials and methods、Results、Discussion、Implications、Limitations、Conclusions、Declarations、References、Tables、Figure legends），v3.1 门 A 31 页 PASS，门 B v1 五家与 v2 三家复评 P0 清零，v3.1 门 C FAIL 0 / WARN 0。v3.2 门 A、门 C、writing-gate 与 paper_quality_gate 待下一步重跑 |
+| 7 | 全部上传文件（含补充）身份词 0 命中，双盲件不含姓名、单位、邮箱、ORCID | 是 | v3.2 主稿独立核验 7 个身份词 0 命中，STROBE v3.2 与 Additional file 1 v3.2 重建 177 项断言 0 失败，Title Page 与 Cover Letter v3.2 为独立非匿名件且无 Weihua 与 Yang 与 the authors 等复数表述。投稿包_JOSE_v3.2 组装时逐件重跑：Manuscript、Additional file 1 与 STROBE 三件全文 XML 扫描 10 个身份词 0 命中，核心属性作者为空，238 项检查 0 失败 |
+| 8 | 体例为期刊要求的论文结构，门 A 逐页、门 B 不少于 3 家厂商、门 C 通过 | 是 | IMRaD 结构（Introduction、Materials and methods、Results、Discussion、Implications、Limitations、Conclusions、Declarations、References、Tables、Figure legends），门 B v1 五家与 v2 三家复评 P0 清零，v3.2 门 A 31 页 16 张版图逐页目检 PASS（verify 17 项 0 失败），门 C v3.2 19 件 gate_text FAIL 0 / WARN 0，writing-gate 10 件 PASS，paper_quality_gate 100/100 PASS |
 | 9 | 三问比较表已填、首选明确（含 APC 栏，优先无 APC），本刊自引不少于 3 条，在投锁无冲突 | 是 | `目标刊推荐_改投_JOSE_20261230.md` 第二节三问表（JOSE 首选、WORK 备选、Medicine 保底），4 条 JOSE 自引经 cite_batch 与 retraction_check 全部核验，在投锁与台账复核 JOSE 有效锁 0 |
 | 10 | 目标刊近 3 年是否发过同题（防已发表退稿） | 是（无同题） | 4 条 JOSE 本刊文献为单国或单行业事故研究（土耳其建筑、土耳其船厂、印度炼钢厂、非正式工人），无跨国 13 类作业环境构成与同国同年严重度谱差测量审计，Cover Letter v3.2 第 6 段写明差异 |
 
@@ -65,15 +65,15 @@
 | STROBE v3.2 | Reported 33/33 = 100%，33/34 = 97.1%，177 项断言 0 失败 | `STROBE_checklist_v3.2_JOSE.md`，`build_strobe_v3.2_JOSE_result.json` |
 | Additional file 1 v3.2 | 2,318 行，177 项断言 0 失败 | `Additional_file_1_JOSE_v3.2.md`，`build_additional_file_v3.2_JOSE_result.json` |
 | Title Page 与 Cover Letter v3.2 | 94 项断言 0 失败，writing_check、gate_text、writing-gate 与 5 页目检 PASS | `TitlePage与CoverLetter制作核验记录_JOSE_v3.2_2026-12-31.md` |
-| 通讯邮箱硬门槛 | check_correspondence_email.py PASS，11 个文件明示 16263597@cumt.edu.cn | 本轮 08:20 复跑输出，correspondence_check_JOSE_v3.2_20261231.txt |
-| 论证链自检与 AI使用记录 | 已同步 v3.2，21,393 字节与 12,946 字节，writing_check 通过，gate_text FAIL 0 / WARN 0 | `论证链自检.md`，`AI使用记录.md` |
-| 门 A（逐页目检） | 待重跑 v3.2。v3.1 为 31 页，16 张两页版图逐页 read_image 看完，PASS，行号 2 至 857，9 表 906 单元格，OMML 12 节点，verify 16 项 0 失败 | `门A_逐页目检记录_en_v3_1_JOSE_2026-12-30.md` |
+| 通讯邮箱硬门槛 | check_correspondence_email.py PASS，12 个文件明示 16263597@cumt.edu.cn | 2026-12-31 08:32 门 C 复跑与本轮复跑输出，correspondence_check_JOSE_v3.2_20261231.txt |
+| 论证链自检与 AI使用记录 | 已同步 v3.2 投稿包状态，22,023 字节与 14,390 字节，writing_check 通过，gate_text FAIL 0 / WARN 0 | `论证链自检.md`，`AI使用记录.md` |
+| 门 A（逐页目检） | v3.2 PASS：31 页（第 1 至 23 页与第 31 页纵向，第 24 至 30 页横向表页），连续行号 2 至 858 共 857 个，9 表 906 个非空单元格，OMML 12 节点，verify 17 项 0 失败，110 dpi 渲染 p001 至 p031 拼 16 张两页版图全部 read_image 逐页看完，无溢出乱码与表格跨页丢列 | `门A_逐页目检记录_en_v3_2_JOSE_2026-12-31.md`（3,262 字节，SHA-256 `994f5995…`） |
 | 门 B（多厂商对抗） | v1 五家不同厂商（DeepSeek deepseek-v4-pro、Moonshot Kimi-K2.6、Zhipu GLM-5.3、inclusionAI Ling-flash-2.0、ByteDance Seed-OSS-36B-Instruct）一致 No P0 remains。v2 复评三家（DeepSeek deepseek-v4-pro、Zhipu GLM-5.3、Alibaba Qwen3.6-35B-A3B 新厂商）一致 No P0 remains，P1-1 至 P1-5 全部 Fixed yes。v3 落实 GLM-5.3 两项必改 P1，v3.1 仅作者表述复数和口径同步，v3.2 仅把作者表述改回单一作者 | `对抗自审_en_v1_JOSE.md`，`对抗自审_en_v2_JOSE.md`，`修订记录_en_v3_JOSE_2026-12-30.md`，`修订记录_en_v3_1_JOSE_2026-12-30.md`，`修订记录_en_v3_2_JOSE_2026-12-31.md` |
-| 门 C（机械检查） | 待重跑 v3.2。v3.1 gate_text FAIL 0 / WARN 0，check 38 项 0 失败 | `门C_机械检查记录_en_v3_1_JOSE_2026-12-30.md` |
-| writing-gate | 待重跑 v3.2。v3.1 PASS，AI 率 58.7 low，防御性命中 1 非阻断，AI 腔 0 | `writing_gate_en_v3.1_JOSE.txt` |
-| paper_quality_gate | 待重跑 v3.2。v3.1 PASS 100/100（创新性 40/40、学术性 30/30、论文质量 30/30），创新性实质自评 36/40 | `Quality_gate_report.md`（2026-12-30 12:45） |
-| 公开仓库 | 待同步 v3.2 并匿名回读。v3.1 为 383 blob，匿名 codeload 回读 PASS（18 个同步文件逐字节一致，v3.1 复数声明在位，身份词 0 命中） | `公开仓库同步_JOSE_v3.1_2026-12-30.md` |
-| 投稿包 | 待组装 v3.2。v3.1 为 10 项清单，219 项检查 0 失败，DOCX 卫生与双匿名核验通过 | `投稿包_JOSE_v3.1组装与核验记录_2026-12-30.md` |
+| 门 C（机械检查） | v3.2 PASS：19 件 gate_text 全部 FAIL 0 / WARN 0，16 件 Markdown writing_check 通过，writing-gate 10 件 PASS 与 9 件内部工作记录按用途豁免，paper_quality_gate 100/100 PASS，check_correspondence_email PASS | `门C_机械检查记录_en_v3_2_JOSE_2026-12-31.md`（7,485 字节） |
+| writing-gate | v3.2 PASS：主稿、STROBE、Additional file 1、数字对账、Title Page md 与 docx、Cover Letter md 与 docx、门 A 校样 DOCX 与门 C 本记录共 10 件 PASS，无阻断项无警告项，AI 率 21.3 至 59.4 low，AI 腔 0 | `门C_机械检查记录_en_v3_2_JOSE_2026-12-31.md`，日志在 `_src/round010_wrkenv/gateC_v3_2_JOSE_20261231/logs/` |
+| paper_quality_gate | v3.2 PASS 100/100（创新性 40/40、学术性 30/30、论文质量 30/30），2026-12-31 08:31 复跑，创新性实质自评 36/40 | `Quality_gate_report.md`（2026-12-31 08:31） |
+| 公开仓库 | v3.2 已同步并匿名回读：仓库由 383 增至 409 blob（新增 26 项，更新 README.md 与 docs/README_supplementary_materials.md 2 项，失败 0，pushed_at 2026-12-31T00:48:13Z 与单文件更新），匿名无令牌 codeload 回读 VERDICT PASS（v3.2 同步文件逐字节一致，前轮关键文件未变，v3.2 单数声明在位，身份词 0 命中） | `公开仓库同步_JOSE_v3.2_2026-12-31.md` |
+| 投稿包 | v3.2 已组装并独立核验：10 项清单，238 项检查 0 失败，DOCX 卫生与双匿名与单一作者核验通过，STROBE 6 页与 Additional file 1 抽检 12 页 110 dpi 目检 PASS | `投稿包_JOSE_v3.2组装与核验记录_2026-12-31.md`（9,079 字节，SHA-256 `a3098c32…`） |
 
 ## 六、投稿入口、账号与操作顺序
 
@@ -86,13 +86,13 @@
 
 ## 七、边界与下一步
 
-本轮新写本记录与 `投稿系统填报信息表_JOSE_v3.2_2026-12-31.md`，两件 writing_check 均通过（破折号 0 分号 0 AI 腔无），gate_text 均 FAIL 0 / WARN 0，日志 `writing_check_precheck_record_v3.2_JOSE.txt`、`gate_text_precheck_record_v3.2_JOSE.txt`、`writing_check_fillform_v3.2_JOSE.txt` 与 `gate_text_fillform_v3.2_JOSE.txt`。未改 `Manuscript_en_v3.2_JOSE.md`、STROBE v3.2、Additional file 1 v3.2、数字对账 v3.2、Title Page 与 Cover Letter v3.2、投稿前检查记录 v3.1、投稿系统填报信息表 v3.1、门 A v3.1 校样、投稿包_JOSE_v3.1、原始数据与阶段 2 结果、图件、公开仓库、投稿锁与投稿台账、A 车道与 PROGRESS.md，未投稿未上锁，R-03 保持未完成。
+本记录与 `投稿系统填报信息表_JOSE_v3.2_2026-12-31.md` 于 2026-12-31 08:20 新写，两件 writing_check 均通过（破折号 0 分号 0 AI 腔无），gate_text 均 FAIL 0 / WARN 0，日志 `writing_check_precheck_record_v3.2_JOSE.txt`、`gate_text_precheck_record_v3.2_JOSE.txt`、`writing_check_fillform_v3.2_JOSE.txt` 与 `gate_text_fillform_v3.2_JOSE.txt`。2026-12-31 08:50 按 v3.2 门 A、门 C、writing-gate、paper_quality_gate、投稿包与公开仓库的完成状态刷新本记录第二、四、五、七、十三节，writing_check 与 gate_text 复跑日志为 `writing_check_precheck_record_v3.2_JOSE_0850.txt` 与 `gate_text_precheck_record_v3.2_JOSE_0850.txt`。未改 `Manuscript_en_v3.2_JOSE.md`（SHA-256 `a3e747b5…` 未变）、STROBE v3.2、Additional file 1 v3.2、数字对账 v3.2、Title Page 与 Cover Letter v3.2、投稿包_JOSE_v3.2、原始数据与阶段 2 结果、图件、投稿锁与投稿台账、A 车道与 PROGRESS.md，未投稿未上锁，R-03 保持未完成。
 
-下一步出门 A v3.2 校样并逐页目检，重跑门 C、writing-gate、paper_quality_gate 与 check_correspondence_email，重建 投稿包_JOSE_v3.2 并做 DOCX 双匿名与清单核验，公开仓库同步 v3.2 并匿名回读，待 Taylor & Francis 撤稿确认后按 v3.2 以 Chengxuan Wang 单一作者兼通讯（16263597@cumt.edu.cn）重新投稿并上锁记账。
+v3.2 阶段 6 准备已全部完成：门 A v3.2 31 页逐页目检 PASS，门 C v3.2 19 件 gate_text FAIL 0 与 WARN 0，writing-gate 10 件 PASS，paper_quality_gate PASS 100/100，check_correspondence_email PASS，投稿包_JOSE_v3.2 10 项清单与 238 项独立核验 0 失败，公开仓库同步 v3.2 并匿名回读一致。下一步待 Taylor & Francis 撤稿确认（看板 T-0176）后按 v3.2 以 Chengxuan Wang 单一作者兼通讯（16263597@cumt.edu.cn）重新投稿，拿稿号立即上锁、记投稿台账、追加 PROGRESS 并同步看板 T-0086 与公开仓库投稿状态。
 
 ## 十三、新版手册两项归档（2026-12-31 v3.2 更新）
 
 - 按 2026-12-30 新版手册强制重读令（`00_运行手册.md` 第十节与第十二节及 `论文逻辑与AI使用自检_20261230.md`），本记录第四节 10 项自查、第五节门禁汇总与阶段 6 前检查一并按 v3.2 单一作者稿件更新。
-- `论证链自检.md`（21,393 字节，SHA-256 `08bbdde7fc2bb971df3ee518e158d8bfb1c186454a9fa0f5d341edde0f2c8b0a`）：含一句话贡献、8 条核心结论与证据表、假设预锁定核对、不利与阴性结果、方法复现清单、反防御性写作五问与新版手册接入核对，已按 v3.2 稿件（475 行、92,021 字符、SHA-256 `a3e747b5…`）同步。
-- `AI使用记录.md`（12,946 字节，SHA-256 `f36dfdd09fb261ec7c11c1cf2561370c1583dbc81396a3055a63f9094eeb2f1b`）：记录文献检索与核实、数据获取与冻结、数据整理与统计代码、图表制作、英文写作与改写、对抗审稿与复核、门禁检查与记录、创新性与选刊判断、投稿系统操作九类用途，已同步 v3.2 单一作者表述并清理旧通讯邮箱历史表述，check_correspondence_email.py PASS。
+- `论证链自检.md`（22,023 字节，SHA-256 `15ddf0265a65a8893658cc0d9c6457e30340850959a5439a5e7d25f6289e9164`）：含一句话贡献、8 条核心结论与证据表、假设预锁定核对、不利与阴性结果、方法复现清单、反防御性写作五问与新版手册接入核对，已按 v3.2 稿件（475 行、92,021 字符、SHA-256 `a3e747b5…`）同步。
+- `AI使用记录.md`（14,390 字节，SHA-256 `f80c102c69fdaaa634da2bed6ff6f18dce4366f5d649d0c703bfbee08fcd05bf`）：记录文献检索与核实、数据获取与冻结、数据整理与统计代码、图表制作、英文写作与改写、对抗审稿与复核、门禁检查与记录、创新性与选刊判断、投稿系统操作九类用途，已同步 v3.2 单一作者表述并清理旧通讯邮箱历史表述，check_correspondence_email.py PASS。
 - 两件文件 writing_check 均通过（破折号 0 分号 0 AI 腔无），gate_text 均 FAIL 0 / WARN 0。
